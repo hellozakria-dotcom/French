@@ -326,12 +326,14 @@ function showWord(k, ctx) {
   p.dataset.k = k; p.dataset.ctx = ctx ? JSON.stringify(ctx) : '';
   const word = ctx && ctx.shown ? ctx.shown : k;
   p.innerHTML = `<div class="row"><div class="w">${esc(word)}</div><button class="iconbtn" data-sayw="${esc(word)}" aria-label="Say it">${I.spk}</button></div>
-   <div class="pr">[ ${esc(e.pr)} ]</div>
+   <div class="pr">${e.l.toLowerCase() !== String(word).toLowerCase() ? `${esc(e.l)}: ` : ''}[ ${esc(e.pr)} ]${e.l.toLowerCase() !== String(word).toLowerCase() ? ' <span class="muted small">· tap 🔊 to hear this form</span>' : ''}</div>
    <div class="tags"><span class="tag t-${e.p === 'v' ? 'verb' : e.p === 'adj' ? 'adj' : 'x'}">${POS[e.p] || e.p}</span>${g}</div>
    <div class="mean">${esc(e.en)}</div>
    ${f.k !== k && e.l.toLowerCase() !== k ? `<div class="ctx">from <b>${esc(e.l)}</b>${f.i ? ' — ' + esc(f.i) : ''}</div>` : f.i ? `<div class="ctx">${esc(f.i)}</div>` : ''}
-   ${forms.length ? `<table>${forms.map(([a, b]) => `<tr><td>${a}</td><td><b>${esc(b)}</b></td></tr>`).join('')}</table>` : ''}
-   ${conj ? `<div class="kicker" style="margin-top:12px">Present tense</div><table>${conj.map((x, i) => `<tr><td>${PERS[i]}</td><td><b>${esc(x)}</b></td></tr>`).join('')}</table>` : ''}
+   ${forms.length ? `<table>${forms.map(([a, b]) => `<tr><td>${a}</td><td><b>${esc(b)}</b></td><td class="saycell">${sayBtn(b)}</td></tr>`).join('')}</table>` : ''}
+   ${conj ? `<div class="kicker" style="margin-top:12px">Present tense <button class="sayall" data-sayall="${esc(conj.filter(x => x !== '—').join(', '))}">${I.spk} all</button></div><table>${conj.map((x, i) => `<tr><td>${PERS[i]}</td><td><b>${esc(x)}</b></td><td class="saycell">${x === '—' ? '' : sayBtn(x)}</td></tr>`).join('')}</table>` : ''}
+   ${e.nb ? `<div class="wnote"><span class="kicker">⚠️ Worth knowing</span>${md(e.nb)}</div>` : ''}
+   ${e.ex && e.ex.length ? `<div class="kicker" style="margin-top:12px">Everyday examples</div><div class="wex">${e.ex.map(([fr, en]) => `<div class="wexr">${sayBtn(fr)}<div><b>${esc(fr)}</b><br><span>${esc(en)}</span></div></div>`).join('')}</div>` : ''}
    ${ctx && ctx.fr ? `<div class="ctx">In the clip: <b>${esc(ctx.fr)}</b><br>${esc(ctx.en || '')}</div>` : ''}
    <div class="acts"><button class="btn sm brand" data-addcard="${esc(f.k)}">${S.prog.cards['w:' + f.k] ? '✓ In your cards' : '+ Add to cards'}</button>
    <button class="btn sm soft" data-known="${esc(f.k)}">${st === 'known' ? '✓ Known' : 'I know it'}</button>
@@ -339,6 +341,7 @@ function showWord(k, ctx) {
   p.className = 'sheet'; p.style.display = 'block'; $('#scrim').style.display = 'block'; document.body.classList.add('popopen');
   sayFr(word);
 }
+const sayBtn = t => `<button class="say" data-sayw="${esc(t)}" aria-label="Say it">${I.spk}</button>`;
 function hidePop() { document.body.classList.remove('popopen'); const p = $('#pop'); if (p) p.style.display = 'none'; const s = $('#scrim'); if (s) s.style.display = 'none'; $$('.w.tap').forEach(x => x.classList.remove('tap')); }
 
 // ================= CARDS (SRS, same schedule as the Russian app) =================
@@ -802,7 +805,8 @@ document.addEventListener('click', e => {
   if (d.subline != null) { P.en = !P.en; $('[data-p=en]') && $('[data-p=en]').classList.toggle('on', P.en); return setLine(+d.subline); }
   if (d.entog != null) { const row = b.closest('.ln'); row.querySelector('.enx').hidden = false; b.hidden = true; row.classList.add('reveal'); return; }
   if (d.startex) return startEx(d.startex);
-  if (d.sayw) return sayFr(d.sayw);
+  if (d.sayw) { sayFr(d.sayw, 0.85); return; }
+  if (d.sayall) { sayFr(d.sayall, 0.8); return; }
   if (d.addcard) { const ctx = JSON.parse($('#pop').dataset.ctx || '{}'); if (addWordCard(d.addcard, ctx)) { sfx('good'); toast('Added to your cards'); b.textContent = '✓ In your cards'; } else toast('Already in your cards'); renderNav(); return; }
   if (d.known) { S.prog.words[d.known] = S.prog.words[d.known] === 'known' ? 'learning' : 'known'; saveProg(); b.textContent = S.prog.words[d.known] === 'known' ? '✓ Known' : 'I know it'; sfx('tap'); return; }
   if (d.askword) return aiOpen(aiContextWord(), 'Explain this word here');

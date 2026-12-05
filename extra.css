@@ -125,3 +125,16 @@ body.popopen #aiFab{display:none}
   .cv .player,.cv.pin .player{position:relative;top:auto;max-height:58vh;box-shadow:none}
   .pinbtn{display:none}
 }
+
+/* word sheet: sound buttons, examples, note */
+#pop .say{border:0;background:var(--blue-soft);color:var(--blue);border-radius:10px;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none}
+#pop .say svg{width:17px;height:17px}
+#pop td.saycell{width:40px;text-align:right}
+#pop .sayall{border:0;background:var(--blue-soft);color:var(--blue-d);border-radius:10px;padding:3px 9px;font-weight:900;font-size:12px;cursor:pointer;display:inline-flex;gap:4px;align-items:center;margin-left:6px;vertical-align:middle}
+#pop .sayall svg{width:14px;height:14px}
+#pop .wnote{background:#FFF4D6;border-radius:14px;padding:10px 12px;margin-top:12px;font-size:14.5px;line-height:1.5;color:var(--ink2)}
+#pop .wnote .kicker{display:block;color:#B07800;margin-bottom:2px}
+#pop .wex{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+#pop .wexr{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4}
+#pop .wexr span{color:var(--muted);font-size:14px}
+#pop{max-height:82vh;overflow:auto}

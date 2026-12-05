@@ -1,0 +1,293 @@
+# Everyday example sentences and notes for the word pop-up.
+# @word (dictionary key), then "French | English" lines, then "! note" (optional).
+@a
+Je vais à Paris. | I'm going to Paris.
+J'habite à Riga. | I live in Riga.
+! Not the same as **a** (no accent) = "has". **à + le → au**, **à + les → aux**: *au cinéma, aux États-Unis*.
+@abord
+D'abord, je mange, et après je travaille. | First I eat, and then I work.
+! Always **d'abord** in everyday use.
+@accord
+D'accord, on y va ! | OK, let's go!
+Je suis d'accord avec toi. | I agree with you.
+! **D'accord** is the everyday "OK". *être d'accord avec* = to agree with.
+@acheter
+J'achète du pain tous les matins. | I buy bread every morning.
+Qu'est-ce que tu as acheté ? | What did you buy?
+! Spelling change: *j'ach**è**te, ils ach**è**tent* but *nous achetons, vous achetez*.
+@activité
+Quelles sont tes activités préférées ? | What are your favourite activities?
+C'est une activité très fatigante. | It's a very tiring activity.
+@adorer
+J'adore le chocolat. | I love chocolate.
+Elle adore voyager. | She loves travelling.
+! Stronger than *aimer*. Use **le / la / les** after it for things in general: *j'adore **le** café*.
+@agacer
+Ce bruit m'agace ! | This noise is getting on my nerves!
+Arrête de m'agacer. | Stop annoying me.
+! *nous agaçons* — the ç keeps the soft "s" sound before o.
+@agaçant
+Tu es vraiment agaçant ! | You're really annoying!
+C'est agaçant, ce téléphone. | That phone is irritating.
+@agent
+Pardon, monsieur l'agent ! | Excuse me, officer!
+L'agent de police m'a aidé. | The police officer helped me.
+@agréable
+C'est une ville très agréable. | It's a very pleasant city.
+Il fait agréable aujourd'hui. | It's nice out today.
+@ah
+Ah bon ? | Really?
+Ah, je comprends ! | Ah, I understand!
+! **Ah bon ?** = "Really?" — very common to react to news.
+@ailleurs
+Allons ailleurs, il y a trop de monde. | Let's go somewhere else, it's too crowded.
+D'ailleurs, je n'ai pas faim. | Besides, I'm not hungry.
+@aimer
+J'aime bien ce film. | I like this film.
+Je t'aime. | I love you.
+! With people, *aimer* = love; to just like someone say **aimer bien**: *je l'aime bien* = I like him.
+@ainsi
+C'est ainsi. | That's how it is.
+Lundi, mardi, et ainsi de suite. | Monday, Tuesday, and so on.
+@air
+Tu as l'air fatigué. | You look tired.
+Il a l'air sympa. | He seems nice.
+! **avoir l'air + adjective** = to look/seem.
+@album
+Je regarde l'album de photos. | I'm looking at the photo album.
+@aller
+Je vais à l'école. | I'm going to school.
+Comment ça va ? — Ça va bien. | How are you? — I'm fine.
+On va manger. | We're going to eat.
+! Irregular: *je vais, tu vas, il va, nous allons, vous allez, ils vont*. **aller + infinitive** = going to (near future).
+@alors
+Alors, on y va ? | So, shall we go?
+Il pleut, alors je reste ici. | It's raining, so I'm staying here.
+@alpinisme
+Il fait de l'alpinisme dans les Alpes. | He goes mountaineering in the Alps.
+@ami
+C'est mon meilleur ami. | He's my best friend.
+Elle sort avec ses amies. | She's going out with her friends.
+! Feminine **amie** sounds the same. Before a vowel: *mon amie* (not *ma*).
+@amusant
+Ce jeu est très amusant. | This game is really fun.
+C'est une histoire amusante. | It's a funny story.
+@amuser
+On s'amuse bien ! | We're having a great time!
+Amusez-vous bien ! | Have fun!
+@américain
+Robert est américain. | Robert is American.
+J'aime le cinéma américain. | I like American films.
+! Nationality adjectives have **no capital** in French; the noun does: *un Américain*.
+@an
+J'ai dix-neuf ans. | I'm nineteen.
+Je suis en France depuis un an. | I've been in France for a year.
+! Age uses **avoir**: *j'ai 19 ans* (never *je suis 19*). *un an* (a counted year) vs *une année* (the year as a span).
+@annonce
+J'ai lu une annonce dans le journal. | I read an ad in the paper.
+@appeler
+Comment tu t'appelles ? | What's your name?
+Je m'appelle Zakria. | My name is Zakria.
+Je t'appelle ce soir. | I'll call you tonight.
+! Double **l** when the ending is silent: *je m'appe**ll**e, ils s'appe**ll**ent*, but *nous nous appelons*.
+@apporter
+Tu peux apporter du pain ? | Can you bring some bread?
+@apprendre
+J'apprends le français. | I'm learning French.
+Elle apprend à conduire. | She's learning to drive.
+! Like *prendre*: *j'apprends, nous apprenons, ils apprennent*. **apprendre à + infinitive**.
+@approcher
+Approche-toi, je ne te vois pas ! | Come closer, I can't see you!
+Les vacances approchent. | The holidays are coming.
+@après
+On se voit après le cours. | See you after class.
+Et après ? | And then?
+@arbre
+Il y a un grand arbre devant la maison. | There's a big tree in front of the house.
+@archéologie
+Elle étudie l'archéologie. | She studies archaeology.
+@argent
+Je n'ai pas d'argent. | I don't have any money.
+Une bague en argent. | A silver ring.
+! **l'argent** is singular and masculine: *l'argent est rare* (money is scarce).
+@arriver
+J'arrive ! | I'm coming!
+Le train arrive à 8 heures. | The train arrives at 8.
+Je n'arrive pas à dormir. | I can't manage to sleep.
+! **J'arrive !** = "Coming!" **arriver à + infinitive** = to manage to.
+@arrière-grand-mère
+Mon arrière-grand-mère a 95 ans. | My great-grandmother is 95.
+@arrière-grand-père
+Mon arrière-grand-père était médecin. | My great-grandfather was a doctor.
+@arrière-petit-fils
+C'est son arrière-petit-fils. | He's her great-grandson.
+@arrière-petite-fille
+Elle a une arrière-petite-fille. | She has a great-granddaughter.
+@arrêter
+Arrête ! | Stop it!
+J'arrête de fumer. | I'm quitting smoking.
+Le bus s'arrête ici. | The bus stops here.
+! **arrêter de + infinitive** = to stop doing. *s'arrêter* = to stop (yourself, a vehicle).
+@art
+J'aime l'art moderne. | I like modern art.
+@assez
+J'ai assez mangé. | I've eaten enough.
+C'est assez loin. | It's fairly far.
+Ça suffit, j'en ai assez ! | That's enough, I'm fed up!
+! **assez de + noun**: *assez **d'**argent* (enough money). *J'en ai assez* = I'm fed up.
+@assurer
+Je t'assure, c'est vrai ! | I promise you, it's true!
+@athlète
+C'est un grand athlète. | He's a great athlete.
+@attendre
+Attends-moi ! | Wait for me!
+J'attends le bus. | I'm waiting for the bus.
+! False friend: **attendre** = to wait (for), not "to attend". No *pour*: *attendre **le** bus*.
+@attention
+Attention ! | Watch out!
+Fais attention à la voiture. | Be careful of the car.
+@au
+Je vais au marché. | I'm going to the market.
+Un café au lait. | A coffee with milk.
+! Always **au** for *à + le*: never "à le".
+@aujourd'hui
+Qu'est-ce qu'on fait aujourd'hui ? | What are we doing today?
+On est quel jour aujourd'hui ? | What day is it today?
+@aussi
+Moi aussi ! | Me too!
+Elle parle aussi arabe. | She speaks Arabic too.
+! "Me neither" is **moi non plus**, not *moi aussi*.
+@automne
+En automne, il pleut souvent. | In autumn it often rains.
+@autre
+Tu veux un autre café ? | Do you want another coffee?
+Les autres sont partis. | The others have left.
+@aux
+Il parle aux enfants. | He's talking to the children.
+Une tarte aux pommes. | An apple tart.
+@avant-hier
+Je suis arrivé avant-hier. | I arrived the day before yesterday.
+@avec
+Tu viens avec moi ? | Are you coming with me?
+Un thé avec du sucre. | A tea with sugar.
+@avoir
+J'ai faim. | I'm hungry.
+Tu as quel âge ? | How old are you?
+Il y a un problème. | There's a problem.
+! Irregular: *j'ai, tu as, il a, nous avons, vous avez, ils ont*. French says **avoir** for hunger, thirst, age, cold: *j'ai froid, j'ai soif, j'ai 19 ans*.
+@avril
+Mon anniversaire est en avril. | My birthday is in April.
+! Months have no capital letter. "In April" = **en avril**.
+@aéroport
+Je vais à l'aéroport en taxi. | I'm going to the airport by taxi.
+@ballon
+Les enfants jouent au ballon. | The children are playing ball.
+@barbe
+Mon père a une barbe. | My father has a beard.
+@basket
+On joue au basket ce soir ? | Shall we play basketball tonight?
+! *les baskets* (feminine plural) also means trainers/sneakers.
+@basque
+Le Pays basque est magnifique. | The Basque Country is beautiful.
+@bateau
+On prend le bateau pour aller sur l'île. | We take the boat to go to the island.
+@bavard
+Mon frère est très bavard. | My brother is very chatty.
+@beau
+Il fait beau aujourd'hui. | The weather's nice today.
+C'est un beau garçon. | He's a handsome boy.
+Quelle belle maison ! | What a beautiful house!
+! Forms: *beau, **bel** (before a vowel: un bel homme), belle, beaux, belles*. Goes **before** the noun.
+@beaucoup
+Merci beaucoup ! | Thank you very much!
+Il y a beaucoup de monde. | There are a lot of people.
+! **beaucoup de** + noun, never *beaucoup des*: *beaucoup **d'**amis*. Never "très beaucoup".
+@bec
+L'oiseau a un long bec. | The bird has a long beak.
+@belote
+Mes grands-parents jouent à la belote. | My grandparents play belote.
+@ben
+Ben oui ! | Well, yeah!
+Ben, je ne sais pas. | Well, I don't know.
+! Casual spoken form of *bien* / "well". Don't write it in formal French.
+@bien
+Ça va bien, merci. | I'm fine, thanks.
+Tu parles bien français ! | You speak French well!
+C'est bien ! | That's good!
+! **bien** is the adverb (well), **bon** the adjective (good): *un bon élève qui travaille bien*.
+@bientôt
+À bientôt ! | See you soon!
+@biscuit
+Tu veux un biscuit ? | Do you want a biscuit?
+@blanc
+Je voudrais du vin blanc… non, de l'eau ! | I'd like white wine… no, water!
+Une chemise blanche. | A white shirt.
+! Feminine **blanche** (with *ch*).
+@bleu
+J'ai les yeux bleus. | I have blue eyes.
+Une voiture bleue. | A blue car.
+@blond
+Elle est blonde. | She's blonde.
+@boire
+Qu'est-ce que tu veux boire ? | What would you like to drink?
+Je bois du thé. | I drink tea.
+! Irregular: *je bois, nous buvons, ils boivent*.
+@bon
+C'est très bon ! | It's very good (tasty)!
+Bonne journée ! | Have a nice day!
+Bon, on y va. | Right, let's go.
+! **Bonjour, bonsoir, bonne nuit, bon appétit, bonne journée** — the everyday wishes.
+@bonbon
+Les enfants adorent les bonbons. | Children love sweets.
+@bonhomme
+On fait un bonhomme de neige ? | Shall we build a snowman?
+@bonjour
+Bonjour, madame ! | Hello, ma'am!
+! Say **bonjour** when you walk into a shop — it's considered rude not to. In the evening: **bonsoir**.
+@bouche
+Ouvre la bouche. | Open your mouth.
+@boule
+Les enfants font des boules de neige. | The kids are making snowballs.
+@bouteille
+Une bouteille d'eau, s'il vous plaît. | A bottle of water, please.
+@bouton
+Appuie sur le bouton. | Press the button.
+Il manque un bouton à ma chemise. | My shirt is missing a button.
+@boîte
+Une boîte de chocolats. | A box of chocolates.
+Je mets la lettre dans la boîte aux lettres. | I put the letter in the letterbox.
+! **une boîte** is also slang for a nightclub (*aller en boîte*) or a company (*ma boîte* = my firm).
+@bras
+J'ai mal au bras. | My arm hurts.
+! Same in singular and plural: *un bras, deux bras*. "My arm hurts" = **j'ai mal au bras** (not *mon bras me fait mal*).
+@breton
+Il est breton, il vient de Bretagne. | He's Breton, he comes from Brittany.
+@bridge
+Ils jouent au bridge le samedi. | They play bridge on Saturdays.
+@bronzé
+Tu es tout bronzé ! | You're really tanned!
+@brun
+Il a les cheveux bruns. | He has dark hair.
+@bâton
+Le chien court après le bâton. | The dog runs after the stick.
+@bébé
+Le bébé dort. | The baby is sleeping.
+! **un bébé** is always masculine, even for a baby girl.
+@bécasse
+Quelle bécasse ! | What a silly goose!
+! Mildly insulting, said of a woman or girl. Use with care.
+@bête
+Ne sois pas bête ! | Don't be silly!
+C'est bête, j'ai oublié mes clés. | How annoying, I forgot my keys.
+! *C'est bête* = "that's silly / too bad". As a noun **une bête** = an animal.
+@bêtement
+J'ai perdu mon téléphone, bêtement. | I stupidly lost my phone.
+@bêtise
+Arrête de faire des bêtises ! | Stop doing silly things!
+@c'est-à-dire
+Je viens demain, c'est-à-dire samedi. | I'm coming tomorrow, that is to say Saturday.
+@ça
+Ça va ? | How are you?
+C'est quoi, ça ? | What's that?
+Ça coûte combien ? | How much is it?
+! Everyday spoken word for *cela*. **Ça va ?** — **Ça va.** works as both question and answer.

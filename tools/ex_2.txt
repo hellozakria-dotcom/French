@@ -1,0 +1,415 @@
+@cacher
+Où est-ce que tu as caché les clés ? | Where did you hide the keys?
+L'enfant se cache derrière la porte. | The child is hiding behind the door.
+@cadeau
+Merci pour le cadeau ! | Thanks for the present!
+! Plural **cadeaux** (-eau → -eaux).
+@calme
+Restez calme. | Stay calm.
+C'est un quartier calme. | It's a quiet neighbourhood.
+@calvaire
+Ce voyage, quel calvaire ! | What an ordeal this trip is!
+@camion
+Un gros camion bloque la rue. | A big truck is blocking the street.
+@cancer
+Il a eu un cancer. | He had cancer.
+@caractère
+Elle a bon caractère. | She's good-natured.
+Il a mauvais caractère. | He's bad-tempered.
+@carré
+La pièce fait 20 mètres carrés. | The room is 20 square metres.
+@carte
+On joue aux cartes ? | Shall we play cards?
+Je peux payer par carte ? | Can I pay by card?
+Tu as une carte de Paris ? | Do you have a map of Paris?
+! **une carte** = card, map, menu (*la carte* at a restaurant). A paper map of a city: *un plan*.
+@ce
+Ce livre est intéressant. | This book is interesting.
+Cette voiture est rouge. | This car is red.
+Ces enfants sont gentils. | These children are nice.
+! **ce** (m), **cet** before a vowel (*cet homme*), **cette** (f), **ces** (plural).
+@ce#pron
+C'est mon frère. | That's my brother.
+Ce sont mes amis. | They're my friends.
+! **C'est** + one person/thing, **ce sont** + plural. Use *c'est* (not *il est*) before *un/une/le/mon*: **c'est un** médecin.
+@ceci
+Prenez ceci. | Take this.
+@celle-ci
+Je préfère celle-ci. | I prefer this one.
+@celle-là
+Non, pas celle-là ! | No, not that one!
+@celui
+Mon livre et celui de Marie. | My book and Marie's.
+Celui-ci ou celui-là ? | This one or that one?
+! **celui** (m) / **celle** (f) / **ceux** / **celles** = "the one(s)". Add **-ci** (this one) or **-là** (that one).
+@cent
+Ça coûte cent euros. | It costs a hundred euros.
+! **deux cents** takes an -s, but not when followed by another number: *deux cent dix*.
+@centimètre
+Il mesure un mètre quatre-vingts centimètres. | He's 1 m 80 tall.
+@chaise
+Assieds-toi sur la chaise. | Sit on the chair.
+@chance
+Bonne chance ! | Good luck!
+Tu as de la chance ! | You're lucky!
+! False friend: **la chance** = luck. "A chance (opportunity)" = *une occasion*.
+@chaud
+Il fait chaud aujourd'hui. | It's hot today.
+J'ai chaud. | I'm hot.
+! People: **j'ai chaud** (I feel hot). Weather: **il fait chaud**. Things: *le café est chaud*. Never "je suis chaud" (that means something else!).
+@chauve
+Mon oncle est chauve. | My uncle is bald.
+@chef
+C'est le chef de l'équipe. | He's the head of the team.
+@cher
+C'est trop cher ! | It's too expensive!
+Chère Marie, … | Dear Marie, …
+! Two meanings: **dear** (*cher ami*, before the noun) and **expensive** (*un livre cher*, after the noun).
+@chercher
+Je cherche mes lunettes. | I'm looking for my glasses.
+Je viens te chercher à la gare. | I'll pick you up at the station.
+! **chercher** = to look **for** — no *pour*. *venir chercher quelqu'un* = to pick someone up.
+@cheveu
+Elle a les cheveux longs. | She has long hair.
+! Hair on your head is plural: **les cheveux**. *Un cheveu* = one single hair.
+@cheville
+Je me suis tordu la cheville. | I twisted my ankle.
+@chez
+Je rentre chez moi. | I'm going home.
+On mange chez Paul ce soir. | We're eating at Paul's tonight.
+Je vais chez le médecin. | I'm going to the doctor's.
+! **chez moi / toi / lui** = (at/to) my, your, his place. *chez le dentiste* = at the dentist's.
+@chic
+C'est un restaurant très chic. | It's a very stylish restaurant.
+@chien
+J'ai peur des chiens. | I'm scared of dogs.
+! Feminine **chienne**.
+@chocolat
+Un chocolat chaud, s'il vous plaît. | A hot chocolate, please.
+@choisir
+Choisis une carte. | Pick a card.
+J'ai choisi le poulet. | I chose the chicken.
+! A regular **-ir** verb: *je choisis, nous choisissons, ils choisissent*.
+@chose
+J'ai beaucoup de choses à faire. | I have a lot of things to do.
+Quelque chose ne va pas ? | Is something wrong?
+! **une chose** is feminine, but **quelque chose** is masculine: *quelque chose de bon*.
+@chou
+Une soupe au chou. | A cabbage soup.
+Mon chou ! | My darling!
+! *Mon chou* (my cabbage) is an affectionate name. Plural **choux**.
+@châtain
+Elle a les cheveux châtains. | She has light-brown hair.
+@ci
+Ce livre-ci. | This book (here).
+@ciel
+Le ciel est bleu aujourd'hui. | The sky is blue today.
+@cinq
+J'ai cinq frères. | I have five brothers.
+! Final *q* is pronounced: "sank". Before a consonant it's often softened: *cin(q) minutes*.
+@ciné-club
+On va au ciné-club jeudi. | We're going to the film club on Thursday.
+@cinéma
+On va au cinéma ce soir ? | Shall we go to the cinema tonight?
+@cirrus
+On voit des cirrus dans le ciel. | You can see cirrus clouds in the sky.
+@ciré
+Prends ton ciré, il va pleuvoir. | Take your raincoat, it's going to rain.
+@classique
+J'aime la musique classique. | I like classical music.
+C'est un classique ! | It's a classic!
+@colle
+J'ai besoin de colle. | I need glue.
+@collé
+Les pages sont collées. | The pages are stuck together.
+@combien
+C'est combien ? | How much is it?
+Combien de frères tu as ? | How many brothers do you have?
+! **combien de** + noun: *combien **d'**enfants ?*
+@comme
+Il est grand comme son père. | He's tall like his father.
+Comme tu veux. | As you like.
+Qu'est-ce que tu veux comme dessert ? | What would you like for dessert?
+@commencer
+Le cours commence à 9 heures. | The class starts at 9.
+Il commence à pleuvoir. | It's starting to rain.
+! *nous commen**ç**ons* — ç before o. **commencer à + infinitive**.
+@comment
+Comment tu t'appelles ? | What's your name?
+Comment ça va ? | How are you?
+Comment ? | Pardon? / What?
+! **Comment ?** on its own is a polite "Sorry?" when you didn't hear.
+@commun
+Nous avons des amis en commun. | We have friends in common.
+@compliment
+Merci pour le compliment ! | Thanks for the compliment!
+@compliqué
+C'est un peu compliqué. | It's a bit complicated.
+@comprendre
+Je ne comprends pas. | I don't understand.
+Vous comprenez ? | Do you understand?
+! Like *prendre*: *je comprends, nous comprenons, ils comprennent*. Useful: **Pouvez-vous répéter ? Je ne comprends pas.**
+@connaître
+Tu connais Paris ? | Do you know Paris?
+Je connais bien cette famille. | I know this family well.
+! **connaître** = to know a person or place; **savoir** = to know a fact or how to: *je **sais** nager*, *je **connais** Marie*.
+@contemplation
+Il reste en contemplation devant le tableau. | He stands gazing at the painting.
+@contempler
+Elle contemple la mer. | She's gazing at the sea.
+@content
+Je suis content de te voir ! | I'm happy to see you!
+Elle est contente. | She's pleased.
+! **content de + infinitive**: *content **de** te voir*.
+@continuer
+Continue, c'est bien ! | Keep going, it's good!
+Continuez tout droit. | Go straight on.
+@conversation
+On a eu une longue conversation. | We had a long conversation.
+@corbeau
+Un corbeau noir. | A black crow.
+! Plural **corbeaux**.
+@corde
+Les enfants sautent à la corde. | The children are skipping rope.
+@costaud
+Il est costaud, ton frère ! | Your brother is strong!
+@cour
+Les enfants jouent dans la cour. | The children are playing in the courtyard.
+@course
+Je fais les courses. | I'm doing the shopping.
+Une course à pied. | A running race.
+! **faire les courses** (plural) = grocery shopping.
+@court
+Elle a les cheveux courts. | She has short hair.
+! **court** = short in length; for a short *person* use **petit**.
+@cousin
+C'est ma cousine. | She's my cousin.
+@creux
+J'ai un petit creux. | I'm a bit peckish.
+@crier
+Ne crie pas ! | Don't shout!
+@critiquer
+Il critique tout. | He criticises everything.
+@crochet
+Je mets le manteau sur le crochet. | I hang the coat on the hook.
+@crochu
+Une sorcière au nez crochu. | A witch with a hooked nose.
+@croire
+Je crois que oui. | I think so.
+Je ne te crois pas ! | I don't believe you!
+! Irregular: *je crois, nous croyons, ils croient*. **Je crois que…** = I think that…
+@crème
+Un café crème, s'il vous plaît. | A coffee with cream, please.
+@cuisine
+Je fais la cuisine. | I'm cooking.
+La cuisine est petite. | The kitchen is small.
+! **la cuisine** = the kitchen and cooking: *faire la cuisine* = to cook.
+@cumulus
+De gros cumulus blancs. | Big white cumulus clouds.
+@cycliste
+Attention aux cyclistes ! | Watch out for cyclists!
+@célibataire
+Il est célibataire. | He's single.
+@côté
+J'habite à côté. | I live next door.
+Il est à côté de moi. | He's next to me.
+! **à côté de** = next to; *de l'autre côté* = on the other side.
+@dame
+Une vieille dame. | An old lady.
+@dans
+Le livre est dans mon sac. | The book is in my bag.
+J'arrive dans cinq minutes. | I'll be there in five minutes.
+! For time **dans** = in (from now): *dans une heure*.
+@de
+Le livre de Marie. | Marie's book.
+Je viens de Libye. | I'm from Libya.
+Je n'ai pas de voiture. | I don't have a car.
+! **de + le → du**, **de + les → des**. After a negative, *un/une/des* become **de**: *pas **de** problème*.
+@deltaplane
+Faire du deltaplane, ça fait peur ! | Hang-gliding is scary!
+@demain
+À demain ! | See you tomorrow!
+Demain, il va pleuvoir. | Tomorrow it's going to rain.
+@demander
+Je peux te demander quelque chose ? | Can I ask you something?
+Demande à ton père. | Ask your father.
+! False friend: **demander** = to ask (not "demand"). **demander à quelqu'un** = to ask someone.
+@dent
+Je me brosse les dents. | I brush my teeth.
+J'ai mal aux dents. | I have toothache.
+@depuis
+J'habite ici depuis deux ans. | I've lived here for two years.
+Depuis quand tu es là ? | Since when have you been here?
+! **depuis + present tense** for something still going on: *j'apprends le français **depuis** un mois*.
+@derrière
+Le jardin est derrière la maison. | The garden is behind the house.
+@des
+J'ai des amis à Paris. | I have (some) friends in Paris.
+Le prix des tickets. | The price of the tickets.
+! Two jobs: "some" (plural of *un/une*) and *de + les* ("of the").
+@descendre
+Je descends du bus. | I'm getting off the bus.
+Descends, le dîner est prêt ! | Come down, dinner's ready!
+@dessin
+Elle fait un dessin. | She's drawing a picture.
+@deux
+Deux cafés, s'il vous plaît. | Two coffees, please.
+Tous les deux. | Both of them.
+@deuxième
+C'est au deuxième étage. | It's on the second floor.
+@devant
+Je t'attends devant la gare. | I'll wait for you in front of the station.
+@devenir
+Il veut devenir médecin. | He wants to become a doctor.
+! Like *venir*: *je deviens, nous devenons, ils deviennent*. No article before jobs: *devenir **médecin*** (not *un médecin*).
+@deviner
+Devine qui est là ! | Guess who's here!
+@devoir
+J'ai beaucoup de devoirs. | I have a lot of homework.
+! As a verb **devoir** = must/to have to: *je dois partir* (I have to go).
+@dialogue
+Écoutez le dialogue. | Listen to the dialogue.
+@difficile
+C'est difficile ! | It's hard!
+Le français, c'est difficile à prononcer. | French is hard to pronounce.
+@différence
+Quelle est la différence ? | What's the difference?
+@différent
+Ils sont très différents. | They're very different.
+@dire
+Qu'est-ce que tu dis ? | What are you saying?
+Comment on dit « thank you » en français ? | How do you say "thank you" in French?
+Ça veut dire quoi ? | What does that mean?
+! Irregular: *je dis, nous disons, **vous dites**, ils disent*. **vouloir dire** = to mean.
+@direction
+Le train en direction de Lyon. | The train towards Lyon.
+@distingué
+Un monsieur très distingué. | A very distinguished gentleman.
+@divorcé
+Ses parents sont divorcés. | His parents are divorced.
+@dix
+Il est dix heures. | It's ten o'clock.
+! Said "deess" alone, "dee" before a consonant (*dix minutes*), "deez" before a vowel (*dix ans*).
+@doigt
+Je me suis coupé le doigt. | I cut my finger.
+! The *g* and *t* are silent: "dwah".
+@dommage
+C'est dommage ! | What a pity!
+Dommage ! | Too bad!
+@donc
+Je pense, donc je suis. | I think, therefore I am.
+Il pleut, donc on reste. | It's raining, so we're staying.
+@donner
+Donne-moi ton numéro. | Give me your number.
+La fenêtre donne sur le jardin. | The window looks onto the garden.
+@dormir
+Tu as bien dormi ? | Did you sleep well?
+Je dors huit heures. | I sleep eight hours.
+! *je dors, il dort, nous dormons, ils dorment* (the *m* comes back in the plural).
+@dos
+J'ai mal au dos. | My back hurts.
+@double
+Une chambre double. | A double room.
+@doute
+Sans doute. | Probably.
+! Careful: **sans doute** = probably (not "without doubt"); "definitely" is *sans aucun doute*.
+@droit
+Tournez à droite. | Turn right.
+Allez tout droit. | Go straight on.
+! **à droite** = on the right; **tout droit** = straight ahead. Don't mix them up when asking directions!
+@drôle
+C'est drôle ! | That's funny!
+Il est drôle, ce film. | This film is funny.
+@du
+Je voudrais du pain. | I'd like some bread.
+Le livre du professeur. | The teacher's book.
+! "some" with a masculine noun (*du pain, du lait*), or *de + le* ("of the").
+@dé
+On lance les dés. | We throw the dice.
+@décider
+J'ai décidé de partir. | I've decided to leave.
+@décollé
+Il a les oreilles décollées. | He has sticking-out ears.
+@décrire
+Décris-moi ta maison. | Describe your house to me.
+@décès
+Le décès de son grand-père. | The death of his grandfather.
+@défunt
+Son défunt mari. | Her late husband.
+@détester
+Je déteste attendre. | I hate waiting.
+@eh
+Eh bien, on y va ? | Well then, shall we go?
+@elle
+Elle est étudiante. | She's a student.
+Je pars avec elle. | I'm leaving with her.
+! Also "it" for feminine things: *la voiture ? **Elle** est rouge.*
+@embêtant
+C'est embêtant, j'ai perdu mes clés. | It's annoying, I've lost my keys.
+@embêter
+Arrête de m'embêter ! | Stop bothering me!
+@en
+J'habite en France. | I live in France.
+On y va en voiture. | We're going by car.
+En été, il fait chaud. | In summer it's hot.
+! **en** + feminine country (*en France, en Libye*) / **au** + masculine (*au Canada*). Transport: *en voiture, en train*, but **à pied**.
+@encore
+Encore un peu de thé ? | A bit more tea?
+Il n'est pas encore là. | He's not here yet.
+Tu es encore là ! | You're still here!
+! **encore** = again / still / more; **pas encore** = not yet.
+@enfant
+Ils ont trois enfants. | They have three children.
+@enfin
+Enfin, tu es là ! | At last, you're here!
+Il est sympa… enfin, parfois. | He's nice… well, sometimes.
+@ennuyer
+Je m'ennuie. | I'm bored.
+Je ne veux pas t'ennuyer. | I don't want to bother you.
+! *je m'ennu**i**e, nous nous ennu**y**ons* (y → i before a silent ending).
+@ennuyeux
+Ce film est ennuyeux. | This film is boring.
+! **ennuyeux** = boring. *Je m'ennuie* = I'm bored (never *je suis ennuyeux*, which means "I'm boring").
+@entendre
+Tu m'entends ? | Can you hear me?
+On s'entend bien. | We get on well.
+! *s'entendre (bien) avec* = to get on (well) with.
+@entendu
+Entendu ! | Agreed! / OK!
+@entre
+Entre nous… | Between you and me…
+Entre 9 heures et midi. | Between 9 and noon.
+@escalade
+On fait de l'escalade le week-end. | We go climbing at weekends.
+@esprit
+Elle a l'esprit vif. | She has a quick mind.
+@espèce
+Espèce d'idiot ! | You idiot!
+! In an insult, **espèce de** + noun = "you …!". Otherwise *une espèce* = a species / a kind.
+@essayer
+Je peux essayer ? | Can I try it on?
+J'essaie de comprendre. | I'm trying to understand.
+! **essayer de + infinitive** = to try to. In shops, *essayer* = to try on.
+@et
+Toi et moi. | You and me.
+Et toi ? | And you?
+! The *t* is never pronounced and never linked: "ay".
+@euh
+Euh… je ne sais pas. | Um… I don't know.
+@eux
+C'est pour eux. | It's for them.
+@exactement
+Exactement ! | Exactly!
+@examiner
+Le médecin examine le patient. | The doctor examines the patient.
+@exclamer
+« Bravo ! » s'exclame-t-il. | "Well done!" he exclaims.
+@exemple
+Par exemple… | For example…
+@exister
+Ça n'existe pas ! | That doesn't exist!
+@explorer
+On explore la ville à pied. | We explore the city on foot.
+@exprès
+Je ne l'ai pas fait exprès ! | I didn't do it on purpose!
+! Very useful apology: **Pardon, je ne l'ai pas fait exprès.**

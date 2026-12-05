@@ -24,6 +24,20 @@ for f in sorted(glob.glob(ROOT + '/tools/lex_*.txt')):
             forms[form.lower()] = {'k': lem.lower(), 'i': info}
         elif sec == 'CONJ':
             conj[p[0]] = p[1:]
+# everyday examples and notes: tools/ex_*.txt  (@lemma, then 'French | English' lines, '! note')
+for f in sorted(glob.glob(ROOT + '/tools/ex_*.txt')):
+    cur = None
+    for raw in open(f, encoding='utf8'):
+        l = raw.strip()
+        if not l or l.startswith('#'): continue
+        if l.startswith('@'):
+            k = l[1:].strip()
+            cur = lemmas.get(k) or lemmas.get(k.lower())
+            if cur is None: print('examples for unknown word:', k)
+            continue
+        if cur is None: continue
+        if l.startswith('!'): cur['nb'] = (cur.get('nb', '') + ' ' + l[1:].strip()).strip()
+        elif '|' in l: fr, en = [x.strip() for x in l.split('|', 1)]; cur.setdefault('ex', []).append([fr, en])
 # every lemma is its own form; derived forms (f=, pl=) map back to the lemma
 for k, e in lemmas.items():
     base = k.split('#')[0]
