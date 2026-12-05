@@ -229,7 +229,7 @@ async function fillStills(root = document) {
 }
 
 // ================= CLIP PLAYER =================
-const P = {v: null, line: -1, loop: false, rate: 1, stopAt: null, subs: true, en: false, raf: 0};
+const P = {pin: (() => { try { return localStorage.getItem('fia-pin') === '1'; } catch (e) { return false; } })(), v: null, line: -1, loop: false, rate: 1, stopAt: null, subs: true, en: false, raf: 0};
 const clipMeta = id => S.eps[epOf(id)] && S.eps[epOf(id)].clips.find(c => c.id === id);
 const clipLines = id => S.priv[epOf(id)] && S.priv[epOf(id)].clips[id];
 const spkName = (k, ep = S.epId) => (S.eps[ep] && S.eps[ep].speakers[k]) || k;
@@ -238,6 +238,7 @@ function viewClip() {
   const c = clipMeta(S.clipId), L = clipLines(S.clipId), idx = S.eps[S.epId].clips.indexOf(c);
   const kl = L.find(l => l.n === c.key);
   return `<div class="row" style="margin-bottom:12px"><button class="iconbtn" data-go="episode" aria-label="Back">${I.back}</button><div class="grow"><div class="kicker">Clip ${idx + 1} of ${S.eps[S.epId].clips.length}</div><div style="font:900 22px/1.2 var(--font);color:var(--ink)">${esc(c.fr)}</div></div></div>
+  <div class="cv${P.pin ? ' pin' : ''}" id="cv"><div class="cv-left">
   <div class="player" id="player"><video id="vid" playsinline preload="auto"></video><div class="sub" id="sub"></div><button class="big" id="bigplay" aria-label="Play"><i>${I.play}</i></button></div>
   <input type="range" class="seek" id="seek" min="0" max="${c.dur}" step="0.1" value="0">
   <div class="ctrls">
@@ -249,14 +250,16 @@ function viewClip() {
     <button class="ctrl ${P.loop ? 'on' : ''}" data-p="loop">${I.loop}<span>Loop line</span></button>
     <button class="ctrl ${P.subs ? 'on' : ''}" data-p="subs">FR</button>
     <button class="ctrl ${P.en ? 'on' : ''}" data-p="en">EN</button>
+    <button class="ctrl pinbtn ${P.pin ? 'on' : ''}" data-p="pin" aria-label="Keep the video at the top">📌 Pin</button>
   </div>
   <div class="why2"><span class="kicker">⭐ Why it's like this</span><div class="kl">${wordsHTML(kl.fr)}</div>${md(c.note)}</div>
+  </div><div class="cv-right">
   <div class="lines ${P.subs ? '' : 'hidesub'}" id="lines">${L.map((l, i) => `<div class="ln${l.n === c.key ? ' key' : ''}" data-li="${i}">
     <button class="pl" data-play="${i}" aria-label="Play line">${I.play}</button>
     <div class="grow"><div class="who">${esc(spkName(l.spk))}${l.n === c.key ? ' <span class="star">★ key line</span>' : ''}</div><div class="fr">${wordsHTML(l.fr)}</div>
     <div class="enx" ${P.en ? '' : 'hidden'}>${esc(l.en)}</div>${P.en ? '' : `<button class="entog" data-entog="${i}">English</button>`}</div></div>`).join('')}</div>
   <div style="margin:18px 0 8px"><button class="btn brand wide" data-startex="${c.id}">Exercises on this clip ▸</button></div>
-  <div class="row" style="justify-content:space-between">${idx > 0 ? `<button class="btn soft sm" data-clip="${S.eps[S.epId].clips[idx - 1].id}">◂ Previous clip</button>` : '<span></span>'}${idx < S.eps[S.epId].clips.length - 1 ? `<button class="btn soft sm" data-clip="${S.eps[S.epId].clips[idx + 1].id}">Next clip ▸</button>` : ''}</div>`;
+  <div class="row" style="justify-content:space-between">${idx > 0 ? `<button class="btn soft sm" data-clip="${S.eps[S.epId].clips[idx - 1].id}">◂ Previous clip</button>` : '<span></span>'}${idx < S.eps[S.epId].clips.length - 1 ? `<button class="btn soft sm" data-clip="${S.eps[S.epId].clips[idx + 1].id}">Next clip ▸</button>` : ''}</div></div></div>`;
 }
 async function mountPlayer() {
   const v = $('#vid'); P.v = v; P.line = -1; P.stopAt = null;
@@ -305,6 +308,7 @@ function playerCmd(cmd) {
   else if (cmd === 'slow') { P.rate = P.rate === 1 ? 0.75 : P.rate === 0.75 ? 0.5 : 1; v.playbackRate = P.rate; $('#rateLbl').textContent = P.rate === 1 ? 'Slow' : P.rate + '×'; $('[data-p=slow]').classList.toggle('on', P.rate < 1); }
   else if (cmd === 'loop') { P.loop = !P.loop; $('[data-p=loop]').classList.toggle('on', P.loop); if (P.loop) { if (P.line < 0) P.line = curI; P.stopAt = L[P.line].e; toast('Looping: ' + L[P.line].fr.slice(0, 40)); } else P.stopAt = null; }
   else if (cmd === 'subs') { P.subs = !P.subs; $('[data-p=subs]').classList.toggle('on', P.subs); $('#lines').classList.toggle('hidesub', !P.subs); setLine(P.line); }
+  else if (cmd === 'pin') { P.pin = !P.pin; try { localStorage.setItem('fia-pin', P.pin ? '1' : ''); } catch (e) {} $('#cv').classList.toggle('pin', P.pin); $('[data-p=pin]').classList.toggle('on', P.pin); }
   else if (cmd === 'en') { P.en = !P.en; $('[data-p=en]').classList.toggle('on', P.en); $$('.ln .enx').forEach(x => x.hidden = !P.en); $$('.ln .entog').forEach(x => x.hidden = P.en); setLine(P.line); }
 }
 

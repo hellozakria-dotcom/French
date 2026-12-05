@@ -441,6 +441,17 @@ body[data-view=ex] .wrap{padding-bottom:200px}
 .st.known{background:var(--green-soft);border-color:var(--green);color:var(--green-d)} .st.learning{background:var(--learn);border-color:var(--yellow-d);color:#A07800} .st.new{background:var(--new);border-color:#84D8FF;color:var(--blue-d)}
 .flash .fr{font:900 32px/1.25 var(--font);color:var(--ink)}
 /* keep the video in view while the lines scroll (phones) */
-.player{position:sticky;top:calc(6px + env(safe-area-inset-top));z-index:5;box-shadow:0 6px 0 #fff}
 @media (min-height:900px) and (min-width:900px){.player{max-height:52vh}}
 body.popopen #aiFab{display:none}
+
+/* clip page layout: the video no longer floats over the lines */
+.cv.pin .player{position:sticky;top:calc(6px + env(safe-area-inset-top));z-index:5;max-height:34vh;box-shadow:0 6px 0 #fff}
+@media (min-width:1000px){
+  body[data-view=clip] .wrap{max-width:1200px}
+  .cv{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+  .cv-left{position:sticky;top:16px}
+  .cv-left .why2{max-height:28vh;overflow:auto}
+  .cv-right .lines{margin-top:0}
+  .cv .player,.cv.pin .player{position:relative;top:auto;max-height:58vh;box-shadow:none}
+  .pinbtn{display:none}
+}
