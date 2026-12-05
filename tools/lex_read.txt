@@ -1,0 +1,45 @@
+# Words used in the Read section (stories and conversations)
+=LEMMAS
+bravo|intj||well done!, bravo!|brah-VOH|
+déjà|adv||already|day-ZHAH|
+lendemain|n|m|the next day; le lendemain = the following day|lah(n)-duh-MA(N)|
+partir|v||to leave, to go away|par-TEER|conj=partir
+revoir|n|m|au revoir = goodbye|ruh-VWAR|
+unique|adj||only, unique; fils unique = only child|ü-NEEK|
+élégant|adj||elegant, smart|ay-lay-GAH(N)|f=élégante; pl=élégants
+faim|n|f|hunger; j'ai faim = I'm hungry|FA(N)|
+devoir#v|v||must, to have to|duh-VWAR|conj=devoir
+excuser|v||to excuse; excusez-moi = excuse me|eks-kü-ZAY|conj=excuser
+dix-sept|num||seventeen|dee-SET|
+soixante-dix|num||seventy (60 + 10)|swah-sah(n)t-DEES|
+Orangina|name|m|Orangina (orange soda)|oh-rah(n)-zhee-NAH|
+Brest|name|f|Brest (a city in Brittany)|BREST|
+Claire|name|f|Claire|KLER|
+=FORMS
+allée|aller|past participle, feminine: elle est allée = she went
+connais|connaître|je/tu form: tu connais ? = do you know?
+crie|crier|il/elle form: shouts
+devines|deviner|tu form: (you) guess
+divorcés|divorcé|masculine plural
+dois|devoir#v|je/tu form: je dois partir = I have to go
+ennuyaient|ennuyer|imperfect, ils form: s'ennuyaient = were bored
+eu|avoir|past participle: il a eu = he had
+excusez|excuser|vous command: excusez-moi = excuse me
+faisait|faire|imperfect, il form: ça faisait trois jours = it had been three days
+mariés|marié|masculine plural; se sont mariés = got married
+nouvel|nouveau|form used before a vowel: le nouvel étudiant
+oncles|oncle|plural
+part|partir|il/elle form: leaves
+pleuvait|pleuvoir|imperfect: il pleuvait = it was raining
+pouvait|pouvoir|imperfect, il/on form: could
+préférait|préférer|imperfect, il/elle form: preferred
+ressemblait|ressembler|imperfect, il/elle form: looked like
+répond|répondre|il/elle form: answers
+sympathiques|sympathique|plural
+tantes|tante|plural
+voudrait|vouloir|conditional, il/elle form: would like
+étaient|être|imperfect, ils form: were
+=CONJ
+partir|je pars|tu pars|il part|nous partons|vous partez|ils partent
+devoir|je dois|tu dois|il doit|nous devons|vous devez|ils doivent
+excuser|j'excuse|tu excuses|il excuse|nous excusons|vous excusez|ils excusent

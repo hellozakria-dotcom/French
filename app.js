@@ -28,6 +28,7 @@ const I = {
   next: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg>',
   slow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 13l-3-3M9 2h6"/></svg>',
   mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg>',
+  book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5C4.5 4 8 4 12 6c4-2 7.5-2 10-.5V19c-2.5-1.5-6-1.5-10 .5-4-2-7.5-2-10-.5z"/><path d="M12 6v13.5"/></svg>',
   more: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>'
 };
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2200); }
@@ -168,8 +169,8 @@ async function importPack(file) {
 const hasPack = ep => !!S.priv[ep];
 
 // ================= navigation =================
-const TABS = [['home', 'Home', I.home], ['episode', 'Clips', I.clips], ['review', 'Cards', I.cards], ['words', 'Words', I.words], ['more', 'More', I.more]];
-function go(view, extra = {}) { Object.assign(S, extra); S.view = view; stopMedia(); hidePop(); window.scrollTo(0, 0); render(); }
+const TABS = [['home', 'Home', I.home], ['episode', 'Clips', I.clips], ['read', 'Read', I.book], ['review', 'Cards', I.cards], ['words', 'Words', I.words], ['more', 'More', I.more]];
+function go(view, extra = {}) { Object.assign(S, extra); S.view = view; stopMedia(); stopReadAloud(); hidePop(); window.scrollTo(0, 0); render(); }
 function navHTML(cls) {
   return TABS.map(([v, l, ic]) => `<button class="${S.view === v || (v === 'episode' && ['clip', 'ex'].includes(S.view)) ? 'on' : ''}" data-go="${v}">${ic}<span>${l}</span>${v === 'review' && dueCount() ? `<span class="tag" style="background:var(--red)">${dueCount()}</span>` : ''}</button>`).join('');
 }
@@ -180,7 +181,7 @@ function renderNav() {
 }
 function render() {
   document.body.dataset.view = S.view === 'ex' && EX.i >= EX.items.length ? 'exdone' : S.view; renderNav();
-  const v = {home: viewHome, episode: viewEpisode, clip: viewClip, ex: viewEx, review: viewReview, words: viewWords, more: viewMore}[S.view] || viewHome;
+  const v = {home: viewHome, episode: viewEpisode, clip: viewClip, ex: viewEx, review: viewReview, words: viewWords, more: viewMore, read: viewRead}[S.view] || viewHome;
   $('#app').innerHTML = v();
   if (S.view === 'clip') mountPlayer();
   if (S.view === 'ex') mountEx();
@@ -624,6 +625,72 @@ function scoreShadow() {
 }
 async function compareShadow() { const it = EX.items[EX.i]; await exPlay(it.l); if (EX.recURL) { const a = new Audio(EX.recURL); a.play().catch(() => {}); } }
 
+// ================= READ (stories and conversations built on each episode) =================
+const READ = {on: false, i: 0, list: []};
+const readText = id => (S.read || []).find(t => t.id === id);
+function readWords(text) { // like wordsHTML, coloured by status: blue = new, yellow = learning, plain = known
+  return tokenize(text).map(t => {
+    const f = t.k && formOf(t.k); if (!f) return esc(t.t);
+    const st = isContent(f.k) ? lemmaStatus(f.k) : 'known';
+    return `<span class="w rw-${st}" data-w="${esc(t.k)}">${esc(t.t)}</span>`;
+  }).join('');
+}
+function textStats(t) {
+  const ks = new Set(); for (const p of t.panels) for (const sn of p.s) for (const x of tokenize(sn.fr)) { const f = x.k && formOf(x.k); if (f && isContent(f.k)) ks.add(f.k); }
+  let known = 0, learning = 0; for (const k of ks) { const st = lemmaStatus(k); if (st === 'known') known++; else if (st === 'learning') learning++; }
+  return {total: ks.size, known, learning, keys: ks};
+}
+function viewRead() {
+  S.prog.read = S.prog.read || {};
+  if (S.textOpen && readText(S.textOpen)) {
+    const t = readText(S.textOpen), p = textStats(t), conv = t.kind === 'conversation';
+    const spkName2 = k => (S.eps[t.ep] && S.eps[t.ep].speakers[k]) || ({R: 'Robert', M: 'Mireille', H: 'Hubert', ML: 'Marie-Laure', G: 'Georges', Y: 'Yvonne', JP: 'Jean-Pierre'}[k] || k);
+    const firstSp = conv ? t.panels[0].s[0].sp : null;
+    const sent = (sn, pi, si) => conv
+      ? `<div class="bub ${sn.sp === firstSp ? '' : 'me'}"><div class="who">${esc(spkName2(sn.sp))}</div><div class="rs" data-rs="${pi}.${si}">${readWords(sn.fr)}</div><div class="trline" data-trl="${pi}.${si}">${esc(sn.en)}</div>
+         <div class="rctl"><button class="say2" data-rsay="${pi}.${si}" aria-label="Listen">${I.spk}</button><button class="chip" data-rtr="${pi}.${si}">EN</button></div></div>`
+      : `<div class="ptxt"><span class="rs" data-rs="${pi}.${si}">${readWords(sn.fr)}</span> <button class="say2" data-rsay="${pi}.${si}" aria-label="Listen">${I.spk}</button><span class="trline" data-trl="${pi}.${si}">${esc(sn.en)}</span></div>`;
+    const body = t.panels.map((pn, pi) => `<div class="panel ${conv ? 'cpanel' : ''}">${pn.still && hasPack(t.ep) ? `<img class="pph" data-still="${esc(pn.still)}" alt="">` : ''}<div class="pbody">${pn.s.map((sn, si) => sent(sn, pi, si)).join('')}</div></div>`).join('');
+    return `<div class="toolbar"><button class="iconbtn" data-closetext="1" aria-label="Back">${I.back}</button>
+      <button class="chip ${S.showTr ? 'on' : ''}" data-togtr="1" style="margin:0">English</button><span class="grow"></span>
+      <button class="btn sm" data-playall="1" id="playall">${READ.on ? I.pause + ' Stop' : I.play + ' Listen'}</button></div>
+    <div class="texthead2"><div class="kicker">${conv ? 'Conversation' : 'Story'} · Episode ${t.ep}</div><h1>${esc(t.fr)}</h1><div class="sub">${esc(t.en)}</div></div>
+    <div class="legend2"><span><i class="rw-new"></i>new</span><span><i class="rw-learning"></i>learning</span><span><i class="rw-known"></i>known</span><span class="grow"></span><span>${p.known} known · ${p.learning} learning · ${p.total - p.known - p.learning} new</span></div>
+    <div class="reader ${S.showTr ? 'showtr' : ''}" id="reader">${body}</div>
+    <p class="small muted" style="text-align:center">Tap a word to see what it means · 🔊 to hear a sentence · EN for its English</p>
+    <button class="btn brand wide" data-finish="${t.id}">${I.check} Finish: mark the blue words as known</button>
+    ${S.prog.read[t.id] ? `<p class="small muted" style="text-align:center">Finished on ${esc(S.prog.read[t.id])}</p>` : ''}`;
+  }
+  const card = t => { const p = textStats(t); const cov = t.panels[0] && t.panels[0].still; return `<div class="book" data-text="${t.id}">
+    <div class="tile">${cov && hasPack(t.ep) ? `<img data-still="${esc(cov)}" alt="">` : `<span class="ep">${t.ep}</span>`}</div>
+    <div class="grow"><div class="kicker">${t.kind === 'conversation' ? 'Conversation' : 'Story'} · Episode ${t.ep}</div><div class="t">${esc(t.fr)}</div><div class="small muted">${esc(t.en)}${S.prog.read[t.id] ? ' · ✓ finished' : ''}</div>
+    <div class="bar2"><i style="width:${100 * p.known / Math.max(1, p.total)}%;background:#8fc6a5"></i><i style="width:${100 * p.learning / Math.max(1, p.total)}%;background:#f1d57a"></i></div><div class="small muted" style="margin-top:3px">${Math.round(100 * (p.known + p.learning) / Math.max(1, p.total))}% familiar</div></div></div>`; };
+  const stories = (S.read || []).filter(t => t.kind !== 'conversation'), conv = (S.read || []).filter(t => t.kind === 'conversation');
+  return `<div class="hdr"><div class="grow"><h1>Read</h1><div class="sub">A story for each episode and an everyday conversation with its words. Tap any word.</div></div></div>
+    <div class="sec" style="margin-top:4px">Stories</div><div class="lib">${stories.map(card).join('')}</div>
+    <div class="sec">Everyday conversations</div><div class="lib">${conv.map(card).join('')}</div>`;
+}
+function readAloud() {
+  const t = readText(S.textOpen); if (!t) return;
+  READ.list = []; t.panels.forEach((p, pi) => p.s.forEach((sn, si) => READ.list.push([pi, si, sn.fr])));
+  READ.on = true; READ.i = 0; const b = $('#playall'); if (b) b.innerHTML = I.pause + ' Stop';
+  const next = () => {
+    $$('.rs.speaking').forEach(x => x.classList.remove('speaking'));
+    if (!READ.on || READ.i >= READ.list.length) return stopReadAloud();
+    const [pi, si, fr] = READ.list[READ.i++]; const el = $(`[data-rs="${pi}.${si}"]`);
+    if (el) { el.classList.add('speaking'); const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 90) el.scrollIntoView({block: 'center', behavior: 'smooth'}); }
+    try { const u = new SpeechSynthesisUtterance(fr.replace(/[«»]/g, '')); u.lang = 'fr-FR'; const v = frVoice(); if (v) u.voice = v; u.rate = 0.9; u.onend = () => setTimeout(next, 250); u.onerror = () => stopReadAloud(); speechSynthesis.speak(u); } catch (e) { stopReadAloud(); }
+  };
+  try { speechSynthesis.cancel(); } catch (e) {} next();
+}
+function stopReadAloud() { if (!READ.on) return; READ.on = false; try { speechSynthesis.cancel(); } catch (e) {} $$('.rs.speaking').forEach(x => x.classList.remove('speaking')); const b = $('#playall'); if (b) b.innerHTML = I.play + ' Listen'; }
+function finishText(id) {
+  const t = readText(id); const p = textStats(t); let n = 0;
+  for (const k of p.keys) if (lemmaStatus(k) === 'new') { S.prog.words[k] = 'known'; n++; }
+  const first = !S.prog.read[id]; S.prog.read[id] = today(); if (first) addXP(10 + Math.min(10, Math.round(p.total / 10))); else saveProg();
+  sfx('done'); toast(n ? `${n} words marked as known` : 'Finished!'); stopReadAloud(); S.textOpen = null; render();
+}
+
 // ================= WORDS =================
 function lemmaStatus(k) { const c = S.prog.cards['w:' + k]; if (S.prog.words[k] === 'known' || (c && c.ivl >= 21)) return 'known'; if (S.prog.words[k] === 'learning' || c) return 'learning'; return 'new'; }
 function seenLemmas() { // dictionary words met in the clips you have watched or done
@@ -791,10 +858,11 @@ document.addEventListener('click', e => {
     else if (S.view === 'ex') { const it = EX.items[EX.i]; if (it && it.l) ctx = {...ctx, fr: it.l.fr, en: it.l.en, cid: EX.cid, n: it.l.n}; }
     else if (S.view === 'review') { const d = S.prog.cardData[RV.id]; if (d && d.type === 's') { const l = clipLines(d.cid).find(x => x.n === d.n); ctx = {...ctx, fr: l.fr, en: l.en, cid: d.cid, n: d.n}; } }
     else if (S.view === 'words') ctx.shown = w.dataset.w;
+    else if (S.view === 'read') { const se = w.closest('[data-rs]'); if (se) { const [pi, si] = se.dataset.rs.split('.').map(Number); const t = readText(S.textOpen); const sn = t.panels[pi].s[si]; ctx = {...ctx, fr: sn.fr, en: sn.en}; const m = (t.panels[pi].still || '').match(/stills\/(e\d+c\d+)_(\d+)\.jpg/); if (m) { ctx.cid = m[1]; ctx.n = +m[2]; } } }
     showWord(w.dataset.w, ctx); return;
   }
   if (t.id === 'scrim') return hidePop();
-  const b = t.closest('button,[data-go],[data-clip],[data-ep],[data-cyc],[data-subline]'); if (!b) return;
+  const b = t.closest('button,[data-go],[data-clip],[data-ep],[data-cyc],[data-subline],[data-text]'); if (!b) return;
   const d = b.dataset;
   if (d.go) { sfx('tap'); return go(d.go); }
   if (d.ep) { S.epId = +d.ep; S.prog.lastEp = S.epId; saveProg(); return go('episode'); }
@@ -815,6 +883,13 @@ document.addEventListener('click', e => {
   if (d.grade) return grade(+d.grade);
   if (d.cardline) { const [cid, n] = d.cardline.split('|'); return playCardLine(cid, +n); }
   if (d.wf) { WF = d.wf; return render(); }
+  if (d.text) { S.textOpen = d.text; window.scrollTo(0, 0); return render(); }
+  if (d.closetext) { stopReadAloud(); S.textOpen = null; return render(); }
+  if (d.togtr) { S.showTr = !S.showTr; $('#reader').classList.toggle('showtr', S.showTr); b.classList.toggle('on', S.showTr); return; }
+  if (d.rsay) { const [pi, si] = d.rsay.split('.').map(Number); const sn = readText(S.textOpen).panels[pi].s[si]; stopReadAloud(); sayFr(sn.fr, 0.9); return; }
+  if (d.rtr) { const el = $(`[data-trl="${d.rtr}"]`); if (el) el.classList.toggle('on'); return; }
+  if (d.playall) { READ.on ? stopReadAloud() : readAloud(); return; }
+  if (d.finish) { finishText(d.finish); return; }
   if (d.cyc) { const k = d.cyc, st = lemmaStatus(k); S.prog.words[k] = st === 'known' ? 'learning' : 'known'; saveProg(); return render(); }
   // exercises
   if (d.exquit) { return go('clip', {clipId: EX.cid}); }
@@ -879,8 +954,8 @@ render = function () { _render(); fillStills(); };
 (async () => {
   S.prog = loadProg();
   try {
-    const [lex, ...eps] = await Promise.all([fetch('content/lex.json').then(r => r.json()), ...EPISODES.map(n => fetch(`content/e${String(n).padStart(2, '0')}.json`).then(r => r.json()))]);
-    S.lex = lex; eps.forEach(e => S.eps[e.id] = e);
+    const [lex, read, ...eps] = await Promise.all([fetch('content/lex.json').then(r => r.json()), fetch('content/read.json').then(r => r.json()).catch(() => ({texts: []})), ...EPISODES.map(n => fetch(`content/e${String(n).padStart(2, '0')}.json`).then(r => r.json()))]);
+    S.lex = lex; S.read = read.texts || []; eps.forEach(e => S.eps[e.id] = e);
     for (const n of EPISODES) { const p = await DB.get('kv', 'priv-' + n).catch(() => null); if (p) S.priv[n] = p; }
   } catch (e) { $('#app').innerHTML = `<div class="empty">Could not load the app data. ${esc(e.message)}</div>`; return; }
   if (!S.prog.allWordsV1) { // one-time: add the words left out of clips finished before every word became a card

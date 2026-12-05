@@ -1,0 +1,188 @@
+# Read section: my own stories and conversations built on each episode's words.
+# "#id|kind|episode|French title|English title", then sentences. Story: "French | English". Conversation: "SPEAKER | French | English".
+# A blank line starts a new picture panel (the picture is a still from the episode, chosen automatically).
+
+#s07|story|7|Le portrait de Robert|Robert's portrait
+Robert est un jeune homme américain. | Robert is a young American man.
+Il n'est pas gros, il est plutôt mince. | He isn't fat, he's rather slim.
+Mais c'est un garçon solide : il a les épaules larges et carrées. | But he's a sturdy guy: he has broad, square shoulders.
+
+Il mesure un mètre soixante-dix et il pèse soixante-dix kilos. | He's 1.70 m tall and he weighs 70 kilos.
+Il est plus grand que Mireille. | He's taller than Mireille.
+Mireille est plus petite que lui. | Mireille is shorter than him.
+
+Robert est très sportif. | Robert is very athletic.
+Il fait du ski nautique, du basket et du patin à roulettes. | He water-skis, plays basketball and roller-skates.
+Mireille, elle, fait du patin à glace. | Mireille, for her part, ice-skates.
+
+Robert a les cheveux noirs et les yeux marron. | Robert has black hair and brown eyes.
+Il n'a pas de barbe, et il n'a pas de moustache. | He has no beard, and he has no moustache.
+Il est brun. Mireille est blonde, et elle a les yeux bleus. | He's dark-haired. Mireille is blonde, and she has blue eyes.
+
+Au moral, Robert est calme et sociable. | In character, Robert is calm and sociable.
+Il est moins moqueur que Mireille, et il est plus indulgent. | He teases less than Mireille, and he's more forgiving.
+Ils sont très différents. | They're very different.
+Est-ce qu'ils vont se rencontrer ? Peut-être. Le hasard est si grand ! | Are they going to meet? Maybe. Chance is so great!
+
+#c07|conversation|7|Il est comment ?|What's he like?
+H | Tu connais le nouvel étudiant américain ? | Do you know the new American student?
+M | Oui, il s'appelle Robert. | Yes, his name is Robert.
+H | Il est comment ? Il est grand ? | What's he like? Is he tall?
+M | Il n'est pas très grand. Il fait un mètre soixante-dix. | He isn't very tall. He's 1.70 m.
+
+H | Il est blond ? | Is he blond?
+M | Non, il est brun. Il a les cheveux noirs et les yeux marron. | No, he's dark-haired. He has black hair and brown eyes.
+H | Il est sportif ? | Is he athletic?
+M | Oh oui, très sportif ! Il fait du basket et du ski nautique. | Oh yes, very athletic! He plays basketball and water-skis.
+
+H | Et au moral, comment est-il ? | And what's his character like?
+M | Il est gentil, calme et très sociable. | He's kind, calm and very sociable.
+H | Plus gentil que moi ? | Kinder than me?
+M | Ça, je ne sais pas ! | That, I don't know!
+
+#s08|story|8|La famille de Mireille|Mireille's family
+Aujourd'hui, Mireille présente sa famille. | Today Mireille introduces her family.
+Son père s'appelle François Belleau et sa mère s'appelle Madeleine. | Her father is called François Belleau and her mother is called Madeleine.
+Ils se sont mariés en 1964. | They got married in 1964.
+
+Mireille a deux sœurs : Cécile et Marie-Laure. | Mireille has two sisters: Cécile and Marie-Laure.
+Cécile est mariée avec Jean-Denis. | Cécile is married to Jean-Denis.
+Marie-Laure est la petite sœur. Elle est souvent occupée… et un peu agaçante. | Marie-Laure is the little sister. She's often busy… and a bit irritating.
+
+Mireille a beaucoup d'oncles, de tantes et de cousins. | Mireille has lots of uncles, aunts and cousins.
+Sophie n'est pas sa sœur, c'est sa cousine. Elle a dix-sept ans. | Sophie isn't her sister, she's her cousin. She's seventeen.
+Mireille préfère ses cousins Belleau, surtout Georges. | Mireille prefers her Belleau cousins, especially Georges.
+
+Tonton Guillaume est célibataire. Il n'a pas d'enfants. | Uncle Guillaume is single. He has no children.
+Il ne travaille pas, il a de l'argent, et il est toujours en vacances. | He doesn't work, he has money, and he's always on holiday.
+Il fait beaucoup de cadeaux. Il a de la chance ! | He gives lots of presents. He's lucky!
+
+Tante Georgette, elle, n'aime pas beaucoup les enfants. | Aunt Georgette doesn't like children much.
+Elle dit qu'ils sont agaçants et fatigants. | She says they're irritating and tiring.
+La grand-tante Amélie a soixante-dix ans. Elle est veuve : son mari est mort à la guerre. | Great-aunt Amélie is seventy. She's a widow: her husband died in the war.
+
+Mireille demande à Marie-Laure d'aller chercher son album de photos. | Mireille asks Marie-Laure to go and get her photo album.
+Sur la première photo, Mireille a six ans. | In the first photo, Mireille is six.
+C'est une grande famille, et tout le monde a une histoire ! | It's a big family, and everyone has a story!
+
+#c08|conversation|8|Tu as des frères et sœurs ?|Do you have brothers and sisters?
+R | Tu as des frères et sœurs ? | Do you have brothers and sisters?
+M | Oui, j'ai deux sœurs. Cécile est mariée, et Marie-Laure a dix ans. | Yes, I have two sisters. Cécile is married, and Marie-Laure is ten.
+R | Moi, je n'ai pas de frère, et pas de sœur. | Me, I have no brother and no sister.
+M | Tu es fils unique ? | You're an only child?
+
+R | Oui. Mes parents sont divorcés. | Yes. My parents are divorced.
+M | Ah… Et tu as des cousins ? | Ah… And do you have cousins?
+R | Non, pas beaucoup. Et toi ? | No, not many. And you?
+M | Oh là là, j'ai beaucoup de cousins ! Ma famille est immense. | Oh my, I have lots of cousins! My family is huge.
+
+R | Tu as des oncles et des tantes sympathiques ? | Do you have nice uncles and aunts?
+M | Tonton Guillaume est très gentil. Il est célibataire, et il adore les enfants. | Uncle Guillaume is very kind. He's single, and he loves children.
+R | Il a de la chance, ton oncle ! | He's lucky, your uncle!
+M | Oui. Et il fait des cadeaux à tout le monde ! | Yes. And he gives presents to everyone!
+
+#s09|story|9|Il pleut en Bretagne|It's raining in Brittany
+Il y a deux ans, Mireille et ses sœurs étaient en vacances en Bretagne. | Two years ago, Mireille and her sisters were on holiday in Brittany.
+Leurs cousins Georges et Yvonne étaient avec elles. | Their cousins Georges and Yvonne were with them.
+La maison n'était pas à eux : elle était louée. | The house wasn't theirs: it was rented.
+
+Il pleuvait. Ça faisait trois jours qu'il pleuvait ! | It was raining. It had been raining for three days!
+On ne pouvait pas faire de planche à voile ou de bateau. | You couldn't windsurf or go boating.
+Les enfants s'ennuyaient. | The children were bored.
+
+Alors Mireille a eu une idée : jouer aux portraits. | So Mireille had an idea: playing portraits.
+Une personne fait le portrait de quelqu'un de la famille. Les autres devinent. | One person describes someone in the family. The others guess.
+Marie-Laure préférait les dames. C'est moins compliqué ! | Marie-Laure preferred draughts. It's less complicated!
+
+Yvonne a fait le portrait de Tonton Guillaume : toujours bronzé et de bonne humeur. | Yvonne described Uncle Guillaume: always tanned and in a good mood.
+Georges a fait le portrait de Madame Belleau, très élégante. | Georges described Madame Belleau, very elegant.
+Il a dit que Mireille ressemblait à sa mère. Quel galant ! | He said Mireille looked like her mother. How gallant!
+
+À quatre heures, c'était l'heure du goûter. | At four o'clock, it was snack time.
+Marie-Laure est allée chercher de l'Orangina, de la limonade et des biscuits bretons. | Marie-Laure went to get some Orangina, lemonade and Breton biscuits.
+Patatras ! Elle a tout fait tomber. | Crash! She dropped everything.
+« Ce n'est pas grave, ne pleure pas », a dit Cécile. | "It doesn't matter, don't cry," said Cécile.
+
+#c09|conversation|9|Qu'est-ce qu'on fait ?|What shall we do?
+ML | Il pleut encore ! Qu'est-ce qu'on fait ? | It's raining again! What shall we do?
+M | On peut jouer aux cartes. | We can play cards.
+ML | Non, c'est ennuyeux. | No, it's boring.
+M | Alors, on joue aux portraits ? | Then shall we play portraits?
+
+ML | Comment on joue ? | How do you play?
+M | Je fais le portrait de quelqu'un, et tu devines qui c'est. | I describe someone, and you guess who it is.
+ML | D'accord ! Il est grand ? | OK! Is he tall?
+M | Oui, il est grand, il a les joues rondes, et il est toujours de bonne humeur. | Yes, he's tall, he has round cheeks, and he's always in a good mood.
+
+ML | C'est Tonton Guillaume ! | It's Uncle Guillaume!
+M | Bravo ! À toi, maintenant. | Well done! Your turn now.
+ML | Euh… j'ai faim. On prend le goûter ? | Um… I'm hungry. Shall we have a snack?
+M | Bonne idée ! | Good idea!
+
+#s10|story|10|Le jeu des portraits continue|The portrait game goes on
+Il pleut toujours en Bretagne. À Paris, il fait beau ! | It's still raining in Brittany. In Paris the weather is fine!
+Les enfants jouent aux portraits pour passer le temps. | The children play portraits to pass the time.
+Marie-Laure veut savoir qui était le portrait de Georges. | Marie-Laure wants to know who Georges's portrait was.
+
+Mireille fait un portrait : il a un œil qui regarde vers Brest. | Mireille does a portrait: he has one eye looking towards Brest.
+C'est l'oncle Victor : il louche un peu ! | It's Uncle Victor: he squints a little!
+Cécile dit que l'oncle Henri se rase la tête parce qu'il devient chauve. | Cécile says Uncle Henri shaves his head because he's going bald.
+
+Puis Mireille fait le portrait de la tante Amélie. | Then Mireille describes Aunt Amélie.
+Elle n'a pas de menton, et elle parle toujours de son pauvre mari. | She has no chin, and she always talks about her poor husband.
+Georges devine tout de suite. | Georges guesses straight away.
+
+Georges fait le portrait d'un homme avec un nez monumental. | Georges describes a man with a huge nose.
+Personne ne devine : c'est son professeur de maths ! | Nobody guesses: it's his maths teacher!
+« Ce n'est pas du jeu ! Personne ne le connaît ! » crie Mireille. | "That's not fair! Nobody knows him!" shouts Mireille.
+
+Mireille voudrait aller au cinéma voir Le Genou de Claire. | Mireille would like to go to the cinema to see Claire's Knee.
+Mais Jean-Denis arrive : « Il ne pleut plus ! On fait du bateau ? » | But Jean-Denis arrives: "It's stopped raining! Shall we go sailing?"
+Mireille part avec lui. Cécile lui donne son ciré. | Mireille leaves with him. Cécile gives her her raincoat.
+
+#c10|conversation|10|Qui est-ce ?|Who is it?
+G | Je fais un portrait. Il a un nez énorme. | I'll do a portrait. He has a huge nose.
+Y | Un nez énorme ? Il est vieux ? | A huge nose? Is he old?
+G | Non, pas très vieux. Il porte des lunettes. | No, not very old. He wears glasses.
+Y | Il a une moustache ? | Does he have a moustache?
+
+G | Oui, une moustache tombante. Et il n'est pas très beau. | Yes, a drooping moustache. And he isn't very handsome.
+M | Je ne vois pas… C'est quelqu'un de la famille ? | I can't think… Is it someone in the family?
+G | Non. C'est mon prof de maths ! | No. It's my maths teacher!
+M | Ce n'est pas du jeu ! On ne le connaît pas ! | That's not fair! We don't know him!
+
+#s11|story|11|La rencontre au Luxembourg|The meeting in the Luxembourg Gardens
+Le 28 mai, un jeune Américain arrive à Paris. C'est Robert. | On 28 May, a young American arrives in Paris. It's Robert.
+Il prend un taxi et il descend dans un petit hôtel du Quartier latin. | He takes a taxi and stays at a small hotel in the Latin Quarter.
+
+Le lendemain, c'est un beau jour de printemps. Il fait beau, le ciel est bleu. | The next day is a beautiful spring day. The weather's fine, the sky is blue.
+Il y a une grève d'étudiants. | There's a student strike.
+Mireille vient de sortir de l'Institut d'art et d'archéologie. | Mireille has just come out of the Institute of Art and Archaeology.
+Elle se repose sur une chaise au jardin du Luxembourg. | She's resting on a chair in the Luxembourg Gardens.
+
+Un jeune homme s'approche. Il a l'air de s'ennuyer. | A young man comes closer. He looks bored.
+« Quel beau temps ! Pas un nuage ! » dit-il. | "What lovely weather! Not a cloud!" he says.
+Mireille fait semblant de ne pas le voir. Elle regarde le ciel. | Mireille pretends not to see him. She looks at the sky.
+
+Le jeune homme est très bavard. Il parle de la neige, des fleurs, des feuilles mortes… | The young man is very chatty. He talks about snow, flowers, dead leaves…
+Il dit qu'elle a une jolie jupe, et qu'elle vient de chez Dior. | He says she has a pretty skirt, and that it comes from Dior.
+« Je ne me trompe jamais », dit-il. | "I'm never wrong," he says.
+
+Mais il se trompe ! « Prisunique », répond Mireille. | But he's wrong! "Prisunique," Mireille answers.
+Il se présente : « Je m'appelle Jean-Pierre Bourdon. » | He introduces himself: "My name is Jean-Pierre Bourdon."
+Mireille le trouve ennuyeux. Ce n'est pas Robert ! | Mireille finds him boring. It isn't Robert!
+
+#c11|conversation|11|Quel beau temps !|What lovely weather!
+JP | Quel beau temps, n'est-ce pas ? | Lovely weather, isn't it?
+M | … | …
+JP | Vous venez souvent ici ? | Do you come here often?
+M | Quelquefois. | Sometimes.
+
+JP | Moi, j'aime beaucoup le Luxembourg, même quand il pleut. | I love the Luxembourg, even when it rains.
+M | Ah bon. | Oh really.
+JP | Vous avez une très jolie jupe. Elle vient de chez Dior ? | You have a very pretty skirt. Is it from Dior?
+M | Non, de Prisunique. | No, from Prisunique.
+
+JP | Elle est ravissante quand même. Permettez-moi de me présenter : Jean-Pierre. | It's lovely all the same. Allow me to introduce myself: Jean-Pierre.
+M | Excusez-moi, je dois partir. Au revoir ! | Excuse me, I have to go. Goodbye!
+JP | Déjà ? Mais… | Already? But…

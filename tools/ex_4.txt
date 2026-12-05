@@ -689,3 +689,35 @@ Nous sommes fatigués. | We're tired.
 @œil
 Il a un œil au beurre noir. | He has a black eye.
 ! Plural **les yeux**.
+@bravo
+Bravo, c'est parfait ! | Well done, that's perfect!
+@déjà
+Tu as déjà mangé ? | Have you eaten already?
+Déjà ? | Already?
+@lendemain
+Le lendemain, il a plu. | The next day, it rained.
+@partir
+Je pars demain. | I'm leaving tomorrow.
+Le train part à 8 heures. | The train leaves at 8.
+! *je pars, nous partons*; past *je suis parti(e)* (with *être*).
+@revoir
+Au revoir, madame ! | Goodbye, ma'am!
+@unique
+Je suis fils unique. | I'm an only child.
+@élégant
+Elle est très élégante. | She's very elegant.
+@faim
+J'ai faim ! | I'm hungry!
+! "I'm hungry" = **j'ai faim** (with *avoir*), never *je suis faim*.
+@devoir#v
+Je dois partir. | I have to go.
+Tu dois manger. | You must eat.
+! Irregular: *je dois, nous devons, ils doivent*. *Je dois partir* is the polite way to leave.
+@excuser
+Excusez-moi, où est la gare ? | Excuse me, where is the station?
+! **Excusez-moi** to get someone's attention; **pardon** for a small bump.
+@dix-sept
+J'ai dix-sept ans. | I'm seventeen.
+@soixante-dix
+Soixante-dix euros. | Seventy euros.
+! French counts 70 as 60 + 10: *soixante-dix*, 71 *soixante et onze*.
