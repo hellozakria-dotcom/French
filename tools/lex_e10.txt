@@ -1,0 +1,170 @@
+=LEMMAS
+ainsi|adv||so, thus; et ainsi de suite = and so on|a(n)-SEE|
+alpinisme|n|m|mountaineering|al-pee-NEESM|
+amuser|v||to amuse; s'amuser = to have fun|ah-mü-ZAY|conj=amuser
+assurer|v||to assure; je t'assure = I promise you|ah-sü-RAY|conj=assurer
+bonhomme|n|m|fellow, guy; bonhomme de neige = snowman|boh-NOM|
+bouche|n|f|mouth|BOOSH|
+bras|n|m|arm|BRAH|
+bébé|n|m|baby|bay-BAY|
+bêtement|adv||stupidly|bet-MAH(N)|
+cacher|v||to hide|kah-SHAY|conj=cacher
+chauve|adj||bald|SHOHV|
+cheville|n|f|ankle|shuh-VEE-yuh|
+ciné-club|n|m|film club|see-nay-KLUB|
+cinéma|n|m|cinema|see-nay-MAH|
+ciré|n|m|oilskin raincoat|see-RAY|pl=cirés
+colle|n|f|glue|KOL|
+collé|adj||stuck, flat (ears)|koh-LAY|f=collée; fpl=collées
+continuer|v||to continue, to go on|koh(n)-tee-NWAY|conj=continuer
+cour|n|f|court (of a king); courtyard|KOOR|
+crier|v||to shout|kree-YAY|conj=crier
+crochet|n|m|hook|kroh-SHE|
+crochu|adj||hooked|kroh-SHÜ|f=crochue
+derrière|prep||behind|de-RYER|
+direction|n|f|direction|dee-rek-SYOH(N)|
+donner|v||to give; (a film) to show|doh-NAY|conj=donner
+dos|n|m|back|DOH|
+doute|n|m|doubt; sans doute = probably, no doubt|DOOT|
+droit|adj||straight; right (side)|DRWAH|f=droite
+drôle|adj||funny; un drôle de … = a strange …|DROHL|
+décider|v||to decide|day-see-DAY|conj=décider
+décollé|adj||sticking out (ears)|day-koh-LAY|f=décollée; fpl=décollées
+défunt|adj||late, deceased|day-FA(N)|f=défunte
+extrêmement|adv||extremely|eks-trem-MAH(N)|
+facile|adj||easy|fah-SEEL|pl=faciles
+film|n|m|film, movie|FEELM|pl=films
+fâché|adj||angry|fah-SHAY|f=fâchée
+gauche|adj||left|GOHSH|
+genou|n|m|knee|zhuh-NOO|pl=genoux
+génie|n|m|genius|zhay-NEE|
+général|n|m|en général = in general|zhay-nay-RAL|
+immense|adj||huge|ee-MAH(N)S|
+lancer|v||to throw|lah(n)-SAY|conj=lancer
+lentement|adv||slowly|lah(n)t-MAH(N)|
+lever|v||to raise; ça se lève = it's clearing up|luh-VAY|conj=lever
+loucher|v||to squint|loo-SHAY|conj=loucher
+marin|n|m|sailor|mah-RA(N)|pl=marins
+maths|n|f|maths (short for mathématiques)|MAT|
+mathématiques|n|f|mathematics|mah-tay-mah-TEEK|
+maximum|n|m|maximum|mak-see-MUM|
+merci|intj||thank you|mer-SEE|
+mieux|adv||better; il vaut mieux = it's better to; ça vaut mieux = that's better|MYUH|
+milieu|n|m|middle|mee-LYUH|
+minute|n|f|minute|mee-NÜT|pl=minutes
+monument|n|m|monument|moh-nü-MAH(N)|
+monumental|adj||monumental|moh-nü-mah(n)-TAL|
+neige|n|f|snow|NEZH|
+nouveau|adj||new|noo-VOH|f=nouvelle; pl=nouveaux
+orteil|n|m|toe|or-TAY|
+parapluie|n|m|umbrella|pah-rah-PLWEE|
+peine|n|f|trouble; ce n'est pas la peine = there's no point|PEN|
+pied|n|m|foot; bête comme ses pieds = as thick as two short planks|PYAY|pl=pieds
+porte|n|f|door|PORT|pl=portes
+porter|v||to wear; to carry|por-TAY|conj=porter
+prof|n|m|teacher (casual)|PROF|
+professeur|n|m|teacher, professor|proh-fe-SUHR|
+proposer|v||to suggest|proh-poh-ZAY|conj=proposer
+près|adv||near; rasé de près = close-shaven|PRE|
+pull|n|m|sweater, jumper|PÜL|
+rappeler|v||to remind; se rappeler = to remember|rah-PLAY|conj=rappeler
+raser|v||to shave|rah-ZAY|conj=raser
+rasé|adj||shaved|rah-ZAY|f=rasée
+salut|intj||hi! / bye! (to friends)|sah-LÜ|
+scène|n|f|scene|SEN|
+soir|n|m|evening; ce soir = tonight|SWAR|
+sorte|n|f|kind, sort|SORT|pl=sortes
+stupidement|adv||stupidly|stü-peed-MAH(N)|
+suffire|v||to be enough; ça suffit = that's enough|sü-FEER|conj=suffire
+suivant|adj||next, following|swee-VAH(N)|f=suivante
+suivre|v||to follow|SWEEVR|conj=suivre
+tiens|intj||here! look! (to a friend); tenez (polite)|TYA(N)|
+titre|n|m|title|TEETR|
+tombant|adj||drooping|toh(n)-BAH(N)|f=tombante; fpl=tombantes
+touriste|n|m|tourist|too-REEST|pl=touristes
+téléphoner|v||to phone|tay-lay-foh-NAY|conj=téléphoner
+vache|n|f|cow; (adj., casual) mean|VASH|pl=vaches
+valoir|v||to be worth; il vaut mieux = it's better to|vah-LWAR|conj=valoir
+vers|prep||towards|VER|
+vieux|adj||old; mon vieux = old man (friendly)|VYUH|f=vieille
+vingt|num||twenty|VA(N)|
+vite|adv||quickly, fast|VEET|
+vous-même|pron||yourself|voo-MEM|
+énorme|adj||enormous|ay-NORM|
+voir|v||to see|VWAR|conj=voir
+Balzac|name|m|Balzac (French novelist)|bal-ZAK|
+Bordeaux|name||Bordeaux (city in the south-west)|bor-DOH|
+Brest|name||Brest (city at the tip of Brittany)|BREST|
+Claire|name|f|Claire|KLER|
+Cyrano|name|m|Cyrano de Bergerac (famous for his big nose)|see-rah-NOH|
+Delapierre|name|m|Delapierre (Georges's maths teacher)|duh-lah-PYER|
+Eiffel|name||la tour Eiffel = the Eiffel Tower|e-FEL|
+France|name|f|France|FRAH(N)S|
+Paris|name||Paris|pah-REE|
+Angleterre|name|f|England|ah(n)-gluh-TER|
+Milo|name||la Vénus de Milo|mee-LOH|
+Rohmer|name|m|Éric Rohmer (film director)|roh-MER|
+Simone|name|f|Simone|see-MON|
+=FORMS
+propose|proposer|il/elle form: suggests
+amuse|amuser|on s'amuse = we have fun
+assure|assurer|je t'assure = I promise you
+attend|attendre|il/elle form: waits
+attendent|attendre|ils form: (they) wait
+attendez|attendre|vous form: (you) wait
+attendons|attendre|nous form: (we) wait
+attends-moi|attendre|wait for me!
+cache|cacher|je/il form: hide(s)
+cherches|chercher|tu form: (you) look for
+collées|collé|feminine plural
+connaît|connaître|il/elle form: knows
+continue|continuer|on continue ? = shall we carry on?
+décide|décider|il/elle form: decides
+décollées|décollé|feminine plural
+dites|dire|vous form / command: say! — irregular (not "disez")
+donne|donner|il/on form: on donne un film = a film is showing
+droite|droit|feminine: right
+lance|lancer|il/elle form: throws
+lit|lire|il/elle form: reads
+louche|loucher|il/elle form: squints
+lève|lever|ça se lève = it's clearing up
+nouveaux|nouveau|masculine plural
+nouvelle|nouveau|feminine
+parlent|parler|ils form: (they) speak
+parlons|parler|nous form: (we) speak
+portent|porter|ils form: (they) wear
+rappelez|rappeler|vous vous rappelez = you remember
+rase|raser|il se rase = he shaves
+rasée|rasé|feminine
+regardent|regarder|ils form: (they) look
+suffit|suffire|ça suffit = that's enough
+suivant|suivant|
+suivent|suivre|ils form: (they) follow
+tombantes|tombant|feminine plural
+vas-tu|aller|comment vas-tu ? = how are you? (friend)
+vaut|valoir|il vaut mieux / ça vaut mieux = it's better
+venez|venir|vous form: (you) come; vous venez ? = are you coming?
+venons|venir|nous form: (we) come
+viennent|venir|ils form: (they) come
+vient|venir|il/elle form: comes
+vois|voir|je/tu form: (I) see; je ne vois pas = I don't know (who it is)
+était|être|imperfect: was
+=CONJ
+amuser|j'amuse|tu amuses|il amuse|nous amusons|vous amusez|ils amusent
+assurer|j'assure|tu assures|il assure|nous assurons|vous assurez|ils assurent
+cacher|je cache|tu caches|il cache|nous cachons|vous cachez|ils cachent
+continuer|je continue|tu continues|il continue|nous continuons|vous continuez|ils continuent
+crier|je crie|tu cries|il crie|nous crions|vous criez|ils crient
+donner|je donne|tu donnes|il donne|nous donnons|vous donnez|ils donnent
+lancer|je lance|tu lances|il lance|nous lançons|vous lancez|ils lancent
+lever|je lève|tu lèves|il lève|nous levons|vous levez|ils lèvent
+loucher|je louche|tu louches|il louche|nous louchons|vous louchez|ils louchent
+porter|je porte|tu portes|il porte|nous portons|vous portez|ils portent
+proposer|je propose|tu proposes|il propose|nous proposons|vous proposez|ils proposent
+rappeler|je rappelle|tu rappelles|il rappelle|nous rappelons|vous rappelez|ils rappellent
+raser|je rase|tu rases|il rase|nous rasons|vous rasez|ils rasent
+suffire|je suffis|tu suffis|il suffit|nous suffisons|vous suffisez|ils suffisent
+suivre|je suis|tu suis|il suit|nous suivons|vous suivez|ils suivent
+téléphoner|je téléphone|tu téléphones|il téléphone|nous téléphonons|vous téléphonez|ils téléphonent
+valoir|je vaux|tu vaux|il vaut|nous valons|vous valez|ils valent
+voir|je vois|tu vois|il voit|nous voyons|vous voyez|ils voient

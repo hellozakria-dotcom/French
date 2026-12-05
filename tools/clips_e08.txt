@@ -1,0 +1,150 @@
+@1|L'arbre généalogique|The family tree|8|**l'arbre généalogique de Mireille** = Mireille's family tree. French has no "'s": you say *the tree **of** Mireille*. And *le* + a vowel → **l'**: *l'arbre*.
+Q|What will the class study today?|Mireille's family|Trees in Paris|Christmas
+Q|What is "un arbre de Noël"?|A Christmas tree|A dead tree|A family tree
+@2|Adolphe Belleau|Adolphe Belleau|12|Dates: **en 1912** = in 1912. Say it *mille neuf cent douze* (one thousand nine hundred twelve). The story is told in the present (*épouse* = marries) even though it's in the past — very common in French.
+Q|Whom does Adolphe Belleau marry?|Eugénie Daubois|Jeanne Langlois|Madeleine Pothier
+Q|How many children do they have?|Two|Five|Three
+@3|Cinq enfants|Five children|16|**deux filles … trois garçons**: *fille* means both **girl** and **daughter**; *garçon* means **boy** (for "son" French uses *fils*, clip 26).
+Q|How many children do Anatole and Jeanne have?|Five|Two|Three
+Q|Which of these is one of their sons?|Guillaume|Georgette|Paulette
+@4|François et Madeleine|François and Madeleine|18|**François Belleau épouse Madeleine Pothier** — *épouser* = to marry (someone), no preposition: *il épouse Madeleine*. Another way: *il se marie avec Madeleine*.
+Q|Who are Mireille's sisters?|Cécile and Marie-Laure|Yvonne and Sophie|Georgette and Paulette
+Q|What year did François marry Madeleine?|1964|1912|1937
+@5|La fille de François|François's daughter|21|**la fille de François et Madeleine** = François and Madeleine's daughter — again *de* instead of "'s".
+Q|Whose daughter is Mireille?|François and Madeleine's|Armand and Arlette's|Anatole and Jeanne's
+Q|"De même" means…|In the same way|Of course|However
+@6|Fille, petite-fille…|Daughter, granddaughter…|28|Generations: **fille** (daughter) → **petite-fille** (granddaughter) → **arrière-petite-fille** (great-granddaughter). Same with **fils → petit-fils → arrière-petit-fils**.
+Q|Whose daughter is Yvonne?|Armand and Arlette's|François and Madeleine's|Henri's
+Q|What is Mireille to Adolphe Belleau?|His great-granddaughter|His granddaughter|His niece
+@7|La famille maternelle|Mum's side of the family|34|**C'est qui, la mère de Mireille ?** — spoken French often puts *qui* at the end and repeats the subject after a comma. Formal version: *Qui est la mère de Mireille ?*
+Q|What does "maternelle" mean here?|On the mother's side|On the father's side|In the kitchen
+Q|Who is Mireille's mother?|Madeleine Belleau|Louise Pothier|Lucie Pothier
+@8|La grand-mère|The grandmother|37|**la grand-mère** — careful: *grand* doesn't take *-e* in *grand-mère* (an old form kept in the word). The plural is *les grands-mères*.
+Q|Who is Louise Pothier?|Madeleine's mother, Mireille's grandmother|Mireille's aunt|Mireille's sister
+Q|Who is Lucie Pothier to Mireille?|Her great-grandmother|Her cousin|Her mother
+@9|Sa sœur ? Non, sa cousine|Her sister? No, her cousin|44|**Ce n'est pas sa sœur, c'est sa cousine.** *sa* = her, because **sœur** and **cousine** are feminine. In French *son/sa/ses* agree with the thing owned, not with the owner.
+Q|Is Sophie Mireille's sister?|No, her cousin|Yes|No, her aunt
+Q|Who are Mireille's sisters?|Cécile and Marie-Laure|Sophie and Yvonne|Juliette and Louise
+@10|Son cousin, son oncle|Her cousin, her uncle|47|**c'est son cousin** — *son* because *cousin* is masculine, even though Mireille is a woman. *son* = his **or** her.
+Q|Who is Philippe Pothier to Mireille?|Her cousin|Her brother|Her uncle
+Q|Who is Henri Pothier to Mireille?|Her uncle|Her father|Her grandfather
+@11|Vous pouvez nous présenter votre famille ?|Can you introduce your family?|54|**vous pouvez nous présenter …?** = can you introduce … to us? *nous* (to us) goes **before** the infinitive *présenter*. **Ça ne vous ennuie pas ?** = you don't mind?
+Q|What does the teacher ask Mireille?|To introduce her family|To show her house|To sing a song
+Q|Is almost everyone there?|Yes|No, nobody|Only her parents
+@12|Marie-Laure, viens !|Marie-Laure, come here!|66|**je te dis de venir tout de suite** = I'm telling you to come right now. *dire **de** + infinitive* = to tell someone to do something. *tout de suite* = right away.
+Q|Who is Jean-Denis?|Cécile's husband|Mireille's brother|Mireille's uncle
+Q|Why doesn't Marie-Laure come at first?|She's busy|She's asleep|She's angry
+@13|Veuve, veuf|Widow, widower|70|Age uses **avoir**: **Elle a 70 ans** = she is 70 (literally "she has 70 years"). Never *elle est 70*.
+Q|How old is great-aunt Amélie?|70|85|54
+Q|How did Amélie's husband die?|In the war|Of cancer|In an accident
+@14|Il a de la chance|He's lucky|79|**avoir de la chance** = to be lucky (literally "to have some luck"). *de la* = "some" before a feminine noun you can't count.
+Q|Why is Uncle Guillaume always on holiday?|He doesn't work, he has money|He's a teacher|He's ill
+Q|What does Guillaume have a lot of?|Connections|Children|Debts
+@15|Il est célibataire|He's single|81|**Il n'a pas d'enfants** — after *ne … pas*, **des** becomes **de** (*d'* before a vowel): *il a des enfants → il n'a pas d'enfants*.
+Q|Is Uncle Guillaume married?|No, he's single|Yes|He's a widower
+Q|What does Aunt Georgette say about Guillaume's presents?|It's easy when you have money|He's very generous|He never brings any
+@16|Tante Georgette|Aunt Georgette|89|**même ses neveux et nièces** = even her nephews and nieces. *ses* is the plural of *son/sa*. *neveu → neveux* (plural in *-x*).
+Q|What does Aunt Georgette think of children?|They're irritating and tiring|They're wonderful|They're quiet
+Q|Who isn't there today?|Paulette, Victor and the grandparents|Guillaume and Georgette|Cécile and Jean-Denis
+@17|Va chercher mon album|Go and get my album|97|**Va chercher mon album** = go and get my album. The *tu* command of *aller* is **va** (no *-s*). *aller chercher* = to go and fetch.
+Q|What does Mireille want Marie-Laure to fetch?|Her album|Her shoes|Her phone
+Q|What does Marie-Laure say?|You're annoying me|OK, right away|I don't know where it is
+@18|Moi à 6 ans|Me at 6|99|**moi à 6 ans** = me at age 6 — *à* + age. *Ça, c'est …* = that's … (very common when pointing at photos).
+Q|Where was Mireille's birth announced?|In Le Figaro|On the radio|At school
+Q|What is in the first photo?|Mireille at 6|Mireille's mother|Hubert
+@19|Sophie, une Pothier|Sophie, a Pothier|102|**nous sommes nés le même jour** = we were born on the same day. *naître* (to be born) uses **être** in the past: *je suis né(e)*, *nous sommes nés*.
+Q|Why do Mireille and Hubert have the same age?|They were born the same day|They're twins|They're cousins
+Q|Which cousins does Mireille prefer?|Her Belleau cousins, especially Georges|Sophie|Philippe
+@20|Un sale caractère|A nasty temper|111|**un sale caractère** = a nasty temper. *sale* means "dirty" after a noun (*des mains sales*) but "nasty" **before** it.
+Q|How old is Sophie?|17|16|20
+Q|Who is "monsieur de Cro-Magnon"?|A joke: a prehistoric "ancestor"|Mireille's real grandfather|Her teacher
+@21|Je te présente…|Let me introduce…|124|**Je te présente …** = let me introduce … to you (friendly). Formal: *Je vous présente …*. *te/vous* = to you, placed before the verb.
+Q|What is Mireille doing today?|Introducing her family|Studying maths|Travelling
+Q|Who is Monsieur Parcrand?|The new head of the technical department|Mireille's father|A teacher
+@22|Tout le monde est là|Everyone's here|128|**tout le monde** = everyone. It is grammatically **singular**: *tout le monde **est** là* (not *sont*).
+Q|How does Jean-Pierre Landru introduce himself?|Permettez-moi de me présenter|Je te présente|Bonjour, ça va?
+Q|"Presque tout le monde" means…|Almost everyone|Everyone|Nobody
+@23|Son père, sa mère|Her father, her mother|133|**son père, sa mère**: the choice depends on the noun — *père* is masculine → *son*; *mère* is feminine → *sa*. It does **not** depend on whether the owner is a man or a woman.
+Q|Why "son arrière-grand-mère" and not "sa"?|Because it starts with a vowel|Because she's old|Because it's masculine
+Q|What do they all have in the film scene?|Dark glasses|Hats|Umbrellas
+@24|Mon cousin, ton cousin, son cousin|My, your, his/her cousin|136|Before a feminine noun starting with a **vowel**, French uses **son/mon/ton**, not *sa*: *son amie*, *mon amie*. It just sounds better: *sa amie* is impossible.
+Q|How do you say "her (female) friend"?|son amie|sa amie|ses amie
+Q|Is "la cuisine" a family member?|No, it's the kitchen|Yes, a cousin|Yes, an aunt
+@25|Sa tante, son oncle|Her aunt, her uncle|144|**sa tante, son oncle** — *tante* is feminine → *sa*; *oncle* is masculine (and starts with a vowel) → *son*.
+Q|"Son grand-oncle" is…|her great-uncle|her grandfather|her cousin
+Q|Which is feminine?|tante|oncle|grand-père
+@26|Un fils ? Non !|A son? No!|151|**Elle n'a pas de fils** = she has no son. *fils* (son) is pronounced "feess" — the *l* is silent, the *s* is heard. The plural is the same: *des fils*.
+Q|How many daughters does Madame Belleau have?|Three|Two|One
+Q|Does Madame Belleau have a son?|No|Yes, one|Yes, two
+@27|Les petits-enfants|The grandchildren|156|**Je suis sa mère** = I'm her mother. *sa* because *mère* is feminine.
+Q|What is "les petits-enfants"?|The grandchildren|The little children|The cousins
+Q|What does the woman say at last?|Yes, she's my daughter|No, she's my niece|She's my sister
+@28|Son amie Colette|Her friend Colette|166|**ses amis, ses sœurs, ses parents, ses cousins**: in the plural there is only one form, **ses**, for masculine and feminine.
+Q|Who is Colette?|Mireille's friend|Mireille's sister|Mireille's aunt
+Q|What is the plural of "son/sa"?|ses|sons|sas
+@29|Célibataire|Single|170|**célibataire** is the same for a man and a woman: *il est célibataire, elle est célibataire*. Adjectives ending in *-e* don't change in the feminine.
+Q|Who is single?|Aunt Georgette and Uncle Guillaume|Aunt Amélie|Mireille's parents
+Q|Why is Aunt Amélie a widow?|Her husband died in the war|She's divorced|She never married
+@30|Veuf, veuve|Widower, widow|181|**veuf → veuve**: masculine **-f** → feminine **-ve** (like *vif → vive*, *sportif → sportive*).
+Q|Who is a widower?|Uncle Casimir|Uncle Guillaume|Jean-Denis
+Q|What is the feminine of "veuf"?|veuve|veufe|veuffe
+@31|Divorcé|Divorced|183|**il n'est pas veuf, il est divorcé** — notice the rhythm *ne … pas …, il est …*: a negative followed by the correction. Very useful pattern.
+Q|Is this man a widower?|No, he's divorced|Yes|He's married
+Q|"Divorcé" for a woman is…|divorcée|divorceuse|divorcé
+@32|Des loisirs|Free time|186|**il a des loisirs** = he has free time / leisure activities. **lui, il n'a pas de loisirs** — *lui* adds emphasis: "as for **him**, he has no free time".
+Q|Why does Uncle Guillaume have free time?|He doesn't work|He's retired from school|He's ill
+Q|What is in the suitcase?|A fortune|Clothes|Books
+@33|Toujours en vacances|Always on holiday|192|**être en vacances** = to be on holiday. *vacances* is always **plural** in this meaning: *les vacances*.
+Q|Where is Uncle Guillaume always?|On holiday|At work|At school
+Q|Who else is lucky?|Marie-Laure|Aunt Georgette|The teacher
+@34|T'as de la chance !|You're lucky!|199|**T'as** = *tu as* in casual speech. You'll hear it a lot; write *tu as*.
+Q|What does "Choisis" mean?|Pick one|Look|Wait
+Q|"T'as de la chance" means…|You're lucky|You're late|You're wrong
+@35|Des cadeaux|Presents|204|**avec des cadeaux** — *cadeau → cadeaux*: nouns in **-eau** make the plural with **-x** (*bateau → bateaux*, *neveu → neveux*).
+Q|What does Guillaume always bring?|Presents|Flowers|Bread
+Q|Whom does he especially love?|Children|Dogs|Teachers
+@36|Vous avez des enfants ?|Do you have children?|208|Three ways to ask the same question: **Vous avez des enfants ?** (voice), **Est-ce que vous avez des enfants ?** (est-ce que), **Avez-vous des enfants ?** (inversion).
+Q|Why does the first woman have no children?|She's not married|She's too young|She doesn't like children
+Q|How many children does the second woman have?|Three|Two|One
+@37|Neveux et nièces|Nephews and nieces|220|**une nièce de Tonton Guillaume** = one of Uncle Guillaume's nieces. *une* (not *la*) because he has several.
+Q|What is Marie-Laure to Uncle Guillaume?|His niece|His daughter|His granddaughter
+Q|What is Georges to Uncle Guillaume?|His nephew|His son|His brother
+@38|Agaçant|Irritating|228|**tu m'agaces** = you're getting on my nerves. *m'* = *me* before a vowel; the pronoun goes **before** the verb.
+Q|Why is it lucky that Georgette has no children?|She finds children irritating|She has no time|She's always travelling
+Q|"Tu m'agaces" means…|You're getting on my nerves|You're making me laugh|You're helping me
+@39|Agaçants et fatigants|Irritating and tiring|229|**trouver + noun + adjective** = to find something …: *elle trouve les enfants agaçants*. The adjective agrees with *enfants* (masculine plural → *-s*).
+Q|What does Georgette find children?|Irritating and tiring|Funny and nice|Quiet and calm
+Q|"Les enfants ennuient Tante Georgette" means…|Children bother Aunt Georgette|Children love Aunt Georgette|Children visit Aunt Georgette
+@40|Ennuyer, embêter|To bother, to annoy|237|**tu m'ennuies / tu m'embêtes** = you're bothering me / annoying me. *ennuyer* is neutral; *embêter* is more casual.
+Q|What is the verb in "tu m'ennuies"?|ennuyer|ennuier|ennui
+Q|Why does Marie-Laure say "Tu m'embêtes"?|Mireille asks her to fetch the album|Mireille takes her toy|Mireille is singing
+@41|Occupé(e)|Busy|245|**elle est occupée / il est occupé**: the past participle used as an adjective agrees — feminine *-e*. Pronunciation is the same.
+Q|Why does it annoy Marie-Laure?|She's busy|She's tired|She's hungry
+Q|Is Uncle Guillaume ever busy?|Sometimes|Never|Always
+@42|Faire-part|Announcement cards|249|**un faire-part de mariage / de décès / de naissance** = a wedding / death / birth announcement card. *de* + noun tells what kind.
+Q|Whose wedding announcement is it?|Cécile and Jean-Denis's|Mireille's parents'|Hubert's
+Q|Whose death is announced?|Great-uncle Casimir's wife|Aunt Amélie|Grandfather
+@43|Elles se ressemblent|They look alike|257|**Elle ressemble à Mireille** = she looks like Mireille (*ressembler **à***). With a pronoun: *elle **me** ressemble*, *elle **lui** ressemble*. Each other: *elles **se** ressemblent*.
+Q|Who looks a lot like Mireille?|Cécile|Marie-Laure|Sophie
+Q|What does "elle lui ressemble" mean?|She looks like him|She likes him|She meets him
+@44|Pas mal|Not bad|268|**Elle n'est pas mal** = she's not bad-looking (= rather pretty). French often praises with a negative. **non plus** = either / neither: *elle non plus*.
+Q|What is Sophie's problem, according to Mireille?|A nasty temper|She's lazy|She's rude to Georges
+Q|What does "Robert non plus n'est pas mal" mean?|Robert isn't bad-looking either|Robert is ugly|Robert is not here
+@45|Mauvais caractère|Bad temper|274|**avoir mauvais caractère / un sale caractère** = to be bad-tempered. With *mauvais caractère* the article is often dropped.
+Q|Who also has a bad temper in the pictures?|A policeman|Robert|Marie-Laure
+Q|In the next exercise, whose role do you play?|Jean-Denis's|Mireille's|Sophie's
+@46|Quel âge elle a ?|How old is she?|279|**Quel âge elle a ?** = How old is she? (casual). Formal: *Quel âge a-t-elle ?* *quel* agrees with *âge* (masculine).
+Q|What does Jean-Denis ask about Sophie?|Her age|Her name|Her job
+Q|What does "toutou" mean?|Doggie|Tutu|Uncle
+@47|Qui est-ce ? Qu'est-ce que c'est ?|Who is it? What is it?|292|**Qui est-ce ?** asks about a **person**; **Qu'est-ce que c'est ?** asks about a **thing**. Answer both with *C'est …*.
+Q|What is shown first?|A house in Brittany|A tree in Paris|A photo of Mireille
+Q|Which question is for a person?|Qui est-ce ?|Qu'est-ce que c'est ?|Où est-ce ?
+@48|C'est qui ? C'est pareil|Who is it? Same thing|295|In everyday speech **C'est qui ?** = *Qui est-ce ?*, and **C'est quoi ?** = *Qu'est-ce que c'est ?* The teacher prefers the standard forms.
+Q|Does Marie-Laure know who it is?|No, she asks Mum|Yes|She guesses
+Q|What does "pareil" mean?|The same|Different|Better
+@49|Votre arrière-grand-père|Your great-grandfather|298|**C'est votre arrière-grand-père** — *votre* = your (polite or plural). Here Madame Belleau speaks to her daughters together, so *votre*.
+Q|Who is in the photo?|Adolphe Belleau|Uncle Guillaume|Robert
+Q|What is the standard way to say "C'est quoi ?"|Qu'est-ce que c'est ?|Qui est-ce ?|Quoi c'est ?
+@50|C'est mon bâton !|It's my stick!|306|**Et ça ? Qu'est-ce que c'est ?** — a thing, so *qu'est-ce que c'est*. The answer *c'est mon bâton* (masculine → *mon*).
+Q|What is the last thing shown?|The teacher's stick|A tree|A photo
+Q|Which answers "Qui est-ce ?"|Deux jeunes gens|Une maison|Un arbre

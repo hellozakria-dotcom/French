@@ -1,0 +1,169 @@
+# Episode 11 — Rencontres I. @number|French title|English title|key line (text found in the line, or its number)|note ; Q|question|right|wrong|wrong
+@1|Robert arrive à Paris|Robert arrives in Paris|Il prend un taxi|**Il prend un taxi pour aller à Paris.** *pour + infinitive* = in order to. *prendre* (to take) is irregular: *je prends, il prend, nous prenons, ils prennent*.
+Q|When does Robert arrive?|On 28 May|On 29 May|On 1 June
+Q|How does he get to Paris?|By taxi|By bus|On foot
+@2|Le 29 mai|29 May|depuis un an|**Mireille étudie à la Sorbonne depuis un an** = she *has been* studying there for a year. French uses the **present** + **depuis** for something that started in the past and is still going on — not the past tense like English.
+Q|Where does Robert stay?|A small hotel in the Latin Quarter|With Mireille's family|At a friend's flat
+Q|What does Mireille study?|Art history|Medicine|French literature
+@3|Elle vient de sortir|She has just come out|elle vient de sortir|**venir de + infinitive** = to have just done something: *elle vient de sortir* = she has just come out. It's the "recent past", built with the present of *venir*.
+Q|Where is Mireille resting?|On a chair in the Luxembourg Gardens|In a café|At home
+Q|What time is it?|10 in the morning|10 at night|Noon
+@4|Il va explorer le Quartier latin|He's going to explore the Latin Quarter|Il va explorer|Three times in one place: **Robert est à Paris depuis la veille** (present + *depuis*), **il sort** (present), **il va explorer** (near future with *aller*).
+Q|Since when has Robert been in Paris?|Since the day before|For a week|Since this morning
+Q|What is Robert going to do?|Explore the Latin Quarter|Visit the Sorbonne|Take a train
+@5|Il a l'air de s'ennuyer|He looks bored|Il a l'air de s'ennuyer|**avoir l'air de + infinitive** = to look as if, to seem to: *il a l'air de s'ennuyer* = he looks bored. *s'ennuyer* = to be bored.
+Q|What does the young man notice?|A red skirt on a green chair|A dog|A book
+Q|How does the young man look?|Bored|Happy|Angry
+@6|Elle fait semblant|She pretends|fait semblant de ne pas le voir|**faire semblant de + infinitive** = to pretend to. With a negative infinitive, **ne pas** stay together *before* the verb: *faire semblant **de ne pas** le voir* = to pretend not to see him.
+Q|What does the young woman do?|She pretends not to see him|She says hello|She leaves
+Q|What colour are her eyes?|Very blue|Brown|Green
+@7|Quel beau temps !|What lovely weather!|Quel beau temps|**Quel …!** = what a …! It agrees with the noun: *quel beau temps* (m), *quelle belle robe* (f), *quels beaux yeux* (m pl), *quelles belles mains* (f pl). **il fait beau** = the weather's fine.
+Q|What does the young man talk about first?|The weather|Her skirt|His hotel
+Q|Where does Mireille's gaze go?|Up to the sky|To the young man|To the ground
+@8|Pas un nuage|Not a cloud|Pas un nuage|**Pas un nuage.** In a short exclamation French can drop *il n'y a*: *(Il n'y a) pas un nuage* = not a single cloud. Note *pas **un*** stays *un* here for emphasis ("not even one").
+Q|What answer does Mireille give?|None|"Yes, lovely"|"Go away"
+Q|Which is NOT a type of cloud?|Volley|Cirrus|Cumulus
+@9|Il fait moins chaud qu'hier|It's less warm than yesterday|il fait moins chaud qu'hier|**Weather uses *il fait***: *il fait beau, il fait froid, il fait chaud, il fait frais*. Comparisons work as usual: *moins chaud **qu'**hier* (que → qu' before a vowel).
+Q|What does he say about the temperature?|A bit cool, but not really cold|Very hot|Freezing
+Q|When does he say he likes the Luxembourg?|Even when the weather is bad|Only in summer|Never in winter
+@10|Vous me trouvez bête ?|Do you think I'm silly?|Vous me trouvez bête|**trouver + person + adjective** = to find someone …, to think someone is …: *Vous me trouvez bête ?* = Do you find me silly? *me* (me) goes before the verb.
+Q|What does he do in autumn, he says?|Rake up the dead leaves|Go skiing|Go to the sea
+Q|Is Mireille chatty?|No|Yes|Only with Robert
+@11|Une très jolie jupe|A very pretty skirt|Je n'aime pas les filles qui parlent trop|**Je n'aime pas les filles qui parlent trop.** After *aimer*, use **les** for things/people in general. *qui* = who, introducing the girls he means.
+Q|What does he say he likes?|That she doesn't talk much|Her hat|The rain
+Q|What does he compliment?|Her skirt|Her shoes|Her bag
+@12|D'où ça vient ?|Where does it come from?|Je ne me trompe jamais|**Je ne me trompe jamais** = I'm never wrong. **ne … jamais** = never, wrapping the verb like *ne … pas*. *se tromper* (to be wrong) keeps its *me/te/se* before the verb.
+Q|What does he claim about himself?|He's never wrong|He's a tailor|He's rich
+Q|Which designer does he guess first?|Dior|Cardin|Lanvin
+@13|Dior ? Saint-Laurent ?|Dior? Saint Laurent?|Ces boutons ne viennent pas de chez Dior|**venir de chez + name** = to come from (a shop, a person's place): *Ces boutons ne viennent pas de chez Dior ?* *chez* = at/to someone's place or business.
+Q|Is he right about the designers?|No|Yes, it's Dior|Yes, it's Givenchy
+Q|What does Mireille say each time?|Nothing|"Yes"|"Maybe"
+@14|Prisunique|Prisunique|Je m'habille toujours à Prisunique|**s'habiller** = to get dressed, and also *to buy your clothes*: *Je m'habille toujours à Prisunique* = I always buy my clothes at Prisunique (a cheap department store).
+Q|Where does the skirt really come from?|Prisunique, a cheap store|Dior|Her aunt
+Q|What's the young man's name?|Jean-Pierre Bourdon|Robert Taylor|Hubert de Pinot
+@15|Une histoire fascinante|A fascinating story|deux personnages principaux|**principal → principaux**: adjectives ending in **-al** usually make their masculine plural in **-aux**: *un personnage principal, des personnages principaux*. Feminine: *principale(s)*.
+Q|Who are the main characters?|Mireille and Robert|Georgette and Fido|Cécile and Hubert
+Q|"Une dame qui est fascinée" means…|a lady who is fascinated|a lady who is fascinating|a lady who is tired
+@16|Hier, aujourd'hui, demain|Yesterday, today, tomorrow|demain, ce sera le 30 mai|Three times: **hier, c'était** (past), **aujourd'hui, c'est** (present), **demain, ce sera** (future). *c'était* and *ce sera* are just *c'est* in the past and the future.
+Q|What's the date today in the story?|29 May|28 May|30 May
+Q|"Demain" means…|tomorrow|yesterday|today
+@17|Les saisons|The seasons|Au printemps, les arbres sont en fleurs|Seasons: **le printemps, l'été, l'automne, l'hiver**. "In": **au** printemps, but **en** été, **en** automne, **en** hiver (before a vowel sound).
+Q|What happens to the trees in spring?|They're in bloom|They lose their leaves|They're covered in snow
+Q|What colour are the leaves in autumn?|Yellow|Blue|Pink
+@18|En hiver|In winter|En hiver, il y a de la neige|**il y a de la neige** = there's snow. *de la* = "some" with a feminine noun you can't count (*de la neige*); masculine: *du vent, du soleil*.
+Q|What is there in winter?|Snow|Flowers|Chestnuts
+Q|In spring the weather is…|nice, less cold|very hot|freezing
+@19|Au soleil, à l'ombre|In the sun, in the shade|Il fait plus frais à l'ombre|**à l'ombre** = in the shade, **au soleil** = in the sun. *Il fait plus frais à l'ombre* = it's cooler in the shade (*frais* = cool, fresh).
+Q|Where is it cooler in summer?|In the shade|In the sun|In the car
+Q|In summer, in the sun, it's…|too hot|too cold|windy
+@20|Madame Belleau préfère l'ombre|Madame Belleau prefers the shade|Mireille aime bien le soleil|**aimer bien** = to like (softer than *aimer* alone, which with things means "to love/like a lot"). *Mireille aime bien le soleil, mais Madame Belleau préfère l'ombre.*
+Q|Who prefers the shade?|Madame Belleau|Mireille|Marie-Laure
+Q|In autumn it's…|cooler, less hot|hotter|snowing
+@21|Il neige, il pleut|It snows, it rains|Il neige, il pleut|Weather verbs only exist with **il**: *il neige* (it snows), *il pleut* (it rains). The *il* means nothing — like English "it".
+Q|How many seasons does the teacher list?|Four|Three|Five
+Q|"Il pleut" means…|It's raining|It's snowing|It's windy
+@22|Quel temps fait-il ?|What's the weather like?|quel temps fait-il|**Quel temps fait-il ?** = What's the weather like? Inversion with *-t-*-free *fait-il* (the verb already ends in *t*). Answer: *Il fait beau / mauvais / froid / chaud.*
+Q|"Il fait un temps splendide" means…|The weather's splendid|It's a splendid time|It's late
+Q|"Il fait mauvais" means…|The weather's bad|It's evil|It's wrong
+@23|Du soleil, du vent|Sun, wind|Ici, il y a du vent|**il y a + du / de la / des**: *il y a du soleil, du vent, de la neige, des nuages*. In the negative they all become **de**: *il n'y a pas **de** nuages*.
+Q|When it's very fine, there are…|no clouds|lots of clouds|snowflakes
+Q|What's the weather in the story?|Sunny, a beautiful spring day|Rainy|Snowy
+@24|La grève|The strike|Les étudiants font la grève|**faire la grève** / **être en grève** = to be on strike. *Les étudiants font la grève : ils ne travaillent pas pour protester.*
+Q|Why don't the students study?|They're on strike|It's a holiday|It's Sunday
+Q|What are the chestnut trees doing?|Blooming|Dying|Being cut
+@25|L'histoire de l'art|Art history|elle fait des études d'histoire de l'art|**faire des études (de)** = to study (at university). Nationalities and periods for art are adjectives after the noun: *l'art égyptien, l'art grec, l'art moderne*.
+Q|Who is on strike in the second picture?|Workers|Students|Teachers
+Q|Which art does Mireille NOT study, from the list?|Japanese art|Greek art|Modern art
+@26|Depuis le 28 mai|Since 28 May|Ça fait un jour qu'il est à Paris|Two ways to say "for": **il est à Paris depuis un jour** = **ça fait un jour qu'il est à Paris** = he's been in Paris for a day. Both use the **present** tense.
+Q|How long has Robert been in Paris?|One day, 24 hours|One week|One year
+Q|Since when?|28 May|29 May|1 May
+@27|Elle se repose|She's resting|Ça fait cinq minutes qu'elle se repose|**se reposer** = to rest (reflexive): *je me repose, elle se repose*. *Ça fait cinq minutes qu'elle se repose* = she's been resting for five minutes.
+Q|How long has Mireille been resting?|Five minutes|One hour|One day
+Q|Where does Mireille go in the morning?|To university (la fac)|To the beach|To the cinema
+@28|Elle va sortir, elle sort, elle vient de sortir|Future, present, recent past|elle vient de sortir. Mireille vient de sortir|The key pattern of the episode: **elle va sortir** (future) → **elle sort** (present) → **elle vient de sortir** (just happened).
+Q|"Elle vient de sortir" means…|She has just come out|She's coming out|She's going to come out
+Q|"Elle va à la fac" means…|She's going to university|She's leaving university|She's at home
+@29|Le matin, le soir|Morning, evening|c'est dix heures du soir|**dix heures du matin** = 10 a.m., **dix heures du soir** = 10 p.m. French often uses the 24-hour clock too: 22 h = *vingt-deux heures*.
+Q|Is the young man going to university?|No|Yes|We don't know
+Q|"10 heures du soir" means…|10 p.m.|10 a.m.|10 minutes
+@30|Il s'approche|He comes closer|Il remarque Mireille. Il s'approche|**s'approcher (de)** = to come closer (to): *Marie-Laure s'approche de Mireille*. **voir → le voir**: *elle le voit* = she sees **him** — *le* goes before the verb.
+Q|Why is the young man bored?|He has nothing to do|He's tired|It's raining
+Q|Does Mireille really not see him?|She sees him but pretends not to|She really doesn't see him|She's asleep
+@31|Elle lève les yeux|She raises her eyes|Elle lève les yeux|**lever** = to raise (lift something): *elle lève les yeux, la tête, un bras*. Like *peser*, its *e* becomes **è** when the ending is silent: *je lève, ils lèvent*, but *nous levons*.
+Q|What does Marie-Laure pretend?|Not to hear, then to sleep|To be ill|To be Mireille
+Q|What does Mireille raise last?|A leg|Her head|Her eyes
+@32|Le regard se perd|The gaze gets lost|Le regard bleu de Mireille se perd dans le ciel bleu|**se perdre dans** = to get lost in, to fade into: *Robert se perd dans la foule* (crowd), *la route se perd dans les vignobles*. *perdre* = to lose (*je perds, il perd, nous perdons*).
+Q|Where does Robert get lost?|In the crowd|In the vineyards|In the clouds
+Q|What is "le regard"?|The gaze, the look|The sky|The weather
+@33|En contemplation|Gazing|Marie-Laure est en contemplation devant une boîte de chocolats|**être en contemplation devant** = to gaze at (lovingly). *devant* = in front of.
+Q|What is Marie-Laure gazing at?|Her new boat and a box of chocolates|Her doll|The sky
+Q|"Le jeune homme devient lyrique" means…|He becomes lyrical|He becomes angry|He becomes quiet
+@34|Quelle belle robe !|What a beautiful dress!|quelle belle robe|**beau** is irregular: *un beau ciel*, *une belle robe*, *de beaux yeux*, and **bel** before a masculine vowel: *un bel homme*. Combined with *quel*: *quelle belle robe !*
+Q|Is the dress new?|No, she's had it a year|Yes|She doesn't say
+Q|What does Mireille say about the athletic woman?|Quelle sportive !|Quelle robe !|Quel temps !
+@35|Une bavarde|A chatterbox|c'est une bavarde|**bavard → bavarde**: chatty, talkative. As a noun: *c'est une bavarde* = she's a chatterbox.
+Q|"Une dame bavarde" is…|a lady who talks a lot|a lady who is quiet|a lady who is elegant
+Q|"Quels beaux yeux !" means…|What beautiful eyes!|What big eyes!|What blue eyes!
+@36|Il la remarque|He notices her|il la remarque|Object pronouns **le / la / les** replace a noun and go **before** the verb: *Il remarque Mireille → il **la** remarque*. *Il ne **la** connaît pas* = he doesn't know her.
+Q|Who is chatty here?|The young man|Mireille|The teacher
+Q|Does the young man know Mireille?|No|Yes|A little
+@37|Il les remarque|He notices them|il les remarque|**les** = them: *Il remarque les yeux de Mireille → il **les** remarque*. Same place as *le, la*: right before the verb.
+Q|What does he notice about Mireille?|Her eyes|Her shoes|Her bag
+Q|What does he think of Mireille?|He finds her pretty|He finds her boring|He finds her funny
+@38|Elle le trouve ennuyeux|She finds him boring|elle le trouve ennuyeux|**ennuyer** = to bore; **ennuyeux** = boring; **s'ennuyer** = to be bored. *Ce jeune homme l'ennuie* = this young man bores her.
+Q|What does Mireille think of him?|He's boring|He's amusing|He's interesting
+Q|"Il l'ennuie" means…|He bores her|He loves her|He follows her
+@39|Une poche|A pocket|Rien dans les mains, rien dans les poches|**rien** = nothing. *Rien dans les mains, rien dans les poches* = nothing in my hands, nothing in my pockets (a magician's phrase).
+Q|Where are the gumdrops?|In the pocket|In the hand|On the table
+Q|"Les mains dans les poches" means…|Hands in pockets|Hands on hips|Hands up
+@40|Un bouton|A button|un bouton de porte|One word, several meanings: **un bouton** = a button, *un bouton de porte* = a door knob, *un bouton de fleur* = a bud. **un livre de poche** = a paperback.
+Q|What is "un livre de poche"?|A paperback|A pocket diary|A wallet
+Q|"Un bouton de porte" is…|a door knob|a door bell|a door key
+@41|Elle est ravissante|It's lovely|Comment tu la trouves|**Comment tu la trouves ?** = what do you think of it (the skirt)? *la* = it, because *la jupe* is feminine. Answer: *Elle est ravissante, très chic.*
+Q|What is the skirt like?|Lovely, very chic|Ugly|Old-fashioned
+Q|"Ravissante" means…|lovely|ravenous|rude
+@42|Tu vas être malade !|You're going to be sick!|tu vas être malade|**tu vas être malade** = you're going to be sick (near future: *aller + infinitive*). **j'en prends un autre** = I'm taking another one (*en* = of them).
+Q|What is Marie-Laure eating?|Chocolates|Apples|Bread
+Q|What does Mireille warn her?|She'll be sick|She'll be late|She'll get fat
+@43|Lenôtre|Lenôtre|Ça, ça vient de chez Lenôtre|**d'où viennent-ils ?** = where do they come from? *venir de* = to come from: *ça vient de chez Lenôtre* (a famous pastry shop).
+Q|Is Prisunique a chic shop?|No|Yes|It's a pastry shop
+Q|What is 9 × 9, according to the man?|72|81|99
+@44|Tu te trompes !|You're wrong!|Tu te trompes, ma chère|**se tromper** = to be wrong. **se tromper de + noun** = to get the wrong …: *elle s'est trompée de porte* (wrong door), *il s'est trompé de bouteille* (wrong bottle).
+Q|What is 9 × 9 really?|81|72|90
+Q|What did the girl get wrong?|The door|The bottle|The bus
+@45|Le professeur ne se trompe jamais|The teacher is never wrong|je suis le professeur : je ne me trompe jamais|Reflexive verbs change their pronoun with the person: **je me trompe, tu te trompes, il se trompe, nous nous trompons, vous vous trompez, ils se trompent**.
+Q|Who says he is never wrong?|The teacher|Mireille|The students
+Q|What is Tante Georgette doing?|Walking her dog|Sleeping|Shopping
+@46|Elle se regarde|She looks at herself|Non, elle se regarde|**regarder** vs **se regarder**: *Marie-Laure regarde Mireille* (looks at Mireille) / *elle **se** regarde* (looks at herself, e.g. in a mirror).
+Q|In the second picture, who does Marie-Laure look at?|Herself|Mireille|Robert
+Q|"Il se promène" means…|He goes for a walk|He walks his dog|He looks at himself
+@47|Elle se lève|She gets up|elle le lève, et elle se lève|**lever** vs **se lever**: *elle lève le bras* (raises her arm) → *elle **le** lève* (raises it) → *elle **se** lève* (gets up — "raises herself").
+Q|"Il se lève" means…|He gets up|He raises his arm|He looks up
+Q|What does Marie-Laure do with her doll?|Dresses it|Throws it|Washes it
+@48|Permettez-moi de me présenter|Allow me to introduce myself|Permettez-moi de me présenter|**Permettez-moi de me présenter** = allow me to introduce myself — polite *vous* command. *se présenter* = to introduce oneself; after *de* the infinitive keeps its pronoun: *de **me** présenter*.
+Q|Where does Mireille buy her clothes?|At Prisunique|At Dior|At Lenôtre
+Q|What is Mireille's surname?|Belleau|Bourdon|Besson
+@49|Comment vous appelez-vous ?|What's your name?|Comment vous appelez-vous|**Comment vous appelez-vous ?** (polite) / **Comment t'appelles-tu ?** (to a child or friend) = What's your name? Answer: *Je m'appelle …*
+Q|What is Colette's surname?|Besson|Belleau|Bourdon
+Q|What is the man in Sempé's drawing watching?|Ants|Birds|Children
+@50|À vous de parler|Your turn to speak|Vous allez répéter|**Vous allez répéter les répliques de Jean-Pierre** = you're going to repeat Jean-Pierre's lines. Practise the intonation: exclamations go *up* then fall: *Quel beau temps !*
+Q|Whose lines do you repeat?|Jean-Pierre's|Mireille's|The teacher's
+Q|"Vous ne trouvez pas ?" means…|Don't you think?|Can't you find it?|Aren't you coming?
+@51|Vous êtes Jean-Pierre|You are Jean-Pierre|Maintenant, vous, vous êtes Jean-Pierre|**vous, vous êtes** — the stressed pronoun *vous* is repeated for emphasis: "**you** are Jean-Pierre now". Same with *moi, je …*, *toi, tu …*.
+Q|What do you do in this clip?|Say Jean-Pierre's lines|Answer as Mireille|Count
+Q|"Pas un nuage" means…|Not a cloud|No rain|No sun
+@52|Un jeu amusant et utile|A fun, useful game|nous allons jouer à un jeu|**jouer à + game** = to play a game: *jouer à un jeu, jouer aux cartes*. (For instruments it's *jouer de*: *jouer du piano*.)
+Q|What is the game for?|Learning French|Winning money|Passing time in the rain
+Q|"Il fait vraiment beau" means…|It's really lovely weather|It's really hot|It's really late
+@53|Qu'est-ce qu'on peut faire ?|What can you do?|Qu'est-ce qu'on peut faire|**faire de + sport/activity**: *faire **du** ski, **de l'**alpinisme, **de la** voile*. *de l'* before a vowel, whatever the gender.
+Q|Which activity is mentioned?|Mountaineering|Swimming|Cycling
+Q|"Quoi encore ?" means…|What else?|What now?|Why again?
+@54|Faire la grève, faire la sieste|Strike, nap|On peut faire la grève|*faire* is everywhere: **faire des études** (study), **faire la grève** (strike), **faire la sieste** (nap), **faire le portrait de quelqu'un** (describe/paint someone).
+Q|Which of these is NOT in the list?|Faire la cuisine|Faire la sieste|Faire la grève
+Q|"Faire de l'escalade" means…|To go climbing|To go sailing|To go skiing
+@55|Faire semblant de dormir|Pretend to sleep|On peut faire semblant de dormir|**faire** with sizes and pretending: *faire un mètre 70* (to be 1.70 m tall), *faire semblant de dormir* (to pretend to sleep).
+Q|How tall is Mireille?|1.63 m|1.70 m|1.80 m
+Q|"Faire semblant" means…|To pretend|To resemble|To sleep
+@56|Il peut faire beau|It can be fine|Il peut faire beau|Weather with *pouvoir*: **il peut faire beau, mauvais, froid, chaud** = it can be fine, bad, cold, hot. **ça fait une heure qu'on joue** = we've been playing for an hour.
+Q|How long have they been playing?|An hour|Five minutes|All day
+Q|What will they do now?|Take a nap|Go skiing|Watch TV

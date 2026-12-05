@@ -1,0 +1,471 @@
+# LEMMAS: lemma|pos|gender|english|pronunciation|extra (pl= f= fpl= conj=)
+# pronunciation: English-style letters, last (stressed) syllable in CAPS, (n) = nasal vowel, zh = s in "measure", ü = French u (say "ee" with rounded lips), uh = the "e" in "the"
+=LEMMAS
+a|prep||to, at, in|ah|
+ah|intj||ah, oh|ah|
+alors|adv||so, then, well|ah-LOR|
+ami|n|m|friend|ah-MEE|pl=amis; f=amie
+américain|adj||American|ah-may-ree-KA(N)|f=américaine; pl=américains
+assez|adv||fairly, quite, rather; enough|ah-SAY|
+attention|n|f|attention, care|ah-tah(n)-SYOH(N)|pl=attentions
+au|det||to the, at the (à + le)|oh|
+aujourd'hui|adv||today|oh-zhoor-DWEE|
+aussi|adv||also, too|oh-SEE|
+autre|adj||other, another|OH-truh|pl=autres
+avec|prep||with|ah-VEK|
+barbe|n|f|beard|BARB|pl=barbes
+basket|n|m|basketball|bas-KET|
+beaucoup|adv||a lot, much, many|boh-KOO|
+ben|intj||well (casual for "bien")|ba(n)|
+bien|adv||well; very; really|BYA(N)|
+blanc|adj||white|BLAH(N)|f=blanche; pl=blancs; fpl=blanches
+bleu|adj||blue|BLUH|f=bleue; pl=bleus; fpl=bleues
+blond|adj||blond, fair-haired|BLOH(N)|f=blonde; pl=blonds; fpl=blondes
+bon|adj||good; (as a word on its own) right, OK|BOH(N)|f=bonne; pl=bons
+bonjour|intj||hello, good morning|boh(n)-ZHOOR|
+brun|adj||dark-haired, brown-haired; brown|BRA(N)|f=brune; pl=bruns; fpl=brunes
+ce|det||this, that (before a masculine noun)|suh|f=cette; pl=ces
+ce|pron||it, that (in c'est, ce sont)|suh|
+celle-ci|pron||this one (feminine)|sel-SEE|
+celle-là|pron||that one (feminine)|sel-LAH|
+calme|adj||calm|KALM|pl=calmes
+camion|n|m|truck, lorry|kah-MYOH(N)|pl=camions
+carré|adj||square|kah-RAY|f=carrée; pl=carrés; fpl=carrées
+cheveu|n|m|a hair; les cheveux = hair (on the head)|shuh-VUH|pl=cheveux
+chien|n|m|dog|SHYA(N)|pl=chiens
+chose|n|f|thing|SHOHZ|pl=choses
+châtain|adj||chestnut-haired, light brown (hair)|shah-TA(N)|f=châtaine
+centimètre|n|m|centimetre (cm)|sah(n)-tee-METR|pl=centimètres
+combien|adv||how much, how many|koh(n)-BYA(N)|
+comme|conj||like, as|KOM|
+comment|adv||how; what … like|koh-MAH(N)|
+costaud|adj||strapping, burly, sturdy|kos-TOH|f=costaude; pl=costauds
+court|adj||short (length)|KOOR|f=courte; pl=courts
+dame|n|f|lady|DAM|pl=dames
+dans|prep||in|dah(n)|
+de|prep||of, from; (after a negative) any|duh|
+deltaplane|n|m|hang-glider; hang-gliding|del-tah-PLAN|
+des|det||some (plural of un/une); of the (de + les)|day|
+deux|num||two|DUH|
+devoir|n|m|duty; les devoirs = homework|duh-VWAR|pl=devoirs
+dialogue|n|m|dialogue, conversation|dyah-LOG|pl=dialogues
+différence|n|f|difference|dee-fay-RAH(N)S|pl=différences
+différent|adj||different|dee-fay-RAH(N)|f=différente; pl=différents; fpl=différentes
+distingué|adj||distinguished, refined|dees-ta(n)-GAY|f=distinguée; pl=distingués
+doigt|n|m|finger|DWAH|pl=doigts
+dommage|n|m|pity; c'est dommage = it's a pity, too bad|doh-MAHZH|
+du|det||some (de + le); of the, from the|dü|
+dé|n|m|die; les dés = dice|DAY|pl=dés
+eh|intj||hey, well|ay|
+elle|pron||she; her (after a preposition); it (feminine thing)|EL|pl=elles
+en|prep||in; (en fait = in fact, en somme = in short)|ah(n)|
+enfin|adv||well; at last; I mean|ah(n)-FA(N)|
+entendu|adj||agreed; c'est entendu = it's settled|ah(n)-tah(n)-DÜ|
+entre|prep||between|AH(N)-truh|
+esprit|n|m|mind, wit; l'esprit vif = a quick mind|es-PREE|
+espèce|n|f|kind, species; espèce de … ! = you …! (insult)|es-PES|
+et|conj||and|ay|
+etc|adv||etc.|et-say-tay-RAH|
+exactement|adv||exactly|eg-zak-tuh-MAH(N)|
+exemple|n|m|example; par exemple = for example|eg-ZAH(N)PL|
+exprès|adv||on purpose|eks-PRE|
+facile|adj||easy|fah-SEEL|
+fait|n|m|fact; en fait = in fact|FET|
+fatigant|adj||tiring|fah-tee-GAH(N)|f=fatigante
+femme|n|f|woman; wife|FAM|pl=femmes
+fille|n|f|girl; daughter; jeune fille = young woman|FEE-yuh|pl=filles
+fils|n|m|son|FEES|pl=fils
+fin|adj||thin, slender, fine|FA(N)|f=fine; pl=fins
+fois|n|f|time (occasion); à la fois = at the same time, both|FWAH|
+football|n|m|football (soccer); football américain = American football|foot-BOHL|
+fort|adj||strong; (of a person) stout, heavy|FOR|f=forte; pl=forts
+français|adj||French; un Français = a Frenchman|frah(n)-SE|f=française
+front|n|m|forehead|FROH(N)|pl=fronts
+féminin|adj||feminine|fay-mee-NA(N)|f=féminine
+garçon|n|m|boy; guy, young man|gar-SOH(N)|pl=garçons
+gens|n|m|people (plural); jeunes gens = young people|ZHAH(N)|
+gentil|adj||kind, nice|zhah(n)-TEE|f=gentille
+glace|n|f|ice; ice cream; mirror|GLAS|
+grand|adj||tall; big, great|GRAH(N)|f=grande; pl=grands; fpl=grandes
+gris|adj||grey|GREE|f=grise
+gros|adj||fat; big|GROH|f=grosse; pl=gros; fpl=grosses
+hasard|n|m|chance|ah-ZAR|
+heureusement|adv||luckily, fortunately|uh-ruhz-MAH(N)|
+histoire|n|f|story; history|ees-TWAR|pl=histoires
+hockey|n|m|hockey|oh-KAY|
+homme|n|m|man; jeune homme = young man|OM|pl=hommes
+ici|adv||here|ee-SEE|
+idiot|adj||idiot, stupid|ee-DYOH|f=idiote
+il|pron||he; it|EEL|pl=ils
+imbécile|n|m|idiot, fool|a(n)-bay-SEEL|
+indulgent|adj||forgiving, lenient, tolerant|a(n)-dül-ZHAH(N)|f=indulgente; pl=indulgents
+intelligent|adj||intelligent, clever|a(n)-tay-lee-ZHAH(N)|f=intelligente
+jambe|n|f|leg|ZHAH(N)B|pl=jambes
+je|pron||I|zhuh|
+jeu|n|m|game; jeu de hasard = game of chance|ZHUH|pl=jeux
+jeune|adj||young|ZHUHN|pl=jeunes
+joli|adj||pretty, nice|zhoh-LEE|f=jolie
+kilo|n|m|kilo (kilogram)|kee-LOH|pl=kilos
+la|det||the (feminine)|lah|
+large|adj||broad, wide|LARZH|pl=larges
+le|det||the (masculine)|luh|
+les|det||the (plural)|lay|
+leur|det||their; (before a verb) to them|LUHR|pl=leurs
+long|adj||long|LOH(N)|f=longue; pl=longs; fpl=longues
+loto|n|m|lottery, lotto|loh-TOH|
+lui|pron||him; he (stressed); to him/her|LWEE|
+là|adv||there; here (pointing)|LAH|
+madame|n|f|madam, Mrs, ma'am|mah-DAM|pl=mesdames
+mademoiselle|n|f|miss, young lady|mad-mwah-ZEL|pl=mesdemoiselles
+maintenant|adv||now|ma(n)t-NAH(N)|
+mais|conj||but; (for emphasis) mais non! = of course not!|MAY|
+maison|n|f|house|may-ZOH(N)|pl=maisons
+marron|adj||brown (eyes, things) — never changes form|mah-ROH(N)|
+masculin|adj||masculine|mas-kü-LA(N)|f=masculine
+menton|n|m|chin|mah(n)-TOH(N)|pl=mentons
+mer|n|f|sea|MER|
+mètre|n|m|metre|METR|pl=mètres
+mince|adj||slim, thin|MA(N)S|pl=minces
+moi|pron||me; I (stressed)|MWAH|
+moins|adv||less; moins … que = less … than|MWA(N)|
+monsieur|n|m|gentleman; sir, Mr|muh-SYUH|pl=messieurs
+moqueur|adj||teasing, mocking, likes to make fun|moh-KUHR|f=moqueuse; pl=moqueurs
+moral|n|m|character, personality; au moral = character-wise|moh-RAL|
+moustache|n|f|moustache|moos-TASH|pl=moustaches
+nautique|adj||nautical; ski nautique = water-skiing|noh-TEEK|
+ne|adv||not (ne … pas)|nuh|
+noir|adj||black|NWAR|f=noire; pl=noirs; fpl=noires
+nombre|n|m|number (amount)|NOH(N)-bruh|pl=nombres
+non|adv||no|NOH(N)|
+nous|pron||we; us|noo|
+numéro|n|m|number (house, phone)|nü-may-ROH|pl=numéros
+oh|intj||oh|oh|
+on|pron||one, we, people, someone|oh(n)|
+ou|conj||or; ou bien = or else|oo|
+oui|adv||yes|WEE|
+ouste|intj||scram! shoo!|OOST|
+panne|n|f|breakdown|PAN|pl=pannes
+par|prep||by; par exemple = for example|par|
+parce que|conj||because|PARS-kuh|
+pardon|intj||excuse me, sorry|par-DOH(N)|
+pas|adv||not (ne … pas)|pah|
+patin|n|m|skate; patin à glace = ice-skating; patin à roulettes = roller-skating|pah-TA(N)|pl=patins
+peu|adv||little; un peu = a little|PUH|
+peut-être|adv||maybe, perhaps|puh-TETR|
+physique|n|m|physique, looks|fee-ZEEK|
+pis|adv||tant pis = too bad|PEE|
+planche|n|f|board; planche à voile = windsurfing|PLAH(N)SH|
+plus|adv||more; plus … que = more … than|PLÜ|
+plutôt|adv||rather|plü-TOH|
+polo|n|m|polo|poh-LOH|
+portrait|n|m|portrait|por-TRE|
+possible|adj||possible|poh-SEEBL|
+poulet|n|m|chicken|poo-LE|
+pour|prep||for; to, in order to|POOR|
+pourquoi|adv||why|poor-KWAH|
+presque|adv||almost|PRESK|
+prénom|n|m|first name|pray-NOH(N)|
+puisque|conj||since, as|PWEES-kuh|
+quand|conj||when|KAH(N)|
+que|conj||that; than (after plus/moins); what (in questions)|kuh|
+quelque chose|pron||something|kel-kuh-SHOHZ|
+question|n|f|question; matter|kes-TYOH(N)|
+qui|pron||who; which, that|KEE|
+rien|pron||nothing|RYA(N)|
+robuste|adj||robust, strong|roh-BÜST|
+roulette|n|f|little wheel; roulette (game)|roo-LET|pl=roulettes
+route|n|f|road|ROOT|pl=routes
+roux|adj||red-haired, ginger|ROO|f=rousse
+rugby|n|m|rugby|rüg-BEE|
+rôle|n|m|part, role|ROHL|
+sans|prep||without|SAH(N)|
+se|pron||oneself, himself, herself, themselves; each other|suh|
+si|adv||so; if; yes (contradicting)|SEE|
+sieste|n|f|nap; faire la sieste = take a nap|SYEST|
+simple|adj||simple|SA(N)-pluh|
+ski|n|m|skiing; ski|SKEE|
+sociable|adj||sociable|soh-SYAH-bluh|
+solide|adj||solid, sturdy|soh-LEED|
+somme|n|f|sum; en somme = in short|SOM|
+son|det||his, her, its|soh(n)|f=sa; pl=ses
+sourcil|n|m|eyebrow|soor-SEE|pl=sourcils
+sport|n|m|sport, sports|SPOR|
+sportif|adj||athletic, sporty|spor-TEEF|f=sportive; pl=sportifs
+stupide|adj||stupid|stü-PEED|
+surfing|n|m|surfing|suhr-FEENG|
+sympathique|adj||nice, likeable|sa(n)-pah-TEEK|
+sérieux|adj||serious|say-RYUH|f=sérieuse; pl=sérieux; fpl=sérieuses
+tant|adv||so much; tant pis = too bad|TAH(N)|
+te|pron||you, yourself (object)|tuh|
+temps|n|m|time; weather|TAH(N)|
+terre|n|f|earth, ground|TER|
+tonton|n|m|uncle (family word)|toh(n)-TOH(N)|
+tout|adj||all, every; tout petit = tiny; tout est possible = anything is possible|TOO|f=toute; pl=tous; fpl=toutes
+tout|adv||completely; pas du tout = not at all|TOO|
+très|adv||very|TRE|
+tu|pron||you (one friend, family)|tü|
+tête|n|f|head|TET|pl=têtes
+un|det||a, an; one|a(n)|f=une
+ventre|n|m|belly, stomach|VAH(N)-truh|pl=ventres
+verbe|n|m|verb|VERB|
+veuf|n|m|widower|VUHF|f=veuve
+vidéo|n|f|video|vee-day-OH|
+vif|adj||lively, quick, bright|VEEF|f=vive; pl=vifs
+voile|n|f|sail|VWAL|
+voilà|adv||there is, here is; there you go|vwah-LAH|
+voiture|n|f|car|vwah-TÜR|pl=voitures
+volley|n|m|volleyball|voh-LAY|
+vous|pron||you (polite, or more than one)|voo|
+voyons|intj||come on! let's see|vwah-YOH(N)|
+vrai|adj||true|VRE|f=vraie
+vraiment|adv||really|vre-MAH(N)|
+yeux|n|m|eyes (plural of œil)|ZYUH|
+à|prep||to, at, in; with (à glace, à roulettes)|ah|
+ça|pron||that, it, this|sah|
+élémentaire|adj||elementary, basic|ay-lay-mah(n)-TER|
+épais|adj||thick|ay-PE|f=épaisse; pl=épais
+épaule|n|f|shoulder|ay-POHL|pl=épaules
+étroit|adj||narrow|ay-TRWAH|f=étroite; pl=étroits
+être|v||to be|ETR|conj=être
+avoir|v||to have|ah-VWAR|conj=avoir
+faire|v||to do, to make; (sport) to play, to go; (size) to be|FER|conj=faire
+aller|v||to go; + infinitive = going to|ah-LAY|conj=aller
+mesurer|v||to measure; to be … tall|muh-zü-RAY|conj=mesurer
+peser|v||to weigh|puh-ZAY|conj=peser
+préférer|v||to prefer|pray-fay-RAY|conj=préférer
+vouloir|v||to want; vouloir dire = to mean|voo-LWAR|conj=vouloir
+pouvoir|v||can, to be able to|poo-VWAR|conj=pouvoir
+croire|v||to believe, to think|KRWAR|conj=croire
+dire|v||to say|DEER|conj=dire
+aimer|v||to like, to love|ay-MAY|conj=aimer
+parler|v||to speak, to talk|par-LAY|conj=parler
+rencontrer|v||to meet (by chance)|rah(n)-koh(n)-TRAY|conj=rencontrer
+ressembler|v||to look like; se ressembler = to look alike|ruh-sah(n)-BLAY|conj=ressembler
+gratter|v||to scratch; to itch; se gratter = to scratch oneself|grah-TAY|conj=gratter
+arrêter|v||to stop; to arrest|ah-re-TAY|conj=arrêter
+travailler|v||to work|trah-vah-YAY|conj=travailler
+décider|v||to decide|day-see-DAY|conj=décider
+venir|v||to come|vuh-NEER|conj=venir
+revenir|v||to come back; revenons à … = let's get back to …|ruhv-NEER|conj=revenir
+comprendre|v||to understand|koh(n)-PRAH(N)-druh|conj=comprendre
+passer|v||to pass; se passer = to happen; passons à = let's move on to|pah-SAY|conj=passer
+voir|v||to see|VWAR|conj=voir
+regarder|v||to look (at), to watch|ruh-gar-DAY|conj=regarder
+écouter|v||to listen (to)|ay-koo-TAY|conj=écouter
+étudier|v||to study|ay-tü-DYAY|conj=étudier
+lire|v||to read|LEER|conj=lire
+dormir|v||to sleep|dor-MEER|conj=dormir
+arriver|v||to arrive; arriver à = to manage to|ah-ree-VAY|conj=arriver
+jouer|v||to play; jouer le rôle de = to play the part of|zhoo-AY|conj=jouer
+observer|v||to observe, to watch|ob-ser-VAY|conj=observer
+laisser|v||to leave, to let|le-SAY|conj=laisser
+donner|v||to give; (of an event) to turn out, to result in|doh-NAY|conj=donner
+terminer|v||to finish|ter-mee-NAY|conj=terminer
+récapituler|v||to sum up|ray-kah-pee-tü-LAY|conj=récapituler
+appeler|v||to call; s'appeler = to be called|ah-PLAY|conj=appeler
+tromper|v||to deceive; se tromper = to be wrong, make a mistake|troh(n)-PAY|conj=tromper
+falloir|v||il faut = it is necessary, you need|fah-LWAR|conj=falloir
+plaire|v||to please; s'il te plaît / s'il vous plaît = please|PLER|conj=plaire
+rester|v||to stay|res-TAY|conj=rester
+savoir|v||to know (a fact)|sah-VWAR|conj=savoir
+tenir|v||to hold; tenez ! = look! here!|tuh-NEER|conj=tenir
+Robert|name|m|Robert (the young American in the story)|roh-BER|
+Mireille|name|f|Mireille (the young French woman in the story)|mee-RAY|
+Hubert|name|m|Hubert (Mireille's friend)|ü-BER|
+Marie-Laure|name|f|Marie-Laure (Mireille's little sister)|mah-ree-LOHR|
+Guillaume|name|m|Guillaume (Tonton Guillaume, Mireille's uncle)|gee-YOHM|
+Ousmane|name|m|Ousmane (a friend)|oos-MAN|
+Obélix|name|m|Obelix (comic-book hero)|oh-bay-LEEKS|
+Panoramix|name|m|Getafix (the druid in Asterix)|pah-noh-rah-MEEKS|
+Victor Hugo|name|m|Victor Hugo (French writer)|veek-TOR ü-GOH|
+Jean-Claude|name|m|Jean-Claude|zhah(n)-KLOHD|
+petit|adj||small, little; short (person)|puh-TEE|f=petite; pl=petits; fpl=petites
+aux|det||to the, at the (à + les)|oh|
+sûr|adj||sure; bien sûr = of course|SÜR|f=sûre
+ski-deltaplane|n|m|ski hang-gliding|skee-del-tah-PLAN|
+=FORMS
+parce|parce que|parce que = because
+quelque|quelque chose|quelque chose = something
+victor|victor hugo|
+hugo|victor hugo|
+étroites|étroit|feminine plural
+# form|lemma|info
+a|avoir|il/elle form, present: has
+ai|avoir|je form, present: (I) have
+allez|aller|vous form, present: (you) go; allez ! = come on! go on!
+allons|aller|nous form: (we) go; nous allons faire = we are going to do
+aime|aimer|il/elle form, present: likes
+amie|ami|feminine: (girl) friend
+amis|ami|plural: friends
+appelle|appeler|il/elle form: s'appelle = is called
+arrive|arriver|il/elle form: n'arrive pas à = can't manage to
+arrête|arrêter|tu command: arrête de … ! = stop …ing!; je vous arrête = I'll arrest you
+arrêtez|arrêter|vous command: stop!
+aujourd'hui|aujourd'hui|
+blancs|blanc|masculine plural
+blonde|blond|feminine
+blonds|blond|masculine plural
+bleus|bleu|masculine plural
+brune|brun|feminine
+brunes|brun|feminine plural (les brunes = dark-haired women)
+bruns|brun|masculine plural
+c'|ce|short for ce before a vowel: c'est = it is, he is, that is
+camions|camion|plural
+carrée|carré|feminine
+carrées|carré|feminine plural
+ces|ce|plural: these, those
+cette|ce|feminine: this, that
+cheveux|cheveu|plural: hair
+choses|chose|plural
+cm|centimètre|centimetres
+comprenez|comprendre|vous form: (you) understand; vous comprenez ? = you see?
+courts|court|masculine plural
+crois|croire|je form: (I) think, believe
+croyez|croire|vous form: (you) think, believe
+d'|de|short for de before a vowel
+décidez|décider|vous form: (you) decide
+des|des|
+devoirs|devoir|les devoirs = homework
+différences|différence|plural
+différents|différent|masculine plural
+distinguée|distingué|feminine
+dit|dire|il/elle form: says
+dés|dé|plural: dice
+elles|elle|plural: they (feminine)
+entendu|entendu|c'est entendu = it's agreed
+est|être|il/elle form, present: is
+est-ce|être|est-ce que … ? turns a sentence into a yes/no question; qu'est-ce que … ? = what …?
+est-il|être|inverted question: est-il ? = is he?
+fais|faire|je/tu form: (I/you) do
+faisons|faire|nous form: (we) do
+fait|faire|il/elle form: does, makes; il fait 70 kilos = he weighs 70 kilos
+faites|faire|vous form: (you) do — irregular, NOT "faisez"
+faut|falloir|il faut = you need, it is necessary
+filles|fille|plural
+fine|fin|feminine
+font|faire|ils/elles form: (they) do
+forte|fort|feminine: stout, heavy (polite way to say fat)
+grande|grand|feminine
+gratte|gratter|il/elle form: scratches; ça gratte = it itches
+grosse|gros|feminine
+hui|aujourd'hui|
+idiote|idiot|feminine; espèce d'idiote ! = you idiot!
+ils|il|plural: they
+indulgente|indulgent|feminine
+j'|je|short for je before a vowel
+jeunes|jeune|plural
+l'|le|short for le / la before a vowel
+larges|large|plural
+leur|leur|
+longs|long|masculine plural
+m|mètre|metres (1,70 m = un mètre soixante-dix)
+mesdames|madame|plural: ladies
+mesdemoiselles|mademoiselle|plural: young ladies
+messieurs|monsieur|plural: gentlemen
+mesure|mesurer|il/elle form: il mesure 1,71 m = he is 1.71 m tall
+mesurez|mesurer|vous form: combien est-ce que vous mesurez ? = how tall are you?
+minces|mince|plural
+moqueuse|moqueur|feminine
+n'|ne|short for ne before a vowel
+noire|noir|feminine
+noirs|noir|masculine plural
+nombres|nombre|plural
+numéros|numéro|plural
+observez|observer|vous command: watch!
+parle|parler|il/elle form: speaks, talks
+passe|passer|il/elle form: qu'est-ce qui se passe ? = what's happening?
+passons|passer|nous command: let's move on (to)
+pesez|peser|vous form: combien est-ce que vous pesez ? = how much do you weigh?
+petite|petit|feminine
+petites|petit|feminine plural
+petits|petit|masculine plural
+peut|pouvoir|il/elle/on form: can
+peux|pouvoir|je/tu form: can
+pèse|peser|il/elle form: weighs
+plaît|plaire|s'il te plaît / s'il vous plaît = please
+pouvez|pouvoir|vous form: (you) can
+préfère|préférer|je/il/elle form: prefer(s)
+préférez|préférer|vous form: (you) prefer
+puisqu'|puisque|short for puisque before a vowel
+qu'|que|short for que before a vowel
+regardez|regarder|vous command: look!
+rencontre|rencontrer|il/elle form: meets — also the noun la rencontre = the meeting
+rencontrent|rencontrer|ils/elles form: (they) meet
+ressemble|ressembler|il/elle form: looks like
+ressemblent|ressembler|ils form: se ressemblent = look alike
+restez|rester|vous command: stay!
+revenons|revenir|nous command: let's get back (to)
+roulettes|roulette|plural
+rousse|roux|feminine
+récapitulons|récapituler|nous command: let's sum up
+s'|se|short for se before a vowel; also si before il: s'il
+sais|savoir|je form: je sais pas = I dunno (casual, no "ne")
+ses|son|plural: his, her
+sont|être|ils/elles form: are
+sportive|sportif|feminine
+suis|être|je form: (I) am
+sérieuse|sérieux|feminine
+tenez|tenir|vous command: look! here!
+tous|tout|masculine plural: all
+travaille|travailler|il/elle form: works
+va|aller|il/elle form: goes; il va être = he is going to be; ça va pas ? = what's wrong with you?
+venir|venir|
+veut|vouloir|il/elle form: wants; ça veut dire = that means
+veux|vouloir|tu form: tu veux …? = would you …? (friendly request)
+veuve|veuf|feminine: widow
+vive|vif|feminine
+vont|aller|ils/elles form: (they) go; ils vont se rencontrer = they are going to meet
+voulez|vouloir|vous form: vous voulez dire = you mean
+voyez|voir|vous form: (you) see; vous voyez ? = you see?
+yeux|yeux|
+écoutez|écouter|vous command: listen!
+étroite|étroit|feminine
+êtes|être|vous form: (you) are
+étudions|étudier|nous command: let's study
+une|un|feminine: a, an; one
+amis|ami|plural
+=CONJ
+# key|je|tu|il/elle|nous|vous|ils/elles   (present tense)
+être|je suis|tu es|il est|nous sommes|vous êtes|ils sont
+avoir|j'ai|tu as|il a|nous avons|vous avez|ils ont
+faire|je fais|tu fais|il fait|nous faisons|vous faites|ils font
+aller|je vais|tu vas|il va|nous allons|vous allez|ils vont
+mesurer|je mesure|tu mesures|il mesure|nous mesurons|vous mesurez|ils mesurent
+peser|je pèse|tu pèses|il pèse|nous pesons|vous pesez|ils pèsent
+préférer|je préfère|tu préfères|il préfère|nous préférons|vous préférez|ils préfèrent
+vouloir|je veux|tu veux|il veut|nous voulons|vous voulez|ils veulent
+pouvoir|je peux|tu peux|il peut|nous pouvons|vous pouvez|ils peuvent
+croire|je crois|tu crois|il croit|nous croyons|vous croyez|ils croient
+dire|je dis|tu dis|il dit|nous disons|vous dites|ils disent
+aimer|j'aime|tu aimes|il aime|nous aimons|vous aimez|ils aiment
+parler|je parle|tu parles|il parle|nous parlons|vous parlez|ils parlent
+rencontrer|je rencontre|tu rencontres|il rencontre|nous rencontrons|vous rencontrez|ils rencontrent
+ressembler|je ressemble|tu ressembles|il ressemble|nous ressemblons|vous ressemblez|ils ressemblent
+gratter|je gratte|tu grattes|il gratte|nous grattons|vous grattez|ils grattent
+arrêter|j'arrête|tu arrêtes|il arrête|nous arrêtons|vous arrêtez|ils arrêtent
+travailler|je travaille|tu travailles|il travaille|nous travaillons|vous travaillez|ils travaillent
+décider|je décide|tu décides|il décide|nous décidons|vous décidez|ils décident
+venir|je viens|tu viens|il vient|nous venons|vous venez|ils viennent
+revenir|je reviens|tu reviens|il revient|nous revenons|vous revenez|ils reviennent
+comprendre|je comprends|tu comprends|il comprend|nous comprenons|vous comprenez|ils comprennent
+passer|je passe|tu passes|il passe|nous passons|vous passez|ils passent
+voir|je vois|tu vois|il voit|nous voyons|vous voyez|ils voient
+regarder|je regarde|tu regardes|il regarde|nous regardons|vous regardez|ils regardent
+écouter|j'écoute|tu écoutes|il écoute|nous écoutons|vous écoutez|ils écoutent
+étudier|j'étudie|tu étudies|il étudie|nous étudions|vous étudiez|ils étudient
+lire|je lis|tu lis|il lit|nous lisons|vous lisez|ils lisent
+dormir|je dors|tu dors|il dort|nous dormons|vous dormez|ils dorment
+arriver|j'arrive|tu arrives|il arrive|nous arrivons|vous arrivez|ils arrivent
+jouer|je joue|tu joues|il joue|nous jouons|vous jouez|ils jouent
+observer|j'observe|tu observes|il observe|nous observons|vous observez|ils observent
+laisser|je laisse|tu laisses|il laisse|nous laissons|vous laissez|ils laissent
+donner|je donne|tu donnes|il donne|nous donnons|vous donnez|ils donnent
+terminer|je termine|tu termines|il termine|nous terminons|vous terminez|ils terminent
+récapituler|je récapitule|tu récapitules|il récapitule|nous récapitulons|vous récapitulez|ils récapitulent
+appeler|je m'appelle|tu t'appelles|il s'appelle|nous nous appelons|vous vous appelez|ils s'appellent
+tromper|je me trompe|tu te trompes|il se trompe|nous nous trompons|vous vous trompez|ils se trompent
+falloir|—|—|il faut|—|—|—
+plaire|je plais|tu plais|il plaît|nous plaisons|vous plaisez|ils plaisent
+rester|je reste|tu restes|il reste|nous restons|vous restez|ils restent
+savoir|je sais|tu sais|il sait|nous savons|vous savez|ils savent
+tenir|je tiens|tu tiens|il tient|nous tenons|vous tenez|ils tiennent

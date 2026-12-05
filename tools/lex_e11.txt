@@ -1,0 +1,190 @@
+# Episode 11 additions (same format as lex_e07.txt)
+=LEMMAS
+aéroport|n|m|airport|ah-ay-roh-POR|pl=aéroports
+archéologie|n|f|archaeology|ar-kay-oh-loh-ZHEE|
+art|n|m|art; l'histoire de l'art = art history|AR|pl=arts
+automne|n|m|autumn, fall; en automne = in autumn|oh-TON|
+avril|n|m|April|ah-VREEL|
+bavard|adj||chatty, talkative; une bavarde = a chatterbox|bah-VAR|f=bavarde; pl=bavards
+boîte|n|f|box; une boîte de chocolats = a box of chocolates|BWAT|pl=boîtes
+boule|n|f|ball; une boule de gomme = a gumdrop|BOOL|pl=boules
+bouteille|n|f|bottle|boo-TAY|pl=bouteilles
+bouton|n|m|button; un bouton de porte = a door knob; un bouton de fleur = a bud|boo-TOH(N)|pl=boutons
+chaise|n|f|chair|SHEZ|pl=chaises
+chaud|adj||hot, warm; il fait chaud = it's hot|SHOH|f=chaude; pl=chauds
+cher|adj||dear; expensive; ma chère = my dear|SHER|f=chère; pl=chers
+chez|prep||at (someone's place); chez elle = at her home; de chez Dior = from Dior|SHAY|
+chic|adj||chic, stylish|SHEEK|pl=chics
+ciel|n|m|sky|SYEL|pl=cieux
+cirrus|n|m|cirrus (high wispy cloud)|see-RÜS|
+classique|adj||classical|klah-SEEK|pl=classiques
+contemplation|n|f|contemplation; en contemplation devant = gazing at|koh(n)-tah(n)-plah-SYOH(N)|
+contempler|v||to contemplate, to gaze at|koh(n)-tah(n)-PLAY|conj=contempler
+cumulus|n|m|cumulus (heaped cloud)|kü-mü-LÜS|
+demain|adv||tomorrow|duh-MA(N)|
+depuis|prep||since; for (with the present: il est à Paris depuis hier = he has been in Paris since yesterday)|duh-PWEE|
+descendre|v||to go down; descendre dans un hôtel = to stay at a hotel|deh-SAH(N)-druh|conj=descendre
+dessin|n|m|drawing; un dessin de Sempé = a drawing by Sempé|deh-SA(N)|pl=dessins
+devant|prep||in front of|duh-VAH(N)|
+devenir|v||to become|duhv-NEER|conj=devenir
+étude|n|f|study; faire des études = to be at university, to study|ay-TÜD|pl=études
+étudiant|n|m|student|ay-tü-DYAH(N)|f=étudiante; pl=étudiants
+euh|intj||er, um|UH|
+exclamer|v||s'exclamer = to exclaim|eks-klah-MAY|conj=exclamer
+explorer|v||to explore|eks-ploh-RAY|conj=explorer
+fac|n|f|university (short for faculté)|FAK|
+fascinant|adj||fascinating|fah-see-NAH(N)|f=fascinante; pl=fascinants
+fasciné|adj||fascinated|fah-see-NAY|f=fascinée
+fleur|n|f|flower; en fleurs = in bloom|FLUHR|pl=fleurs
+foule|n|f|crowd|FOOL|
+fourmi|n|f|ant|foor-MEE|pl=fourmis
+froid|adj||cold; il fait froid = it's cold|FRWAH|f=froide; pl=froids
+futur|n|m|future|fü-TÜR|
+gomme|n|f|gum; eraser|GOM|
+grec|adj||Greek|GREK|f=grecque
+grève|n|f|strike; faire la grève = to be on strike|GREV|pl=grèves
+gréviste|n|m|striker|gray-VEEST|pl=grévistes
+habiller|v||to dress; s'habiller = to get dressed, to buy one's clothes|ah-bee-YAY|conj=habiller
+habit|n|m|garment; les habits = clothes|ah-BEE|pl=habits
+hein|intj||eh? huh?|A(N)|
+hôtel|n|m|hotel|oh-TEL|pl=hôtels
+hum|intj||hmm, mm|UM|
+institut|n|m|institute|a(n)-stee-TÜ|
+intéressant|adj||interesting|a(n)-tay-reh-SAH(N)|f=intéressante; pl=intéressants
+jardin|n|m|garden; le jardin du Luxembourg = the Luxembourg Gardens|zhar-DA(N)|pl=jardins
+jaune|adj||yellow|ZHOHN|pl=jaunes
+juin|n|m|June|ZHWA(N)|
+latin|adj||Latin; le Quartier latin = the Latin Quarter|lah-TA(N)|f=latine
+livre|n|m|book; un livre de poche = a paperback|LEE-vruh|pl=livres
+lyrique|adj||lyrical|lee-REEK|
+magasin|n|m|shop, store|mah-gah-ZA(N)|pl=magasins
+mai|n|m|May|MAY|
+malade|adj||ill, sick|mah-LAD|pl=malades
+marronnier|n|m|chestnut tree|mah-roh-NYAY|pl=marronniers
+mars|n|m|March|MARS|
+matin|n|m|morning; dix heures du matin = 10 a.m.|mah-TA(N)|pl=matins
+moderne|adj||modern|moh-DERN|
+moment|n|m|moment; en ce moment = right now|moh-MAH(N)|
+moyen|adj||middle, average; le Moyen Âge = the Middle Ages|mwah-YA(N)|f=moyenne
+nimbus|n|m|nimbus (rain cloud)|na(n)-BÜS|
+nuage|n|m|cloud|nü-AHZH|pl=nuages
+ombre|n|f|shade, shadow; à l'ombre = in the shade|OH(N)-bruh|
+ouvrier|n|m|worker|oo-vree-YAY|pl=ouvriers
+partout|adv||everywhere|par-TOO|
+pelle|n|f|shovel; à la pelle = by the shovelful, in heaps|PEL|
+perdre|v||to lose; se perdre = to get lost, to fade away into|PER-druh|conj=perdre
+personnage|n|m|character (in a story)|per-soh-NAHZH|pl=personnages
+pic|n|m|peak|PEEK|
+poche|n|f|pocket|POSH|pl=poches
+poupée|n|f|doll|poo-PAY|
+préhistorique|adj||prehistoric|pray-ees-toh-REEK|
+principal|adj||main|pra(n)-see-PAL|pl=principaux
+printemps|n|m|spring; au printemps = in spring|pra(n)-TAH(N)|
+professionnel|adj||professional|proh-feh-syoh-NEL|f=professionnelle
+programme|n|m|programme|proh-GRAM|
+promener|v||to walk (a dog); se promener = to go for a walk, to stroll|prom-NAY|conj=promener
+ramasser|v||to pick up, to gather|rah-mah-SAY|conj=ramasser
+ravissant|adj||lovely, delightful|rah-vee-SAH(N)|f=ravissante
+regard|n|m|look, gaze|ruh-GAR|
+renaissance|n|f|rebirth; la Renaissance = the Renaissance|ruh-neh-SAH(N)S|
+réplique|n|f|line (in a play), reply|ray-PLEEK|pl=répliques
+reposer|v||se reposer = to rest|ruh-poh-ZAY|conj=reposer
+revolver|n|m|revolver; la poche revolver = the back trouser pocket|ray-vol-VER|
+robe|n|f|dress|ROB|pl=robes
+rouge|adj||red|ROOZH|pl=rouges
+saison|n|f|season|seh-ZOH(N)|pl=saisons
+secondaire|adj||secondary, minor|suh-goh(n)-DER|pl=secondaires
+semblant|n|m|faire semblant de = to pretend to|sah(n)-BLAH(N)|
+siècle|n|m|century; le XIXe siècle = the 19th century|SYEKL|
+soleil|n|m|sun; au soleil = in the sun|soh-LAY|
+sous|prep||under; sous la neige = in the snow|SOO|
+souvent|adv||often|soo-VAH(N)|
+splendide|adj||splendid|splah(n)-DEED|
+stratus|n|m|stratus (low flat cloud)|strah-TÜS|
+taxi|n|m|taxi|tak-SEE|
+vent|n|m|wind; il y a du vent = it's windy|VAH(N)|
+vert|adj||green|VER|f=verte; pl=verts
+veille|n|f|the day before; la veille = the previous day|VAY|
+vignoble|n|m|vineyard|vee-NYOH-bluh|pl=vignobles
+voici|adv||here is, here are|vwah-SEE|
+égyptien|adj||Egyptian|ay-zhee-PSYA(N)|f=égyptienne
+apprendre|v||to learn|ah-PRAH(N)-druh|conj=apprendre
+approcher|v||s'approcher (de) = to come closer (to)|ah-proh-SHAY|conj=approcher
+Dior|name|m|Dior (fashion house)|DYOR|
+Fath|name|m|Fath (fashion house)|FAHT|
+Saint-Laurent|name|m|Saint Laurent (fashion house)|sa(n)-loh-RAH(N)|
+Courrèges|name|m|Courrèges (fashion house)|koo-REZH|
+Lanvin|name|m|Lanvin (fashion house)|lah(n)-VA(N)|
+Cardin|name|m|Cardin (fashion house)|kar-DA(N)|
+Givenchy|name|m|Givenchy (fashion house)|zhee-vah(n)-SHEE|
+Prisunique|name|m|Prisunique (cheap department store of the time)|pree-zü-NEEK|
+Monoprix|name|m|Monoprix (cheap department store)|moh-noh-PREE|
+Uniprix|name|m|Uniprix (cheap department store)|ü-nee-PREE|
+Lenôtre|name|m|Lenôtre (famous Paris pastry shop)|luh-NOH-truh|
+Sorbonne|name|f|the Sorbonne (university in Paris)|sor-BON|
+Luxembourg|name|m|the Luxembourg Gardens (park in Paris)|lük-sah(n)-BOOR|
+Médicis|name|f|la fontaine Médicis = the Medici fountain|may-dee-SEES|
+Sempé|name|m|Sempé (French cartoonist)|sah(n)-PAY|
+Jean-Pierre Bourdon|name|m|Jean-Pierre Bourdon (the chatty young man)|zhah(n)-PYER boor-DOH(N)|
+Pierre|name|m|Pierre|PYER|
+Besson|name|f|Besson (surname)|beh-SOH(N)|
+Charles-de-Gaulle|name|m|Charles de Gaulle airport|sharl-duh-GOHL|
+Home latin|name|m|the Home Latin (Robert's hotel)|ohm-lah-TA(N)|
+quartier|n|m|neighbourhood, district|kar-TYAY|pl=quartiers
+quelquefois|adv||sometimes|kel-kuh-FWAH|
+=FORMS
+bourdon|jean-pierre bourdon|
+home|home latin|
+appelez|appeler|vous form: vous vous appelez = your name is; comment vous appelez-vous ? = what's your name?
+appelles|appeler|tu form: comment t'appelles-tu ? = what's your name?
+approche|approcher|il/elle form: s'approche = comes closer
+contemple|contempler|il/elle form: contemplates
+descend|descendre|il/elle form: descend dans un hôtel = stays at a hotel
+devient|devenir|il/elle form: becomes
+dort|dormir|il/elle form: sleeps
+exclame|exclamer|il/elle form: s'exclame = exclaims
+habille|habiller|il/elle form: dresses; s'habille = gets dressed
+importants|important|masculine plural
+mortes|mort|feminine plural: les feuilles mortes = dead (fallen) leaves
+observe|observer|il/elle form: watches
+perd|perdre|il/elle form: se perd = gets lost, fades into
+perdu|perdre|past participle: lost; perdu dans = lost in
+promène|promener|il/elle form: walks (the dog); se promène = goes for a walk
+promènent|promener|ils form: se promènent = they stroll
+quelles|quel|feminine plural: quelles belles mains ! = what beautiful hands!
+quels|quel|masculine plural: quels beaux yeux ! = what beautiful eyes!
+ramasse|ramasser|il/elle/on form: picks up
+remarque|remarquer|il/elle form: notices
+repose|reposer|il/elle form: se repose = rests
+sera|être|future, il/elle form: will be; ce sera = it will be
+tombent|tomber|ils/elles form: fall
+travaillent|travailler|ils form: (they) work
+travailles|travailler|tu form: (you) work
+trompe|tromper|je/il form: je me trompe = I'm wrong; il se trompe = he's wrong
+trompes|tromper|tu form: tu te trompes = you're wrong
+trompez|tromper|vous form: vous vous trompez = you're wrong
+trompé|tromper|past participle: il s'est trompé de bouteille = he took the wrong bottle
+trompée|tromper|past participle, feminine: elle s'est trompée de porte = she went to the wrong door
+trouves|trouver|tu form: comment tu la trouves ? = what do you think of it?
+voit|voir|il/elle form: sees
+étudie|étudier|il/elle form: studies
+étudient|étudier|ils form: (they) study
+xixe|siècle|XIXe = 19th (dix-neuvième)
+feuilles|feuille|plural
+jupes|jupe|plural
+marrons|marron|plural: chestnuts
+pulls|pull|plural
+moyen|moyen|le Moyen Âge = the Middle Ages
+=CONJ
+contempler|je contemple|tu contemples|il contemple|nous contemplons|vous contemplez|ils contemplent
+descendre|je descends|tu descends|il descend|nous descendons|vous descendez|ils descendent
+devenir|je deviens|tu deviens|il devient|nous devenons|vous devenez|ils deviennent
+exclamer|je m'exclame|tu t'exclames|il s'exclame|nous nous exclamons|vous vous exclamez|ils s'exclament
+explorer|j'explore|tu explores|il explore|nous explorons|vous explorez|ils explorent
+habiller|j'habille|tu habilles|il habille|nous habillons|vous habillez|ils habillent
+perdre|je perds|tu perds|il perd|nous perdons|vous perdez|ils perdent
+promener|je promène|tu promènes|il promène|nous promenons|vous promenez|ils promènent
+ramasser|je ramasse|tu ramasses|il ramasse|nous ramassons|vous ramassez|ils ramassent
+reposer|je me repose|tu te reposes|il se repose|nous nous reposons|vous vous reposez|ils se reposent
+apprendre|j'apprends|tu apprends|il apprend|nous apprenons|vous apprenez|ils apprennent
+approcher|je m'approche|tu t'approches|il s'approche|nous nous approchons|vous vous approchez|ils s'approchent

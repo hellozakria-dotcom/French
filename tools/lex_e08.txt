@@ -1,0 +1,286 @@
+=LEMMAS
+abord|adv||d'abord = first, first of all|ah-BOR|
+accord|n|m|agreement; d'accord = OK, agreed|ah-KOR|
+agent|n|m|agent; agent de police = police officer|ah-ZHAH(N)|pl=agents
+agaçant|adj||irritating, annoying|ah-gah-SAH(N)|f=agaçante; pl=agaçants
+agréable|adj||pleasant, nice|ah-gray-AHBL|
+ailleurs|adv||elsewhere; d'ailleurs = besides, in fact|ah-YUHR|
+album|n|m|album|al-BOM|
+annonce|n|f|announcement; advert|ah-NOH(N)S|pl=annonces
+an|n|m|year; il a 70 ans = he is 70|AH(N)|pl=ans
+après|prep||after; d'après = based on, after|ah-PRE|
+arbre|n|m|tree; arbre généalogique = family tree|ARBR|pl=arbres
+argent|n|m|money; silver|ar-ZHAH(N)|
+arrière-grand-mère|n|f|great-grandmother|ah-ryer-grah(n)-MER|
+arrière-grand-père|n|m|great-grandfather|ah-ryer-grah(n)-PER|
+arrière-petit-fils|n|m|great-grandson|ah-ryer-puh-tee-FEES|
+arrière-petite-fille|n|f|great-granddaughter|ah-ryer-puh-teet-FEE-yuh|
+bâton|n|m|stick|bah-TOH(N)|
+cadeau|n|m|present, gift|kah-DOH|pl=cadeaux
+cancer|n|m|cancer|kah(n)-SER|
+caractère|n|m|character, temper; un sale caractère = a nasty temper|kah-rak-TER|
+ceci|pron||this|suh-SEE|
+celui|pron||the one (masc.); celui-ci = this one|suh-LWEE|
+chance|n|f|luck; avoir de la chance = to be lucky|SHAH(N)S|
+chef|n|m|boss, head; chef de service = head of department|SHEF|pl=chefs
+chocolat|n|m|chocolate|shoh-koh-LAH|pl=chocolats
+ci|adv||here (in celui-ci, celle-ci = this one)|SEE|
+cinq|num||five|SA(N)K|
+connaître|v||to know (a person, a place)|koh-NETR|conj=connaître
+conversation|n|f|conversation|koh(n)-ver-sah-SYOH(N)|
+cousin|n|m|cousin|koo-ZA(N)|f=cousine; pl=cousins
+cuisine|n|f|kitchen; cooking|kwee-ZEEN|
+célibataire|adj||single, unmarried|say-lee-bah-TER|
+côté|n|m|side; à côté = next to it, nearby; du côté de = on the side of|koh-TAY|
+divorcé|adj||divorced|dee-vor-SAY|f=divorcée
+double|adj||double|DOOBL|
+décès|n|m|death (formal)|day-SE|
+encore|adv||again; still; more|ah(n)-KOR|
+enfant|n|m|child|ah(n)-FAH(N)|pl=enfants
+ennuyer|v||to bother, to annoy; to bore|ah(n)-nwee-YAY|conj=ennuyer
+embêter|v||to annoy, to bug (casual)|ah(n)-be-TAY|conj=embêter
+agacer|v||to irritate, to get on someone's nerves|ah-gah-SAY|conj=agacer
+acheter|v||to buy|ash-TAY|conj=acheter
+adorer|v||to love, to adore|ah-doh-RAY|conj=adorer
+choisir|v||to choose|shwah-ZEER|conj=choisir
+commencer|v||to begin, to start|koh-mah(n)-SAY|conj=commencer
+chercher|v||to look for; aller chercher = to go and get|sher-SHAY|conj=chercher
+demander|v||to ask|duh-mah(n)-DAY|conj=demander
+détester|v||to hate|day-tes-TAY|conj=détester
+épouser|v||to marry|ay-poo-ZAY|conj=épouser
+essayer|v||to try|ay-say-YAY|conj=essayer
+examiner|v||to examine|eg-zah-mee-NAY|conj=examiner
+montrer|v||to show|moh(n)-TRAY|conj=montrer
+naître|v||to be born; nous sommes nés = we were born|NETR|conj=naître
+permettre|v||to allow; permettez-moi de … = allow me to …|per-METR|conj=permettre
+prendre|v||to take|PRAH(N)DR|conj=prendre
+présenter|v||to introduce, to present|pray-zah(n)-TAY|conj=présenter
+prévenir|v||to warn|pray-vuh-NEER|conj=prévenir
+répondre|v||to answer|ray-POH(N)DR|conj=répondre
+sauver|v||to save, to rescue|soh-VAY|conj=sauver
+sortir|v||to go out|sor-TEER|conj=sortir
+trouver|v||to find; to think (je trouve que = I think that)|troo-VAY|conj=trouver
+mourir|v||to die; il est mort = he is dead, he died|moo-REER|conj=mourir
+exemple|n|m|example|eg-ZAH(N)PL|pl=exemples
+extraordinaire|adj||extraordinary, wonderful|eks-trah-or-dee-NER|
+faire-part|n|m|announcement card (birth, wedding, death)|fer-PAR|
+famille|n|f|family|fah-MEE-yuh|pl=familles
+fatigant|adj||tiring|fah-tee-GAH(N)|f=fatigante; pl=fatigants
+fond|n|m|bottom; au fond = deep down|FOH(N)|
+fortune|n|f|fortune|for-TÜN|
+frère|n|m|brother|FRER|pl=frères
+grand-mère|n|f|grandmother|grah(n)-MER|pl=grands-mères
+grand-oncle|n|m|great-uncle|grah(n)-TOH(N)KL|
+grand-père|n|m|grandfather|grah(n)-PER|pl=grands-pères
+grand-tante|n|f|great-aunt|grah(n)-TAH(N)T|
+grands-parents|n|m|grandparents|grah(n)-pah-RAH(N)|
+guerre|n|f|war|GER|
+généalogie|n|f|genealogy|zhay-nay-ah-loh-ZHEE|
+généalogique|adj||genealogical; arbre généalogique = family tree|zhay-nay-ah-loh-ZHEEK|
+incroyable|adj||incredible|a(n)-krwah-YAHBL|
+jour|n|m|day|ZHOOR|pl=jours
+journal|n|m|newspaper|zhoor-NAL|pl=journaux
+loisir|n|m|leisure; des loisirs = free time|lwah-ZEER|pl=loisirs
+lunettes|n|f|glasses; lunettes noires = dark glasses|lü-NET|
+là-bas|adv||over there|lah-BAH|
+mal|adv||badly; pas mal = not bad, good-looking|MAL|
+maman|n|f|Mum, Mom|mah-MAH(N)|
+mari|n|m|husband|mah-REE|
+mariage|n|m|wedding; marriage|mah-RYAHZH|
+marié|adj||married|mah-RYAY|f=mariée
+maternel|adj||maternal, on the mother's side|mah-ter-NEL|f=maternelle
+mauvais|adj||bad|moh-VE|f=mauvaise
+mois|n|m|month|MWAH|
+monde|n|m|world; tout le monde = everyone|MOH(N)D|
+mort|adj||dead|MOR|f=morte
+mère|n|f|mother|MER|pl=mères
+même|adj||same; even (adv.)|MEM|
+naissance|n|f|birth|ne-SAH(N)S|
+neveu|n|m|nephew|nuh-VUH|pl=neveux
+nièce|n|f|niece|NYES|pl=nièces
+noël|n|m|Christmas; arbre de Noël = Christmas tree|noh-EL|
+nouveau|adj||new|noo-VOH|f=nouvelle
+occupé|adj||busy|oh-kü-PAY|f=occupée
+oncle|n|m|uncle|OH(N)KL|
+ouais|intj||yeah (casual)|WE|
+où|adv||where|OO|
+papa|n|m|Dad|pah-PAH|
+parent|n|m|parent; relative|pah-RAH(N)|pl=parents
+pareil|adj||the same|pah-RAY|
+pauvre|adj||poor|POHVR|
+personne|n|f|person|per-SON|
+petit-fils|n|m|grandson|puh-tee-FEES|
+petite-fille|n|f|granddaughter|puh-teet-FEE-yuh|
+petits-enfants|n|m|grandchildren|puh-tee-zah(n)-FAH(N)|
+photo|n|f|photo|foh-TOH|pl=photos
+police|n|f|police|poh-LEES|
+puis|adv||then|PWEE|
+quel|adj||which, what; quel âge ? = how old?|KEL|f=quelle
+quoi|pron||what (casual)|KWAH|
+relation|n|f|connection, relationship|ruh-lah-SYOH(N)|pl=relations
+riche|adj||rich|REESH|
+sale|adj||dirty; (before a noun) nasty|SAL|
+service|n|m|department; service|ser-VEES|
+suite|n|f|tout de suite = right away|SWEET|
+surtout|adv||especially, above all|sür-TOO|
+sœur|n|f|sister|SUHR|pl=sœurs
+tante|n|f|aunt|TAH(N)T|
+tata|n|f|auntie (child's word)|tah-TAH|
+technique|adj||technical|tek-NEEK|
+toujours|adv||always; still|too-ZHOOR|
+toutou|n|m|doggie (child's word)|too-TOO|
+trois|num||three|TRWAH|
+tutu|n|m|tutu (ballet skirt)|tü-TÜ|
+utile|adj||useful|ü-TEEL|
+vacances|n|f|holidays, vacation; en vacances = on holiday|vah-KAH(N)S|
+valise|n|f|suitcase|vah-LEEZ|
+veuve|n|f|widow|VUHV|pl=veuves
+votre|det||your (polite)|VOTR|pl=vos
+notre|det||our|NOTR|pl=nos
+âge|n|m|age; quel âge … ? = how old …?|AHZH|
+écoute|intj||listen! (to a friend)|ay-KOOT|
+mon|det||my (before a masc. noun or a vowel)|moh(n)|f=ma; pl=mes
+ton|det||your (friend; masc. or before a vowel)|toh(n)|f=ta; pl=tes
+me|pron||me, to me, myself|muh|
+eux|pron||them, they (stressed, masc.)|UH|
+y|pron||there; il y a = there is / there are|EE|
+toi-même|pron||yourself|twah-MEM|
+Adolphe|name|m|Adolphe Belleau (Mireille's great-grandfather)|ah-DOLF|
+Belleau|name||Belleau (Mireille's family name)|be-LOH|
+Pothier|name||Pothier (Mireille's mother's family)|poh-TYAY|
+Cécile|name|f|Cécile (Mireille's older sister)|say-SEEL|
+Jean-Denis|name|m|Jean-Denis (Cécile's husband)|zhah(n)-duh-NEE|
+Georgette|name|f|Georgette (Mireille's aunt)|zhor-ZHET|
+Georges|name|m|Georges (Mireille's cousin)|ZHORZH|
+Yvonne|name|f|Yvonne (Mireille's cousin)|ee-VON|
+Amélie|name|f|Amélie (Mireille's great-aunt)|ah-may-LEE|
+Casimir|name|m|Casimir (Mireille's great-uncle)|kah-zee-MEER|
+Anatole|name|m|Anatole (Mireille's grandfather)|ah-nah-TOL|
+Armand|name|m|Armand (Mireille's uncle)|ar-MAH(N)|
+Arlette|name|f|Arlette (Armand's wife)|ar-LET|
+François|name|m|François Belleau (Mireille's father)|frah(n)-SWAH|
+Madeleine|name|f|Madeleine Belleau (Mireille's mother)|mad-LEN|
+Paulette|name|f|Paulette (Mireille's aunt)|poh-LET|
+Sophie|name|f|Sophie (Mireille's cousin)|soh-FEE|
+Philippe|name|m|Philippe (Sophie's brother)|fee-LEEP|
+Henri|name|m|Henri Pothier (Mireille's uncle)|ah(n)-REE|
+Juliette|name|f|Juliette Pothier (Mireille's aunt)|zhü-LYET|
+Louise|name|f|Louise Pothier (Mireille's grandmother)|LWEEZ|
+Lucie|name|f|Lucie Pothier|lü-SEE|
+Léon|name|m|Léon Pothier (Mireille's grandfather)|lay-OH(N)|
+Édouard|name|m|Édouard Pothier|ay-DWAR|
+Eugénie|name|f|Eugénie Daubois|uh-zhay-NEE|
+Daubois|name||Daubois|doh-BWAH|
+Jeanne|name|f|Jeanne Langlois|ZHAN|
+Langlois|name||Langlois|lah(n)-GLWAH|
+Colette|name|f|Colette (Mireille's friend)|koh-LET|
+Fido|name|m|Fido (Aunt Georgette's dog)|fee-DOH|
+Bretagne|name|f|Brittany (a region of France)|bruh-TAN-yuh|
+Figaro|name|m|Le Figaro (a French newspaper)|fee-gah-ROH|
+Vénus|name|f|Venus|vay-NÜS|
+Botticelli|name|m|Botticelli (Italian painter)|boh-tee-che-LEE|
+Murillo|name|m|Murillo (Spanish painter)|mü-ree-YOH|
+Vierge|name|f|la Vierge = the Virgin Mary|VYERZH|
+Cro-Magnon|name|m|Cro-Magnon (prehistoric man)|kroh-mah-NYOH(N)|
+Parcrand|name|m|Parcrand|par-KRAH(N)|
+Landru|name|m|Landru|lah(n)-DRÜ|
+Jean-Pierre|name|m|Jean-Pierre|zhah(n)-PYER|
+père|n|m|father|PER|pl=pères
+=FORMS
+regardons|regarder|nous command: let's look
+achète|acheter|il/elle form: buys
+adore|adorer|il/elle form: loves
+agaces|agacer|tu form: tu m'agaces = you're getting on my nerves
+agaçants|agaçant|masculine plural
+ans|an|plural: years (age: il a 70 ans)
+arrière-arrière-arrière-grand-père|arrière-grand-père|great-great-great-grandfather
+arrière-arrière-arrière-arrière-grand-père|arrière-grand-père|great-great-great-great-grandfather
+as|avoir|tu form: (you) have — t'as = tu as (casual)
+avez|avoir|vous form: (you) have
+avons|avoir|nous form: (we) have
+ont|avoir|ils/elles form: (they) have
+cadeaux|cadeau|plural
+celui|celui|
+cet|ce|masculine before a vowel: cet agent
+chocolats|chocolat|plural
+choisis|choisir|tu command: pick one!
+commencez|commencer|vous form: (you) begin
+commençons|commencer|nous command: let's start
+compris|comprendre|past participle: vous avez compris = you've understood
+connaître|connaître|
+cousine|cousin|feminine: (female) cousin
+cousins|cousin|plural
+demande|demander|il/elle form: asks
+dis|dire|tu command: dis bonjour ! = say hello! — also je/tu form: je te dis = I'm telling you
+divorcé|divorcé|
+déteste|détester|il/elle form: hates
+embête|embêter|il/elle form: annoys — elle l'embête = she's annoying her
+embêtes|embêter|tu form: tu m'embêtes = you're annoying me
+enfants|enfant|plural: children
+ennuie|ennuyer|il/elle form: ça ne vous ennuie pas ? = you don't mind?
+ennuient|ennuyer|ils form: bother
+ennuies|ennuyer|tu form: tu m'ennuies = you're bothering me
+épouse|épouser|il/elle form: marries
+essayer|essayer|
+examinez|examiner|vous form: (you) examine
+fatigants|fatigant|masculine plural
+jouerez|jouer|future, vous form: you will play
+m'|me|short for me before a vowel
+ma|mon|feminine: my
+mes|mon|plural: my
+mariée|marié|feminine
+morte|mort|feminine: dead
+montrer|montrer|
+nés|naître|past participle, plural: nous sommes nés = we were born
+neveux|neveu|plural
+nièces|nièce|plural
+occupée|occupé|feminine: busy
+permettez-moi|permettre|vous command + moi: allow me
+permettez|permettre|vous form
+pourrais|pouvoir|je form, conditional: I could
+prenez|prendre|vous command: take!
+prenons|prendre|nous command: let's take
+présente|présenter|je/il form: introduce(s) — je te présente = let me introduce
+préviens|prévenir|je form: je te préviens = I'm warning you
+répondre|répondre|
+sauvé|sauver|past participle: vous avez sauvé = you saved
+sommes|être|nous form: (we) are
+sort|sortir|il/elle form: goes out
+t'|te|short for te before a vowel; t'as = tu as (casual)
+ta|ton|feminine: your
+toi-même|toi-même|
+tata|tata|
+trouve|trouver|il/elle form: finds; je trouve = I think
+trouvez|trouver|vous form: vous ne trouvez pas ? = don't you think?
+veuves|veuve|plural
+viens|venir|tu command: come here!
+écoute|écoute|
+eux|eux|
+y|y|
+celui-ci|celui|this one
+=CONJ
+connaître|je connais|tu connais|il connaît|nous connaissons|vous connaissez|ils connaissent
+ennuyer|j'ennuie|tu ennuies|il ennuie|nous ennuyons|vous ennuyez|ils ennuient
+embêter|j'embête|tu embêtes|il embête|nous embêtons|vous embêtez|ils embêtent
+agacer|j'agace|tu agaces|il agace|nous agaçons|vous agacez|ils agacent
+acheter|j'achète|tu achètes|il achète|nous achetons|vous achetez|ils achètent
+adorer|j'adore|tu adores|il adore|nous adorons|vous adorez|ils adorent
+choisir|je choisis|tu choisis|il choisit|nous choisissons|vous choisissez|ils choisissent
+commencer|je commence|tu commences|il commence|nous commençons|vous commencez|ils commencent
+chercher|je cherche|tu cherches|il cherche|nous cherchons|vous cherchez|ils cherchent
+demander|je demande|tu demandes|il demande|nous demandons|vous demandez|ils demandent
+détester|je déteste|tu détestes|il déteste|nous détestons|vous détestez|ils détestent
+épouser|j'épouse|tu épouses|il épouse|nous épousons|vous épousez|ils épousent
+essayer|j'essaie|tu essaies|il essaie|nous essayons|vous essayez|ils essaient
+examiner|j'examine|tu examines|il examine|nous examinons|vous examinez|ils examinent
+montrer|je montre|tu montres|il montre|nous montrons|vous montrez|ils montrent
+naître|je nais|tu nais|il naît|nous naissons|vous naissez|ils naissent
+permettre|je permets|tu permets|il permet|nous permettons|vous permettez|ils permettent
+prendre|je prends|tu prends|il prend|nous prenons|vous prenez|ils prennent
+présenter|je présente|tu présentes|il présente|nous présentons|vous présentez|ils présentent
+prévenir|je préviens|tu préviens|il prévient|nous prévenons|vous prévenez|ils préviennent
+répondre|je réponds|tu réponds|il répond|nous répondons|vous répondez|ils répondent
+sauver|je sauve|tu sauves|il sauve|nous sauvons|vous sauvez|ils sauvent
+sortir|je sors|tu sors|il sort|nous sortons|vous sortez|ils sortent
+trouver|je trouve|tu trouves|il trouve|nous trouvons|vous trouvez|ils trouvent
+mourir|je meurs|tu meurs|il meurt|nous mourons|vous mourez|ils meurent

@@ -1,0 +1,180 @@
+# One block per clip: @number|French title|English title|key line (line number)|"why it's like this" note
+# then Q|question|right answer|wrong|wrong   (comprehension, multiple choice)
+# Lines like this are notes for the builder; the French lines themselves live only in the private clip pack.
+@1|Le portrait de Robert|Robert's portrait|1|**nous allons faire** = we are going to do. French talks about the near future with **aller + infinitive**, just like English "going to": *nous allons* (we are going) + *faire* (to do). Note **du jeune homme**: *de + le* always fuses into **du**.
+Q|What is today's lesson about?|The young man of the story, Robert|Mireille's family|A trip to America
+Q|Where is Robert from?|America|France|Canada
+@2|Il n'est pas gros !|He's not fat!|9|**Robert n'a pas de ventre.** After a negative (**ne … pas**), *un, une, des* turn into **de**: *il a **un** ventre* → *il n'a pas **de** ventre*. Before a vowel *ne* and *de* shrink to **n'** and **d'**.
+Q|What does the teacher mean by "solide"?|Sturdy, strong — not fat|Fat|Tall
+Q|Who has a big belly?|Obélix|Robert|The teacher
+@3|Plus grand que Mireille|Taller than Mireille|13|Comparisons: **plus + adjective + que** = more … than (*plus grand que* = taller than), **moins + adjective + que** = less … than. In line 16 the adjective is feminine — **moins grand*e*** — because it describes *elle*.
+Q|How tall is Robert?|About 1.70–1.71 m|1.63 m|1.80 m
+Q|Who is taller?|Robert|Mireille|They are the same height
+@4|Très sportif|Very athletic|21|**faire du + sport**: French says "to do" a sport: *il fait **du** ski, **du** volley*. *du* = *de + le* (masculine sports); with a feminine one it becomes **de la** (*de la planche à voile*, clip 28).
+Q|What does Robert do a lot of?|Sports|Cooking|Reading
+Q|Which of these does Robert do?|Water-skiing|Horse racing|Fencing
+@5|Les épaules carrées|Square shoulders|27|**les épaules larges et carrées**: adjectives agree with the noun. *épaule* is feminine plural, so *large* → **larges** and *carré* → **carré*es*** (feminine *-e* + plural *-s*). Most adjectives also come **after** the noun in French.
+Q|Why does Robert need some free time, according to the student?|To take a nap|To work|To play sport
+Q|What are Robert's shoulders like?|Broad and square|Narrow|Round and small
+@6|Blond ou brun ?|Blond or dark?|33|**Robert va être brun** = Robert is going to be dark-haired (aller + infinitive again). In French **brun** describes a person with dark/brown hair; for the hair itself you say **les cheveux noirs** (black hair). Note the article: *il a **les** cheveux noirs* — French uses *les*, not "his", for body parts.
+Q|What does the student want Robert's hair to be?|Blond|Red|Black
+Q|What hair colour does Robert get?|Black (he's dark-haired)|Blond|Grey
+@7|Et les sourcils ?|And the eyebrows?|44|**il faut** = you need, it's necessary (verb *falloir*, used only with *il*). *Il faut des sourcils noirs* = you need black eyebrows. Notice **ça ne va pas** = that doesn't work / that's not right.
+Q|Why can't Robert have blond eyebrows?|Because his hair is black|Because the student wants red ones|Because blond is too serious
+Q|What colour does the student say makes hair look distinguished?|Grey or white|Red|Black
+@8|Minces ou épais ?|Thin or thick?|53|Two adjectives with one noun: **les sourcils noirs, épais** — both go after the noun. *épais* already ends in *-s*, so its masculine plural doesn't change: *un sourcil épais → des sourcils épais*.
+Q|What are Robert's eyebrows going to be like?|Black and fairly thick|Blond and thin|Grey and thick
+Q|What does "c'est dommage" mean?|It's a pity|It's dangerous|It's elementary
+@9|Une moustache ?|A moustache?|60|Future negative with aller: **Robert ne va pas avoir de moustache**. *ne … pas* wraps the conjugated verb (*va*), and *une* becomes **de** after the negative, like in clip 2.
+Q|What does the teacher ask the audience to decide?|Whether Robert has a moustache|Robert's age|Robert's name
+Q|Does Robert get a moustache?|No|Yes|Only a small one
+@10|Les yeux marron|Brown eyes|66|**les yeux marron**: *marron* (literally "chestnut") is an **invariable** colour adjective — it never takes *-s* or *-e*: *des yeux marron*, *une veste marron*. Compare *bleus*, which does change: *les yeux bleus*.
+Q|What colour are Robert's eyes?|Brown|Blue|Black
+Q|Which of these does Robert have?|Broad shoulders|A beard|White hair
+@11|Au moral|His character|78|**moins vif que Mireille** = less quick than Mireille. *l'esprit vif* = a quick mind. **lui aussi** = him too: *lui* is the stressed form of *il*, used for emphasis.
+Q|What is Robert's mind like?|Quick, but a little less than Mireille's|Very slow|Quicker than Mireille's
+Q|Who talks more?|Mireille|Robert|They talk the same amount
+@12|Moqueuse|She loves to tease|81|Masculine **-eur** adjectives often become **-euse** in the feminine: *moqueur → moqueuse*. Mireille is a woman, so *Mireille est très moqueu**se***.
+Q|What is Mireille like?|She teases a lot|She is very calm|She is very forgiving
+Q|How is Robert different?|He is more forgiving|He teases more|He is shorter
+@13|Ils sont très différents|They're very different|90|Two short sentences side by side: **Elle fait du patin à glace, il fait du patin à roulettes.** *faire du patin* = to skate; *à glace* (on ice) / *à roulettes* (on wheels) say what kind.
+Q|What does Mireille do?|Ice-skating|Roller-skating|Water-skiing
+Q|What colour are Mireille's eyes?|Blue|Brown|Green
+@14|La rencontre|The meeting|101|**Qu'est-ce que …?** = What …? It's a fixed question starter: *Qu'est-ce que vous croyez?* = What do you think? **la rencontre** is the noun from the verb *rencontrer* (to meet).
+Q|What does the teacher wonder about?|What will happen when they meet|Where Robert lives|How old Mireille is
+Q|Who might meet whom?|The young man and the young woman|Robert and the teacher|Mireille and Obélix
+@15|Quelque chose comme ça|Something like this|102|**Est-ce que** turns any sentence into a yes/no question: *Ça va donner quelque chose comme ça* → *Est-ce que ça va donner quelque chose comme ça ?* **ou bien** = or else.
+Q|What do the three imagined meetings show?|Different ways the meeting could turn out|Three different cities|Three sports
+Q|In the last imagined meeting, how do they behave?|They insult each other|They dance|They shake hands
+@16|Un très sympathique jeune homme|A very nice young man|112|**qui** = who / which, linking two ideas: *un jeune homme **qui** est américain **et qui** s'appelle Robert*. **s'appeler** = to be called (literally "to call oneself").
+Q|Why did they choose the name Robert?|It's both French and American|It's the teacher's name|It's short
+Q|Does "solide" mean fat?|No|Yes|Only for cars
+@17|Gros, grosse|Fat, big|119|**gros → grosse**: the feminine doubles the *s* and adds *-e*. *Ce monsieur est gros*, *cette dame est grosse*. With things, *gros* means big: *une grosse voiture*.
+Q|How does the teacher politely say a lady is fat?|Elle est un peu forte|Elle est mince|Elle est solide
+Q|The last car shown is…|small|big|a truck
+@18|Gros camions, petits chiens|Big trucks, small dogs|125|**de petits camions**: when an adjective comes **before** a plural noun, *des* often becomes **de**: *des camions* but *de petits camions*. *gros* and *petit* are among the few adjectives placed before the noun.
+Q|What is shown as "gros"?|A truck|Robert|A finger
+Q|What does "un tout petit chien" mean?|A tiny dog|A fat dog|An old dog
+@19|Mesurons Robert|Let's measure Robert|133|**il fait 1,70 m** = he is 1.70 m tall. French uses *faire* (and *mesurer*) for height: *il fait / il mesure un mètre soixante-dix*. Say *1,70 m* as **un mètre soixante-dix** (the comma is the decimal point).
+Q|Is Robert very tall?|No, fairly tall|Yes, very tall|No, he's short
+Q|Which verb can you use for height besides "mesurer"?|faire|avoir|aller
+@20|Un mètre soixante-dix|1.70 metres|137|**il pèse** — *peser* changes its *e* to **è** when the ending is silent: *je pèse, il pèse, ils pèsent*, but *nous pesons, vous pesez*.
+Q|What is being measured here?|Robert's height|Robert's weight|The room
+Q|What is the final measurement?|1.71 m|1.60 m|1.50 m
+@21|Pesons Robert|Let's weigh Robert|143|**Il pèse 70 kilos** = he weighs 70 kilos. Read *70* as **soixante-dix** (sixty-ten) — French has no separate word for seventy.
+Q|How much does Robert weigh?|70 kilos|80 kilos|90 kilos
+Q|What does "peser" mean?|To weigh|To measure|To count
+@22|Combien est-ce que vous mesurez ?|How tall are you?|144|**Combien est-ce que vous mesurez ?** = How tall are you? (literally "how much do you measure?"). *combien* + *est-ce que* + normal sentence order is the easiest way to ask "how much / how many".
+Q|What does the man say about his height?|Rather short|Rather tall|Very tall
+Q|What does he say about his weight?|Rather fat|Rather slim|He doesn't know
+@23|Plutôt mince|Rather slim|156|The adjective agrees with the person asked: to a woman, **plutôt gross*e*** (feminine); to a man (clip 22), **plutôt gros**. *mince* already ends in *-e*, so it's the same for both.
+Q|How much does the young woman weigh?|45 kilos|60 kilos|69 kilos
+Q|What does Marie-Laure do when she can't sleep?|She counts numbers|She reads|She sings
+@24|Marie-Laure compte|Marie-Laure counts|160|**70 = soixante-dix** (60 + 10), **80 = quatre-vingts** (4 × 20), **90 = quatre-vingt-dix** (4 × 20 + 10). From 71 to 79 you keep adding to *soixante*: 71 *soixante et onze*, 72 *soixante-douze*…
+Q|What is Marie-Laure doing?|Counting to fall asleep|Doing homework|Playing a game
+Q|How do you say 80 in French?|quatre-vingts|huit-dix|octante-dix
+@25|Les nombres 30–69|Numbers 30–69|163|Tens: **trente (30), quarante (40), cinquante (50), soixante (60)**. 21, 31, 41, 51, 61 use **et un**: *soixante **et** un*; the rest use a hyphen: *soixante-deux*.
+Q|How do you say 61?|soixante et un|soixante-un-et|six-un
+Q|Which number comes after cinquante (50)?|soixante (60)|quarante (40)|septante
+@26|Les nombres 70–99|Numbers 70–99|166|After 69 French counts in twenties: **soixante-dix (70), soixante et onze (71), quatre-vingts (80), quatre-vingt-un (81 — no *et*, no *s*), quatre-vingt-dix (90), quatre-vingt-dix-neuf (99)**.
+Q|What is quatre-vingt-dix?|90|80|70
+Q|What is 99?|quatre-vingt-dix-neuf|neuf-neuf|soixante-dix-neuf
+@27|Les numéros de maison|House numbers|167|**vous ne pouvez pas vous tromper** = you can't go wrong. *se tromper* (to make a mistake) is reflexive: the *se* changes with the person — *je **me** trompe, vous **vous** trompez*.
+Q|What does the teacher ask you to read?|House numbers|Phone numbers|Prices
+Q|"Vous ne pouvez pas vous tromper" means…|You can't go wrong|You can't read|You can't count
+@28|La planche à voile|Windsurfing|174|**faire de la planche à voile**: *planche* is feminine, so *de + la* stays **de la** (it doesn't fuse like *du*). Compare *faire **du** ski* (masculine).
+Q|What does Mireille do on the water?|Windsurfing|Water-skiing|Swimming
+Q|Do all French people windsurf, according to the teacher?|Almost all|Nobody|Only in winter
+@29|Le verbe « faire »|The verb "faire"|181|**faire** is irregular: *je fais, tu fais, il fait, nous faisons, vous **faites**, ils **font***. *Vous faites* and *ils font* are the ones learners get wrong — never "faisez" or "faisent".
+Q|What is the "vous" form of faire?|vous faites|vous faisez|vous font
+Q|What is the "ils" form of faire?|ils font|ils faisent|ils fait
+@30|Qu'est-ce qu'on peut faire ?|What can you do?|189|**on peut + infinitive** = you can / one can: *on peut faire du ski*. *on* is very common in French for "people in general" or "we", and it takes the *il* form of the verb (*on peut, on fait*).
+Q|Which activity is "less tiring"?|Taking a nap|Water-skiing|Hang-gliding
+Q|What does "on peut" mean?|One can / you can|We must|They want
+@31|Costaud|Strapping|197|**larges ↔ étroites**: *large* means **broad/wide**, not "large" (big)! Its opposite is *étroit* (narrow). Both are feminine plural here to match *épaules*.
+Q|What does "des épaules étroites" mean?|Narrow shoulders|Broad shoulders|Square shoulders
+Q|Who else is "costaud"?|Obélix|Mireille|Marie-Laure
+@32|Large, étroit|Wide, narrow|204|**Voilà** = here is / there is (pointing at something): *Voilà un menton carré*. Notice **un front étroit** (masculine) vs **une route étroite** (feminine) — the *-e* makes the final *t* heard.
+Q|What is "un front"?|A forehead|A road|A chin
+Q|Does Robert have a beard?|No|Yes, a square one|Yes, a black one
+@33|Ça gratte !|It itches!|209|**Il n'aime pas la barbe, parce que ça gratte.** After *aimer* (like/love) French uses the definite article for things in general: *la barbe* = beards in general. **parce que** = because.
+Q|Why doesn't Robert like beards?|They itch|They're old-fashioned|They're grey
+Q|Who has a square beard?|Victor Hugo|Robert|Obélix
+@34|Elle se gratte|She's scratching herself|215|**gratter** vs **se gratter**: *Marie-Laure gratte* = she's scratching (at her paper); *elle **se** gratte* = she's scratching **herself**. The *se* (reflexive pronoun) shows the action comes back to the person.
+Q|What is Marie-Laure doing at first?|Her homework|Eating|Sleeping
+Q|What does "il se gratte" mean?|He's scratching himself|He's working|He's writing
+@35|Blanc, noir, brun|White, black, dark-haired|223|**brun** is about hair, not skin: *Il est blanc, mais il est brun* = he's white, but dark-haired. Agreement again: *la moustache noir**e***, *la barbe noir**e*** (feminine nouns).
+Q|Is Robert black?|No, he's white, with dark hair|Yes|He's blond
+Q|What does "il est brun" describe?|His dark hair|His skin|His clothes
+@36|Les cheveux gris|Grey hair|226|**j'ai les cheveux gris** = I have grey hair. *je* + *ai* → **j'ai** (elision before a vowel). Like English, *cheveux* (hair) is used in the plural.
+Q|What does the teacher say about grey hair?|It's very distinguished|It's ugly|It's for young people
+Q|What colour is the teacher's hair?|Grey|Black|Blond
+@37|Distingué(e)|Distinguished|230|**celle-ci** = this one (feminine), pointing at a lady; **celui-ci** would be the masculine. *-ci* = here, *-là* = there.
+Q|What does "distingué" mean?|Distinguished, refined|Different|Tired
+Q|Grey or white hair looks…|distinguished and serious|funny|young
+@38|Sérieux, sérieuse|Serious|236|**sérieux → sérieuse**: adjectives in **-eux** become **-euse** in the feminine: *un homme sérieux, une jeune fille sérieuse*. *sérieux* doesn't change in the masculine plural (it already ends in *x*).
+Q|Who is described as serious?|Ousmane|Obélix|The chicken
+Q|What is the feminine of "sérieux"?|sérieuse|sérieuxe|sérieusse
+@39|Calme et vive|Calm and lively|251|**moins calme / plus vive**: *Mireille est moins calme* = less calm; *elle est plus vive* = livelier. *vif → vive*: adjectives ending in **-f** change to **-ve** in the feminine.
+Q|Who is calmer?|Robert|Mireille|Both the same
+Q|What is the feminine of "vif"?|vive|vife|vivee
+@40|Une panne|A breakdown|254|**Je sais pas** = I dunno. In everyday speech French often drops the *ne* of *ne … pas*: the correct written form is *Je **ne** sais pas*.
+Q|What has happened?|A breakdown|A fire|An accident
+Q|Who says she's very calm?|The lady|The teacher|Robert
+@41|La mer est calme|The sea is calm|261|**Il dit qu'il est calme** = he says (that) he's calm. In French **que** (that) can never be dropped like in English; before *il* it becomes **qu'**.
+Q|Is the man really calm?|No, not very|Yes, very|He's asleep
+Q|Which word means "forgiving"?|indulgent|moqueur|costaud
+@42|Tonton Guillaume|Uncle Guillaume|267|**Elle ne l'a pas fait exprès** = She didn't do it on purpose. *l'* = *le* (it), placed **before** the verb; *a fait* is the past (passé composé) of *faire*. *exprès* = on purpose.
+Q|How does Uncle Guillaume react?|He says it's nothing|He gets angry|He leaves
+Q|Who is less forgiving than him?|Mireille|Marie-Laure|Robert
+@43|Espèce d'idiote !|You idiot!|271|**tu ne peux pas faire attention ?** = can't you be careful? *pouvoir* + infinitive; *tu peux* (you can). Mireille uses **tu** with her little sister — family and friends get *tu*, strangers get *vous*.
+Q|What does Marie-Laure say?|She didn't do it on purpose|She's sorry|She's tired
+Q|Who is more forgiving, Uncle Guillaume or Mireille?|Uncle Guillaume|Mireille|Neither
+@44|Hubert et Mireille|Hubert and Mireille|279|**Il est comment, ce Robert ?** = What's he like, this Robert? Spoken French often puts the question word at the end (*il est comment ?*) and repeats the noun after a comma for emphasis.
+Q|What does Hubert want to know?|What Robert is like|Where Robert lives|When Robert arrives
+Q|How does Mireille describe Robert's character?|Kind, sociable, forgiving|Serious and cold|Teasing and lazy
+@45|À vous ! (1)|Your turn! (1)|287|**Il n'est pas petit non plus** = he isn't short **either**. After a negative, "also" is **non plus**, not *aussi*.
+Q|In this exercise, whose part do you play?|Mireille's|Hubert's|The teacher's
+Q|Is Robert tall?|Not tall, not short|Very tall|Very short
+@46|À vous ! (2)|Your turn! (2)|290|**comment est-il ?** — inversion: swapping verb and subject (*il est → est-il*) makes a more formal question. Same meaning as *il est comment ?* (clip 44).
+Q|What colour is Robert's hair?|Black|Blond|Red
+Q|Which word is NOT used for Robert here?|moqueur|gentil|sociable
+@47|Ils ne se ressemblent pas|They don't look alike|293|**se ressembler** = to look like each other: *Ils ne se ressemblent pas.* Without *se*: *leur fils ne **leur** ressemble pas* = their son doesn't look like **them** (*leur* = to them).
+Q|Do Robert and Mireille look alike?|No|Yes|A little
+Q|What does "se ressembler" mean?|To look alike|To meet|To remember
+@48|Plus grand, plus petite|Taller, shorter|305|**plus petite que Robert**: in a comparison the adjective still agrees with its subject — *Mireille est plus petit**e*** (feminine), *Robert est plus grand*.
+Q|Do the two little girls look alike?|Yes|No|Only their hair
+Q|Who is shorter?|Mireille|Robert|They're the same
+@49|Moins grande|Less tall|308|**moins … que**: *Elle est moins grande que Robert* = She's less tall than Robert (= shorter). Same meaning as *plus petite que*, said from the other side.
+Q|"Mireille est moins grande que Robert" means…|Mireille is shorter than Robert|Mireille is taller|They're the same height
+Q|What might Mireille do?|Meet Robert|Marry Hubert|Go to America
+@50|Rencontrer|To meet|313|**ils vont se rencontrer** = they're going to meet (each other). With *aller* + infinitive, the reflexive *se* stays with the infinitive: *vont **se** rencontrer*.
+Q|How many friends does Mireille meet in the last picture?|Two|One|Three
+Q|"Une amie" is…|a female friend|a male friend|two friends
+@51|Le hasard|Chance|318|**c'est un jeu de hasard** = it's a game of chance. **de** links two nouns where English just puts them side by side: *jeu de hasard* (chance game), *numéro de maison* (house number).
+Q|Which is NOT shown as a game of chance?|Chess|Roulette|Dice
+Q|How will Robert and Mireille meet?|By chance|At school|At work
+@52|Masculin, féminin|Masculine, feminine|325|**brun → brune, fin → fine**: adding *-e* in the feminine makes the final consonant heard (*brun* sounds like "bra(n)", *brune* like "brün"). Listen for the difference.
+Q|What does "une jambe fine" mean?|A slender leg|A long leg|A strong leg
+Q|What changes between "brun" and "brune"?|The final n is pronounced|Nothing|The vowel disappears
+@53|Rousse, roux ; veuve, veuf|Red-haired; widow, widower|332|Feminine patterns: **-x → -sse** (*roux → rousse*), **-x → -se** (*sérieux → sérieuse*), **-f → -ve** (*vif → vive, sportif → sportive, veuf → veuve*), **-eur → -euse** (*moqueur → moqueuse*).
+Q|What is the masculine of "rousse"?|roux|rous|rousse
+Q|What is the feminine of "sportif"?|sportive|sportife|sportiffe
+@54|Qu'est-ce que c'est ?|What is it?|335|**Qu'est-ce que c'est ?** = What is it? / What's that? Answer with **C'est + un/une + noun** (*C'est un jeune homme*) or **C'est + name** (*C'est Robert*).
+Q|How do you answer "Qu'est-ce que c'est ?" about Hubert?|C'est Hubert|Il est Hubert|Ce sont Hubert
+Q|"Une jeune fille" means…|a young woman|a little girl's dress|a young man
+@55|Qui va être blond ?|Who'll be blond?|346|**Qui est-ce qui …?** = Who …? (subject). *Qui est-ce qui va être blond ?* = Who is going to be blond? Compare *Qu'est-ce que …?* = What …?
+Q|Who is going to be blond?|The young woman|The young man|Both
+Q|What is the young man going to be?|Dark-haired|Blond|Red-haired
+@56|Dommage !|Too bad!|356|**Tant pis pour vous** = too bad for you. The plural adjectives used as nouns: **les brunes** = dark-haired women, **les blonds** = blond men (the ending tells you which!).
+Q|Why does the man say "Dommage"?|He prefers dark-haired women|He prefers short people|He prefers Robert
+Q|Why does the woman say "Dommage"?|She prefers blond men|She prefers grey hair|She prefers beards
+@57|Tant pis pour vous|Too bad for you|370|**les cheveux longs ↔ les cheveux courts**: *long, court* go after *cheveux* and take a plural *-s*. *Il n'a pas **les** yeux bleus* — with body features the article *les* stays after a negative.
+Q|What does Mireille have?|Blue eyes and long hair|Brown eyes and short hair|Blue eyes and short hair
+Q|What does "récapitulons" mean?|Let's sum up|Let's start|Let's count
+@58|Récapitulons|Let's sum up|373|**En fait** = in fact, actually — a very common little phrase to correct or reinforce what you just said: *Ils ne se ressemblent pas beaucoup. En fait, ils sont très différents.*
+Q|Who has blue eyes?|Mireille|Robert|Both
+Q|What might happen?|They might meet|They might move|They might marry today
+@59|Ou je vous arrête !|Or I'll arrest you!|389|**arrêter** has two meanings: *Arrêtez !* = Stop! and *je vous arrête* = I'm arresting you. The policeman makes a joke with both. **ouste !** = scram!
+Q|Who stops the fight?|A policeman|The teacher|Hubert
+Q|What does "Arrêtez !" mean?|Stop!|Come here!|Sit down!
