@@ -53,12 +53,57 @@ function sfx(kind) {
     else if (kind === 'done') [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.11, 0.3));
   } catch (e) {}
 }
-// French voice for single words (the clips themselves give the real voices)
-function frVoice() { const v = speechSynthesis.getVoices(); return v.find(x => /^fr(-|_)FR/i.test(x.lang)) || v.find(x => /^fr/i.test(x.lang)); }
-function sayFr(text, rate = 0.9) {
-  try { const v = frVoice(); speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'fr-FR'; if (v) u.voice = v; u.rate = rate; speechSynthesis.speak(u); return true; } catch (e) { return false; }
+// French speech. Never let the browser fall back to an English voice:
+// 1) a real French voice on the device, best one first; 2) otherwise an online French voice (Google Translate audio).
+const TTS = {voice: null, loaded: false, audio: null, warned: false};
+function pickFrVoice() {
+  if (!('speechSynthesis' in window)) return null;
+  const all = speechSynthesis.getVoices(); if (all.length) TTS.loaded = true;
+  const fr = all.filter(x => /^fr([-_]|$)/i.test(x.lang));
+  const good = /google|natural|online|neural|premium|enhanced|amélie|amelie|thomas|audrey|aurélie|marie|denise|henri|eloise|vivienne|rémi|remi/i;
+  TTS.voice = fr.find(x => /fr[-_]FR/i.test(x.lang) && good.test(x.name)) || fr.find(x => /fr[-_]FR/i.test(x.lang)) || fr.find(x => good.test(x.name)) || fr[0] || null;
+  return TTS.voice;
 }
-if ('speechSynthesis' in window) speechSynthesis.addEventListener('voiceschanged', () => speechSynthesis.getVoices());
+if ('speechSynthesis' in window) { pickFrVoice(); speechSynthesis.addEventListener('voiceschanged', pickFrVoice); setTimeout(() => { TTS.loaded = true; pickFrVoice(); }, 1500); }
+function ttsMode() { try { return localStorage.getItem('fia-tts') || 'auto'; } catch (e) { return 'auto'; } }
+function stopFr() {
+  try { speechSynthesis.cancel(); } catch (e) {}
+  if (TTS.audio) { TTS.audio.onended = TTS.audio.onerror = null; TTS.audio.pause(); TTS.audio = null; }
+}
+function chunksOf(text) {
+  const out = []; let cur = '';
+  for (const w of text.split(/\s+/)) { if ((cur + ' ' + w).trim().length > 180) { if (cur) out.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }
+  if (cur) out.push(cur); return out;
+}
+function onlineFr(text, rate, onend) {
+  const parts = chunksOf(text); let i = 0;
+  const playNext = () => {
+    if (i >= parts.length) { TTS.audio = null; if (onend) onend(); return; }
+    const a = new Audio('https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=fr&q=' + encodeURIComponent(parts[i++]));
+    a.playbackRate = rate < 0.85 ? 0.85 : 1; TTS.audio = a;
+    a.onended = playNext;
+    a.onerror = () => { TTS.audio = null; toast('No French voice found. Add a French voice to your device (see More → French voice).'); if (onend) onend(); };
+    a.play().catch(() => a.onerror && a.onerror());
+  };
+  playNext();
+}
+function speakFr(text, rate = 0.9, onend) {
+  text = String(text).replace(/[«»"“”]/g, '').trim(); if (!text) return false;
+  stopFr();
+  const mode = ttsMode();
+  const v = mode === 'online' ? null : (TTS.voice || pickFrVoice());
+  if (v) {
+    try {
+      const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; u.rate = rate;
+      u.onend = () => { if (onend) onend(); };
+      u.onerror = e => { if (e.error === 'interrupted' || e.error === 'canceled') return; onlineFr(text, rate, onend); };
+      speechSynthesis.speak(u); return true;
+    } catch (e) {}
+  }
+  if (mode === 'device' && !v) { toast('This device has no French voice yet.'); return false; }
+  onlineFr(text, rate, onend); return true;
+}
+function sayFr(text, rate = 0.9) { return speakFr(text, rate); }
 
 // ================= storage =================
 const DB = {
@@ -679,11 +724,11 @@ function readAloud() {
     if (!READ.on || READ.i >= READ.list.length) return stopReadAloud();
     const [pi, si, fr] = READ.list[READ.i++]; const el = $(`[data-rs="${pi}.${si}"]`);
     if (el) { el.classList.add('speaking'); const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 90) el.scrollIntoView({block: 'center', behavior: 'smooth'}); }
-    try { const u = new SpeechSynthesisUtterance(fr.replace(/[«»]/g, '')); u.lang = 'fr-FR'; const v = frVoice(); if (v) u.voice = v; u.rate = 0.9; u.onend = () => setTimeout(next, 250); u.onerror = () => stopReadAloud(); speechSynthesis.speak(u); } catch (e) { stopReadAloud(); }
+    if (!speakFr(fr, 0.9, () => { if (READ.on) setTimeout(next, 250); })) stopReadAloud();
   };
-  try { speechSynthesis.cancel(); } catch (e) {} next();
+  stopFr(); next();
 }
-function stopReadAloud() { if (!READ.on) return; READ.on = false; try { speechSynthesis.cancel(); } catch (e) {} $$('.rs.speaking').forEach(x => x.classList.remove('speaking')); const b = $('#playall'); if (b) b.innerHTML = I.play + ' Listen'; }
+function stopReadAloud() { if (!READ.on) return; READ.on = false; stopFr(); $$('.rs.speaking').forEach(x => x.classList.remove('speaking')); const b = $('#playall'); if (b) b.innerHTML = I.play + ' Listen'; }
 function finishText(id) {
   const t = readText(id); const p = textStats(t); let n = 0;
   for (const k of p.keys) if (lemmaStatus(k) === 'new') { S.prog.words[k] = 'known'; n++; }
@@ -711,6 +756,12 @@ function viewWords() {
 }
 
 // ================= MORE (settings, backup) =================
+function voiceInfo() {
+  const v = TTS.voice || pickFrVoice();
+  const m = ttsMode();
+  if (m === 'online') return '<div class="small">Using the online French voice.</div>';
+  return v ? `<div class="small">✓ Using <b>${esc(v.name)}</b> (${esc(v.lang)}) on this device.</div>` : `<div class="small">⚠️ No French voice on this device${m === 'auto' ? ', so the app uses the online French voice' : ''}.</div>`;
+}
 function viewMore() {
   const p = S.prog.prefs;
   return `<div class="hdr"><h1>More</h1></div>
@@ -720,6 +771,10 @@ function viewMore() {
    <label>Daily goal (XP)</label><select data-pref="goal">${[20, 40, 60, 100].map(g => `<option ${p.goal === g ? 'selected' : ''}>${g}</option>`).join('')}</select>
    <label>New cards per day</label><select data-pref="newPerDay">${[5, 10, 15, 20, 30].map(g => `<option ${p.newPerDay === g ? 'selected' : ''}>${g}</option>`).join('')}</select>
    <label>Sounds</label><select data-pref="sound"><option value="1" ${p.sound ? 'selected' : ''}>On</option><option value="0" ${p.sound ? '' : 'selected'}>Off</option></select></div>
+  <div class="card" id="voiceCard"><div class="sec" style="margin-top:0">French voice</div>${voiceInfo()}
+   <label>Use</label><select data-tts="1"><option value="auto" ${ttsMode() === 'auto' ? 'selected' : ''}>Best French voice on this device, else online</option><option value="online" ${ttsMode() === 'online' ? 'selected' : ''}>Online French voice (needs internet)</option><option value="device" ${ttsMode() === 'device' ? 'selected' : ''}>Device voice only (offline)</option></select>
+   <button class="btn soft sm" style="margin-top:10px" data-ttstest="1">🔊 Test: « Bonjour, je m'appelle Mireille. »</button>
+   <div class="small muted" style="margin-top:10px">For a better offline voice, add French to your device: <b>Android</b> Settings → Text-to-speech → Google → Install voice data → Français. <b>iPhone</b> Settings → Accessibility → Spoken Content → Voices → French. <b>Windows</b> Settings → Time &amp; language → Speech → Add voices → Français (France). <b>Mac</b> System Settings → Accessibility → Spoken Content → System voice → Manage voices → French. Then reopen the app.</div></div>
   <div class="card"><div class="sec" style="margin-top:0">Backup</div><div class="small muted">Progress and cards live on this device. Save a backup to move them to another device (clips are not included: import the pack there too).</div>
    <div class="row" style="margin-top:12px"><button class="btn soft grow" data-backup="1">Save backup</button><label class="btn soft grow" style="margin:0">Load backup<input type="file" accept=".json" data-restore="1" hidden></label></div></div>
   <div class="card small muted">Pronunciation guide: CAPS = the stressed (last) syllable · (n) = nasal vowel, don't say the n · zh = s in "measure" · ü = say "ee" with rounded lips · uh = the e in "the".</div>`;
@@ -874,6 +929,7 @@ document.addEventListener('click', e => {
   if (d.entog != null) { const row = b.closest('.ln'); row.querySelector('.enx').hidden = false; b.hidden = true; row.classList.add('reveal'); return; }
   if (d.startex) return startEx(d.startex);
   if (d.sayw) { sayFr(d.sayw, 0.85); return; }
+  if (d.ttstest) { speakFr("Bonjour, je m'appelle Mireille.", 0.9); return; }
   if (d.sayall) { sayFr(d.sayall, 0.8); return; }
   if (d.addcard) { const ctx = JSON.parse($('#pop').dataset.ctx || '{}'); if (addWordCard(d.addcard, ctx)) { sfx('good'); toast('Added to your cards'); b.textContent = '✓ In your cards'; } else toast('Already in your cards'); renderNav(); return; }
   if (d.known) { S.prog.words[d.known] = S.prog.words[d.known] === 'known' ? 'learning' : 'known'; saveProg(); b.textContent = S.prog.words[d.known] === 'known' ? '✓ Known' : 'I know it'; sfx('tap'); return; }
@@ -929,6 +985,7 @@ document.addEventListener('change', e => {
     for (const k of ['clips', 'cards', 'cardData', 'words', 'usedStills', 'watched']) p[k] = Object.assign({}, b[k] || {}, p[k] || {});
     for (const [d, v] of Object.entries(b.days || {})) if (!p.days[d] || p.days[d].xp < v.xp) p.days[d] = v;
     saveProg(); toast('Backup loaded (merged)'); render(); }).catch(() => toast('Not a backup file')); }
+  if (t.dataset.tts) { try { localStorage.setItem('fia-tts', t.value); } catch (e) {} stopFr(); const c = $('#voiceCard .small'); if (c) c.outerHTML = voiceInfo(); toast('Saved'); }
   if (t.dataset.pref) { const k = t.dataset.pref; S.prog.prefs[k] = k === 'sound' ? t.value === '1' : +t.value; saveProg(); toast('Saved'); }
   if (t.id === 'aiProv') { const m = $('#aiModel'); if (m) m.placeholder = AI_MODELS[t.value]; }
   if (t.id === 'seek' && P.v) { P.v.currentTime = +t.value; P.stopAt = null; }
