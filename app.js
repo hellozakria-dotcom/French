@@ -8,7 +8,7 @@ const MIN = 60e3, DAY = 864e5;
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
-const EPISODES = [7, 8, 9, 10, 11]; // episodes whose public content exists in content/
+const EPISODES = [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]; // episodes whose public content exists in content/
 const epOf = cid => +String(cid).slice(1, 3);
 const S = {view: 'home', eps: {}, lex: null, priv: {}, prog: null, clipId: null, epId: 7, urls: {}};
 

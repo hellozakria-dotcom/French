@@ -1,0 +1,192 @@
+# Episode 14 additions (same format as lex_e07.txt)
+=LEMMAS
+abricot|n|m|apricot|ah-bree-KOH|pl=abricots
+accent|n|m|accent|ak-SAH(N)|pl=accents
+agir|v||to act; il s'agit de = it's about; de quoi s'agit-il ? = what's it about?|ah-ZHEER|conj=agir
+agricole|adj||agricultural; le Crédit agricole = a French bank|ah-gree-KOL|pl=agricoles
+amener|v||to bring (someone somewhere); amener sa sœur à son cours = to take her sister to her class|ahm-NAY|conj=amener
+amérique|name||America; l'Amérique du Sud = South America; l'Amérique latine = Latin America|ah-may-REEK|
+appartement|n|m|flat, apartment|ah-par-tuh-MAH(N)|pl=appartements
+apprendre|v||to learn; to teach|ah-PRAH(N)-druh|conj=apprendre
+argentin|adj||Argentinian; un Argentin = an Argentinian|ar-zhah(n)-TA(N)|f=argentine; pl=argentins
+argentine|name||Argentina|ar-zhah(n)-TEEN|
+asseoir|v||s'asseoir = to sit down; assis = sitting|ah-SWAR|conj=asseoir
+assis|adj||sitting, seated|ah-SEE|f=assise; pl=assis
+aucun|adj||no, not any; je n'ai aucun mérite = it's no credit to me|oh-KUH(N)|f=aucune
+avignon|name||Avignon (city in Provence, famous bridge)|ah-vee-NYOH(N)|
+baiser|n|m|kiss; bons baisers = love and kisses (end of a letter)|beh-ZAY|pl=baisers
+banc|n|m|bench|BAH(N)|pl=bancs
+banque|n|f|bank|BAH(N)K|pl=banques
+banquier|n|m|banker|bah(n)-KYAY|f=banquière; pl=banquiers
+bermudes|name||les Bermudes = Bermuda|ber-MÜD|
+bernhardt|name||Bernhardt (Sarah Bernhardt, famous French actress)|ber-NAR|
+besoin|n|m|need; avoir besoin de = to need|buh-ZWA(N)|pl=besoins
+brosser|v||to brush; se brosser les dents = to brush one's teeth|broh-SAY|conj=brosser
+caisse|n|f|cash desk, till, checkout|KES|pl=caisses
+caissier|n|m|cashier|keh-SYAY|f=caissière; pl=caissiers
+central|adj||central; l'Amérique centrale = Central America|sah(n)-TRAL|f=centrale; pl=centraux
+chambre|n|f|bedroom; hotel room|SHAH(N)-bruh|pl=chambres
+chopin|name||Chopin (composer, 1810–1849)|shoh-PA(N)|
+cité|n|f|city, estate; la Cité universitaire (la Cité U) = the student residence|see-TAY|pl=cités
+coin|n|m|corner; au coin de la rue = on the corner of the street|KWA(N)|pl=coins
+coucher|v||to put to bed; se coucher = to go to bed; le soleil se couche = the sun is setting|koo-SHAY|conj=coucher
+crédit|n|m|credit; le Crédit agricole = a French bank|kray-DEE|
+cérémonie|n|f|ceremony|say-ray-moh-NEE|pl=cérémonies
+cérémonieux|adj||formal, ceremonious|say-ray-moh-NYUH|f=cérémonieuse; pl=cérémonieux
+danse|n|f|dance; un cours de danse = a dance class|DAH(N)S|pl=danses
+directement|adv||directly, straight|dee-rek-tuh-MAH(N)|
+doux|adj||soft, gentle, mild; il fait doux = it's mild|DOO|f=douce; pl=doux
+envoyer|v||to send|ah(n)-vwah-YAY|conj=envoyer
+espagnol|adj||Spanish; l'espagnol = Spanish (language)|es-pah-NYOL|f=espagnole; pl=espagnols
+excellent|adj||excellent|ek-seh-LAH(N)|f=excellente; pl=excellents
+face|n|f|face; en face (de) = opposite|FAS|
+financier|adj||financial|fee-nah(n)-SYAY|f=financière; pl=financiers
+franc|adj||frank, honest; pour être franc = to be honest|FRAH(N)|f=franche; pl=francs
+frapper|v||to knock, to hit|frah-PAY|conj=frapper
+fruit|n|m|fruit; des fruits = fruit|FRWEE|pl=fruits
+garder|v||to keep; garder le silence = to keep quiet|gar-DAY|conj=garder
+gardien|n|m|guard, caretaker; un gardien de nuit = a night watchman|gar-DYA(N)|f=gardienne; pl=gardiens
+habiter|v||to live (in a place)|ah-bee-TAY|conj=habiter
+habitude|n|f|habit; avoir l'habitude de = to be used to, to usually…|ah-bee-TÜD|pl=habitudes
+honorable|adj||honourable, respectable|oh-noh-RAH-bluh|pl=honorables
+imiter|v||to imitate|ee-mee-TAY|conj=imiter
+imparfait|n|m|the imperfect (past tense for habits and descriptions)|a(n)-par-FEH|
+installer|v||to install; s'installer = to settle in, to sit down; installé = settled, sitting|a(n)-stah-LAY|conj=installer
+intérêt|n|m|interest; des intérêts = business interests|a(n)-tay-REH|pl=intérêts
+ironique|adj||ironic|ee-roh-NEEK|pl=ironiques
+jeudi|n|m|Thursday|zhuh-DEE|
+loin|adv||far; c'est loin ? = is it far?|LWA(N)|
+louvre|name||the Louvre (museum, former royal palace)|LOO-vruh|
+lundi|n|m|Monday|luh(n)-DEE|
+luxueux|adj||luxurious|lük-sü-UH|f=luxueuse; pl=luxueux
+manifester|v||to demonstrate (protest)|mah-nee-fes-TAY|conj=manifester
+marché|n|m|market; bon marché = cheap|mar-SHAY|pl=marchés
+mardi|n|m|Tuesday|mar-DEE|
+mercredi|n|m|Wednesday; le mercredi = on Wednesdays|mer-kruh-DEE|
+merveilleux|adj||wonderful, marvellous|mer-veh-YUH|f=merveilleuse; pl=merveilleux
+michel|name||Michel (place Saint-Michel)|mee-SHEL|
+mirabeau|name||Mirabeau (le pont Mirabeau, a Paris bridge)|mee-rah-BOH|
+mérite|n|m|merit; je n'ai aucun mérite = it's no credit to me|may-REET|
+métier|n|m|job, trade, profession|may-TYAY|pl=métiers
+nord|n|m|north; l'Amérique du Nord = North America|NOR|
+normal|adj||normal, natural; c'est normal = that's to be expected|nor-MAL|f=normale; pl=normaux
+normandie|name||Normandy|nor-mah(n)-DEE|
+objectif|adj||objective|ob-zhek-TEEF|f=objective; pl=objectifs
+observateur|n|m|observer|ob-ser-vah-TUHR|f=observatrice; pl=observateurs
+oublier|v||to forget|oo-blee-YAY|conj=oublier
+parisien|adj||Parisian; une Parisienne = a Parisian woman|pah-ree-ZYA(N)|f=parisienne; fpl=parisiennes; pl=parisiens
+piaf|name||Piaf (Édith Piaf, French singer)|PYAF|
+poli|adj||polite|poh-LEE|f=polie; pl=polis
+pont-au-change|name||the Pont-au-Change (Paris bridge)|poh(n)-toh-SHAH(N)ZH|
+poste|n|f|post office; un bureau de poste = a post office|POST|
+propre|adj||clean; (before a noun) own|PROH-pruh|pl=propres
+quelques|adj||a few, some; quelques minutes = a few minutes|kel-KUH|
+remarier|v||se remarier = to remarry; remariée avec = remarried to|ruh-mah-ree-YAY|conj=remarier
+ritz|name||the Ritz (luxury hotel in Paris)|REETS|
+rodin|name||Rodin (sculptor of The Kiss and The Thinker)|roh-DA(N)|
+romain|adj||Roman|roh-MA(N)|f=romaine; pl=romains
+régulièrement|adv||regularly|ray-gü-lyer-MAH(N)|
+réunir|v||to bring together; se réunir = to meet|ray-ü-NEER|conj=réunir
+saint|name||Saint (in names: place Saint-Michel)|SA(N)|
+samedi|n|m|Saturday; le samedi matin = on Saturday mornings|sahm-DEE|
+sarah|name||Sarah (Sarah Bernhardt)|sah-RAH|
+seulement|adv||only|suhl-MAH(N)|
+silence|n|m|silence; garder le silence = to keep quiet|see-LAH(N)S|
+silencieux|adj||silent, quiet|see-lah(n)-SYUH|f=silencieuse; pl=silencieux
+soirée|n|f|evening (all of it); party|swah-RAY|pl=soirées
+soit|conj||soit… soit… = either… or…|SWAH|
+son|n|m|sound|SOH(N)|pl=sons
+sot|adj||silly, foolish; il n'y a pas de sot métier = no job is beneath you|SOH|f=sotte; pl=sots
+sud|n|m|south; l'Amérique du Sud = South America|SÜD|
+sympa|adj||nice, friendly (casual for sympathique)|sa(n)-PAH|pl=sympas
+sénat|n|m|senate; le Sénat = the French Senate (in the Luxembourg palace)|say-NAH|
+sénateur|n|m|senator|say-nah-TUHR|pl=sénateurs
+tabac|n|m|tobacco; un bureau de tabac = a tobacconist's (also sells stamps)|tah-BAH|
+taire|v||se taire = to be quiet, to keep silent; tais-toi ! = be quiet!|TER|conj=taire
+tancarville|name||Tancarville (big suspension bridge in Normandy)|tah(n)-kar-VEEL|
+température|n|f|temperature|tah(n)-pay-rah-TÜR|pl=températures
+terrasse|n|f|terrace; à la terrasse d'un café = at a pavement café|teh-RAS|pl=terrasses
+timbre|n|m|stamp|TA(N)-bruh|pl=timbres
+tort|n|m|wrong; avoir tort = to be wrong|TOR|
+travail|n|m|work, job|trah-VAHY|pl=travaux
+u|name||U (la Cité U = the student residence)|Ü|
+universitaire|adj||university; la Cité universitaire = the student residence|ü-nee-ver-see-TER|pl=universitaires
+utile|adj||useful|ü-TEEL|pl=utiles
+vaugirard|name||Vaugirard (rue de Vaugirard, Mireille's street)|voh-zhee-RAR|
+vice-président|n|m|vice-president|vees-pray-zee-DAH(N)|pl=vice-présidents
+vie|n|f|life; en vie = alive|VEE|pl=vies
+vivant|adj||alive, living|vee-VAH(N)|f=vivante; pl=vivants; fpl=vivantes
+vivre|v||to live; il vit toujours = he's still alive|VEE-vruh|conj=vivre
+voyelle|n|f|vowel|vwah-YEL|pl=voyelles
+édith|name||Édith (Édith Piaf)|ay-DEET|
+états-unis|name||les États-Unis = the United States|ay-tah-zü-NEE|
+=FORMS
+frappe|frapper|je/il form: knock(s)
+garde|garder|il/elle form: keeps
+françaises|français|feminine plural
+gentilles|gentil|feminine plural
+morts|mort|plural: dead
+d|de|d' = de before a vowel
+j|je|j' = je before a vowel
+qu|que|qu' = que before a vowel
+remariée|remarier|past participle (f): remarried
+agit|agir|il s'agit de = it's about; de quoi s'agit-il ? = what's it about?
+aimait|aimer|imperfect, il form: used to like
+allé|aller|past participle: il est allé = he went
+amène|amener|il/elle form: brings
+apprenez|apprendre|vous form: learn
+appris|apprendre|past participle: learnt
+asseyent|asseoir|ils form: ils s'asseyent = they sit down
+assoient|asseoir|ils form: ils s'assoient = they sit down (other spelling)
+avaient|avoir|imperfect, ils form: had
+avait|avoir|imperfect, il form: had
+avions|avoir|imperfect, nous form: had; nous avions l'habitude de = we used to
+brossez|brosser|vous form: brush
+comprends|comprendre|je form: I understand
+continuons|continuer|nous form / command: let's go on
+couche|coucher|il/elle form: se couche = goes to bed, sets (sun)
+devais|devoir|imperfect, je form: je devais = I was supposed to
+devait|devoir|imperfect, il form: was supposed to
+donnez|donner|vous form / command: give
+donnez-lui|donner|command: give him/her
+ennuyez|ennuyer|vous form: vous ne m'ennuyez pas = you're not bothering me
+envoie|envoyer|il/elle form: sends
+habite|habiter|il/elle form: lives
+habitez|habiter|vous form: live
+installé|installer|past participle: settled, sitting
+manifestent|manifester|ils form: are demonstrating
+oublie|oublier|il/elle form: forgets
+oublié|oublier|past participle: j'ai oublié = I forgot
+parlais|parler|imperfect, je form: I used to speak
+passait|passer|imperfect, il form: used to spend
+passiez|passer|imperfect, vous form: used to spend
+pouvons|pouvoir|nous form: can
+réunissent|réunir|ils form: se réunissent = meet
+tait|taire|il/elle form: se tait = keeps quiet
+travaillait|travailler|imperfect, il form: used to work
+venu|venir|past participle: il est venu = he came
+vis|vivre|je form: je vis = I live
+vit|vivre|il/elle form: lives; il vit toujours = he's still alive
+voudriez|vouloir|conditional, vous form: would like (very polite)
+écrit|écrire|il/elle form: writes; also past participle: written
+étais|être|imperfect, je/tu form: was
+étiez|être|imperfect, vous form: were
+=CONJ
+agir|j'agis|tu agis|il agit|nous agissons|vous agissez|ils agissent
+amener|j'amène|tu amènes|il amène|nous amenons|vous amenez|ils amènent
+apprendre|j'apprends|tu apprends|il apprend|nous apprenons|vous apprenez|ils apprennent
+asseoir|je m'assieds|tu t'assieds|il s'assied|nous nous asseyons|vous vous asseyez|ils s'asseyent
+brosser|je brosse|tu brosses|il brosse|nous brossons|vous brossez|ils brossent
+coucher|je me couche|tu te couches|il se couche|nous nous couchons|vous vous couchez|ils se couchent
+envoyer|j'envoie|tu envoies|il envoie|nous envoyons|vous envoyez|ils envoient
+frapper|je frappe|tu frappes|il frappe|nous frappons|vous frappez|ils frappent
+garder|je garde|tu gardes|il garde|nous gardons|vous gardez|ils gardent
+habiter|j'habite|tu habites|il habite|nous habitons|vous habitez|ils habitent
+imiter|j'imite|tu imites|il imite|nous imitons|vous imitez|ils imitent
+installer|je m'installe|tu t'installes|il s'installe|nous nous installons|vous vous installez|ils s'installent
+manifester|je manifeste|tu manifestes|il manifeste|nous manifestons|vous manifestez|ils manifestent
+oublier|j'oublie|tu oublies|il oublie|nous oublions|vous oubliez|ils oublient
+remarier|je me remarie|tu te remaries|il se remarie|nous nous remarions|vous vous remariez|ils se remarient
+réunir|je réunis|tu réunis|il réunit|nous réunissons|vous réunissez|ils réunissent
+taire|je me tais|tu te tais|il se tait|nous nous taisons|vous vous taisez|ils se taisent
+vivre|je vis|tu vis|il vit|nous vivons|vous vivez|ils vivent

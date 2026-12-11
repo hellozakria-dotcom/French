@@ -1,0 +1,230 @@
+@abricot
+Un kilo d'abricots, s'il vous plaît. | A kilo of apricots, please.
+@accent
+Tu as un petit accent. | You have a slight accent.
+Il parle sans accent. | He speaks without an accent.
+@agir
+De quoi s'agit-il ? | What's it about?
+Il s'agit de ton avenir. | It's about your future.
+! **il s'agit de** only works with *il* as the subject: never *le film s'agit de* — say *le film parle de*.
+@amener
+J'amène ma sœur à l'école. | I take my sister to school.
+Tu peux amener un ami. | You can bring a friend.
+! **amener** = bring someone along; **emmener** = take someone away; **apporter** = bring a thing.
+@appartement
+Ils habitent un appartement au troisième étage. | They live in a flat on the third floor.
+@apprendre
+J'apprends le français. | I'm learning French.
+Elle m'apprend à nager. | She's teaching me to swim.
+! *j'apprends, nous apprenons, ils apprennent*; past participle **appris**. Like *prendre*.
+@argentin
+Son mari est argentin. | Her husband is Argentinian.
+@asseoir
+Asseyez-vous, s'il vous plaît. | Please sit down.
+Je m'assieds ici. | I'll sit here.
+Ils sont assis sur un banc. | They're sitting on a bench.
+! **s'asseoir** = the action of sitting down; **être assis** = to be sitting.
+@assis
+Reste assis ! | Stay seated!
+@aucun
+Je n'ai aucune idée. | I have no idea.
+Aucun problème ! | No problem!
+! Always with **ne** before the verb: *je **n'**ai **aucun** ami ici*.
+@baiser
+Bons baisers de Paris. | Love from Paris.
+@banc
+On s'assoit sur un banc. | We sit on a bench.
+@banque
+Je vais à la banque. | I'm going to the bank.
+@banquier
+Son père est banquier. | Her father is a banker.
+@besoin
+J'ai besoin d'aide. | I need help.
+Tu as besoin de quelque chose ? | Do you need anything?
+! **avoir besoin de** = to need: *j'ai besoin **d'**un stylo*.
+@brosser
+Brosse-toi les dents ! | Brush your teeth!
+@caisse
+Payez à la caisse. | Pay at the till.
+@caissier
+Elle est caissière au supermarché. | She's a cashier at the supermarket.
+@chambre
+Ma chambre est petite. | My bedroom is small.
+Vous avez une chambre pour deux ? | Do you have a room for two?
+@coin
+Il y a un café au coin de la rue. | There's a café on the corner of the street.
+@coucher
+Je me couche à onze heures. | I go to bed at eleven.
+Le soleil se couche. | The sun is setting.
+! **se coucher** = go to bed; **se lever** = get up.
+@cérémonie
+La cérémonie commence à midi. | The ceremony starts at noon.
+@cérémonieux
+Ne sois pas si cérémonieux ! | Don't be so formal!
+@danse
+Elle prend des cours de danse. | She takes dance lessons.
+@directement
+Rentre directement à la maison. | Go straight home.
+@doux
+Il fait doux aujourd'hui. | It's mild today.
+Elle a une voix douce. | She has a soft voice.
+! Feminine **douce**: *une température douce*.
+@envoyer
+J'envoie une carte à ma mère. | I'm sending a card to my mother.
+Envoie-moi un message. | Send me a message.
+! *j'envoie, nous envoyons*; past participle **envoyé**.
+@espagnol
+Tu parles espagnol ? | Do you speak Spanish?
+@excellent
+C'est excellent ! | It's excellent!
+@face
+J'habite en face de la poste. | I live opposite the post office.
+Ils sont assis face à face. | They're sitting face to face.
+@financier
+Il a des problèmes financiers. | He has money problems.
+@franc
+Pour être franc, je n'aime pas ça. | To be honest, I don't like it.
+Elle est très franche. | She's very frank.
+@frapper
+Frappe avant d'entrer ! | Knock before you come in!
+On frappe à la porte. | Someone's knocking at the door.
+@fruit
+Je mange beaucoup de fruits. | I eat a lot of fruit.
+@garder
+Garde la monnaie. | Keep the change.
+Tu peux garder mon sac ? | Can you look after my bag?
+@gardien
+Le gardien ferme le parc à huit heures. | The keeper closes the park at eight.
+@habiter
+J'habite à Riga. | I live in Riga.
+Où est-ce que tu habites ? | Where do you live?
+! **habiter** + town or address: *j'habite (à) Paris*, *j'habite rue de Vaugirard*.
+@habitude
+J'ai l'habitude de me lever tôt. | I usually get up early.
+Comme d'habitude ! | As usual!
+@honorable
+C'est un métier honorable. | It's an honourable job.
+@imiter
+Il imite bien son père. | He does a good impression of his father.
+@imparfait
+L'imparfait décrit les habitudes du passé. | The imperfect describes past habits.
+! **Imparfait** = "used to / was doing": *quand j'étais petit, je **jouais** au foot*.
+@installer
+Installe-toi, j'arrive. | Make yourself comfortable, I'm coming.
+@intérêt
+Il n'y a aucun intérêt. | There's no point.
+@ironique
+Elle est un peu ironique. | She's a bit ironic.
+@jeudi
+On se voit jeudi ? | Shall we meet on Thursday?
+@loin
+C'est loin d'ici ? | Is it far from here?
+J'habite loin du centre. | I live far from the centre.
+! **loin de** = far from; **près de** = near.
+@lundi
+Le lundi, je travaille. | On Mondays I work.
+! Days take no capital letter: *lundi, mardi*. **le lundi** = on Mondays (every week); **lundi** = this Monday.
+@luxueux
+Un hôtel luxueux. | A luxurious hotel.
+@manifester
+Les étudiants manifestent. | The students are demonstrating.
+@marché
+Je vais au marché le samedi. | I go to the market on Saturdays.
+C'est bon marché. | It's cheap.
+! **bon marché** never changes: *des fruits bon marché*.
+@mardi
+Le cours est le mardi. | The class is on Tuesdays.
+@mercredi
+Le mercredi, il n'y a pas d'école. | On Wednesdays there's no school.
+@merveilleux
+C'est merveilleux ! | It's wonderful!
+@mérite
+Il n'a aucun mérite. | It's no credit to him.
+@métier
+Quel est votre métier ? | What's your job?
+Il n'y a pas de sot métier. | No job is beneath you.
+@nord
+Lille est dans le nord de la France. | Lille is in the north of France.
+@normal
+C'est normal ! | That's to be expected!
+Ce n'est pas normal. | Something's wrong.
+@objectif
+Ce n'est pas très objectif. | That's not very objective.
+@oublier
+J'ai oublié mes clés. | I forgot my keys.
+N'oublie pas ! | Don't forget!
+@parisien
+Elle est parisienne. | She's Parisian.
+@poli
+Sois poli ! | Be polite!
+@poste
+Je vais à la poste. | I'm going to the post office.
+@propre
+Ma chambre est propre. | My room is clean.
+! Before the noun **propre** = own: *ma propre chambre* = my own room; after = clean: *une chambre propre*.
+@quelques
+J'attends depuis quelques minutes. | I've been waiting for a few minutes.
+@romain
+Un pont romain. | A Roman bridge.
+@régulièrement
+Il fait du sport régulièrement. | He does sport regularly.
+@réunir
+Les sénateurs se réunissent au Sénat. | The senators meet in the Senate.
+@samedi
+À samedi ! | See you on Saturday!
+@seulement
+Il est là depuis hier seulement. | He's only been here since yesterday.
+@silence
+Silence, s'il vous plaît ! | Quiet, please!
+@silencieux
+Elle reste silencieuse. | She stays silent.
+@soirée
+Bonne soirée ! | Have a good evening!
+On organise une soirée samedi. | We're having a party on Saturday.
+! **soir** = evening (a point in time); **soirée** = the whole evening, or a party. Same for *matin / matinée*, *jour / journée*.
+@soit
+Soit tu viens, soit tu restes. | Either you come or you stay.
+@son
+Le son est trop fort. | The sound is too loud.
+@sot
+Il n'y a pas de sot métier. | No job is beneath you.
+@sud
+Il fait chaud dans le sud. | It's hot in the south.
+@sympa
+Il est sympa, ton copain. | Your friend is nice.
+@sénat
+Le Sénat est au Luxembourg. | The Senate is in the Luxembourg.
+@tabac
+Il y a un tabac au coin. | There's a tobacconist's on the corner.
+! In France you buy stamps at the **tabac** as well as at the post office.
+@taire
+Tais-toi ! | Be quiet!
+Elle se tait. | She keeps quiet.
+@température
+La température est douce. | The temperature is mild.
+@terrasse
+On s'installe en terrasse ? | Shall we sit outside?
+@timbre
+Un timbre pour l'Argentine, s'il vous plaît. | A stamp for Argentina, please.
+@tort
+Tu as tort. | You're wrong.
+@travail
+J'ai beaucoup de travail. | I have a lot of work.
+Il cherche du travail. | He's looking for work.
+@universitaire
+Il habite à la Cité universitaire. | He lives in the student residence.
+@utile
+C'est très utile. | It's very useful.
+@vice-président
+Il est vice-président d'une banque. | He's vice-president of a bank.
+@vie
+C'est la vie ! | That's life!
+Il est toujours en vie. | He's still alive.
+@vivant
+Il est vivant ! | He's alive!
+@vivre
+Je vis à Riga. | I live in Riga.
+Il vit avec ses parents. | He lives with his parents.
+! **vivre** = to live (exist, or in a place); **habiter** = to live in a place only. Past participle **vécu**.
+@voyelle
+Le français a beaucoup de voyelles. | French has a lot of vowels.

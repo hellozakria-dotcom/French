@@ -1,0 +1,160 @@
+# Episode 13 — Rencontres III. @number|French title|English title|key line (text in the line)|note ; Q|question|right|wrong|wrong
+@1|Le Quartier latin|The Latin Quarter|Il y a une grève d'étudiants, évidemment|**une grève** = a strike. *Il y a une grève* = there's a strike. *évidemment* = of course, obviously.
+Q|What date is it?|29 May|29 March|9 May
+Q|What is happening?|A student strike|A concert|A market
+@2|Robert sourit|Robert smiles|Robert, un jeune Américain, vient d'arriver à Paris|**venir de + infinitive** = to have just: *il vient d'arriver* = he has just arrived.
+Q|Who is Robert?|A young American|A French student|A teacher
+Q|Where is he?|In the Sorbonne courtyard|At the airport|In a café
+@3|Jean-Pierre traverse la place|Jean-Pierre crosses the square|Il a l'air de s'ennuyer|**avoir l'air de + infinitive** = to look as if. **s'approcher de** = to go up to.
+Q|What does Mireille study?|Art history|Law|Maths
+Q|How does the young man look?|Bored|Happy|Busy
+@4|Vous avez du feu ?|Have you got a light?|Est-ce que vous avez du feu, s'il vous plaît|**Vous avez du feu ?** = have you got a light? **une dizaine** = about ten (*-aine* = "about": *une vingtaine* ≈ 20).
+Q|How many students are waiting?|About ten|About twenty|Two
+Q|Where are they waiting?|Outside an office|At a bus stop|In a café
+@5|L'été dernier à Saint-Tropez|Last summer in Saint-Tropez|Comment, vous ne me reconnaissez pas|**reconnaître** = to recognise: *vous ne me reconnaissez pas ?* **j'ai horreur de** = I can't stand. *Votre truc ne marche pas* = your trick doesn't work.
+Q|What is Jean-Pierre's trick?|Pretending to know the girl|Asking the time|Dropping his papers
+Q|Where does the girl spend her summers?|In Patagonia|In Saint-Tropez|In Paris
+@6|Pas de resquille !|No queue-jumping!|À la queue, comme tout le monde|**resquiller** = to jump the queue; **un resquilleur** = a queue-jumper. *À la queue !* = to the back of the line!
+Q|What do the students shout?|To the back, like everyone else!|Welcome!|Be quiet!
+Q|Where does Jean-Pierre go?|To the end of the queue|To the front|Home
+@7|Les présentations|Introductions|Je m'appelle Jean-Pierre Bourdon|**faire des études de**: *qu'est-ce que tu fais comme études ?* = what are you studying? *Je fais **du** droit, **de la** sociologie*.
+Q|What does Jean-Luc study?|Sociology and law|Medicine|Maths
+Q|Who gives Jean-Pierre a light?|Jean-Luc|Annie|Nadia
+@8|C'est un cerveau|She's a real brain|Elle veut se spécialiser en informatique|**se spécialiser en** = to specialise in. **l'informatique** = computing; **un ordinateur** = a computer.
+Q|Where did his friend just get in?|The École polytechnique ("l'X")|HEC|The Sorbonne
+Q|What is Jean-Pierre doing now?|A master's in psychology|Medicine|Law
+@9|Pas très fixé|Not very decided|Je veux pas me décider trop jeune|**se décider** = to make up one's mind. *Je veux pas* = casual for *je ne veux pas* (the *ne* is often dropped in speech).
+Q|How old is Jean-Pierre?|29|21|19
+Q|Why won't he decide?|It's too dangerous|He's too young|He's lazy
+@10|La petite-fille de Greta Garbo|Greta Garbo's granddaughter|Laquelle|**Laquelle ?** = which one? **celle-là** = that one; **celle avec le pantalon blanc** = the one with the white trousers.
+Q|What does Jean-Pierre say about the girl?|She's Greta Garbo's granddaughter|She's his sister|She's a teacher
+Q|Where is she?|In the courtyard, on the right|Upstairs|In the street
+@11|Plein de trucs|Loads of tricks|C'est pas les trucs qui manquent|**Ce ne sont pas les … qui manquent** = there's no shortage of… **manquer** = to be missing.
+Q|What does the man in the black raincoat ask for?|A light|The time|Directions
+Q|Who studies Russian?|The redhead|Jean-Pierre|Annie
+@12|L'année dernière à Marienbad|Last year at Marienbad|Vous vous souvenez pas de moi|**se souvenir de** = to remember: *vous vous souvenez de moi ?* = do you remember me? (casual: no *ne*).
+Q|Which place is NOT in the trick?|Brittany|Courchevel|Patagonia
+Q|What do you say next?|A famous name|Your address|The time
+@13|Un truc qui marche|A trick that works|C'est fou ce que vous lui ressemblez|**ressembler à** = to look like: *vous **lui** ressemblez* = you look like her. **à tous les coups** = every time.
+Q|"C'est fou" means…|It's crazy|It's fire|It's full
+Q|What do you ask at the end?|Where she spends her holidays|Her age|Her phone number
+@14|Laisser tomber|To drop|vous laissez tomber des papiers devant elle|**faire semblant de** = to pretend to. **laisser tomber** = to drop (also: to give up).
+Q|What does Annie think of the tricks?|They're nothing new|They're brilliant|They're funny
+Q|Which trick involves stairs?|Pretending to fall|Asking for a light|Dropping a hat
+@15|Je me sauve|I'm off|Ras le bol, alors|**Ça fait longtemps que vous attendez ?** = have you been waiting long? **Ras le bol !** = I've had enough!
+Q|How long have they been waiting?|A good half-hour|Two hours|Five minutes
+Q|Why does Jean-Pierre leave?|He has a date|He's ill|He's bored of Annie
+@16|Il est puant, ce mec !|That guy's obnoxious!|Pour qui se prend-il, celui-là|**se prendre pour** = to think one is: *pour qui se prend-il ?* = who does he think he is?
+Q|What does Annie compare "une fille superbe" to?|Talking about a horse|Talking about a car|Talking about food
+Q|What does Jean-Luc think of Jean-Pierre?|Not clever, but harmless|Dangerous|Very nice
+@17|Traverser|To cross|Le pont traverse la Seine|**traverser** = to cross: *la rue, le boulevard, la Seine*. No preposition after it.
+Q|What crosses the Seine?|The bridge|The boulevard|The man
+Q|What does the young man cross?|The boulevard|The river|The garden
+@18|Un dragueur|A flirt|C'est un dragueur|**draguer** = to chat up (casual); **un dragueur** = a flirt. **essayer de + infinitive** = to try to.
+Q|Whom does Jean-Pierre try to chat up?|All the girls|Only Mireille|Nobody
+Q|"Un truc" here means…|A trick, a system|A bag|A cigarette
+@19|Tonton Guillaume a des trucs|Uncle Guillaume has tricks|c'est pas mon nez, c'est un truc|A **truc** can be a magic trick: *Je vais prendre ton nez… voilà !*
+Q|What does Uncle Guillaume "take"?|Marie-Laure's nose|Her doll|Her sweets
+Q|What does the man say after the trick?|Are you crazy?|Thank you|Again!
+@20|Ça marche, ça ne marche pas|It works, it doesn't|Ce téléphone ne marche pas|**marcher** = to walk, but also to work (a machine, a trick): *ce téléphone ne marche pas*.
+Q|What doesn't work?|The phone|The car|The lighter
+Q|What's one of Jean-Pierre's tricks?|Asking for a light|Singing|Crying
+@21|Un feu rouge|A red light|Là, un feu rouge, un feu orange et un feu vert|**le feu** = fire, a light for a cigarette, *and* a traffic light. *Un feu orange* = an amber light.
+Q|Which is NOT a traffic light colour here?|Blue|Red|Orange
+Q|"Ça, c'est un feu" refers to…|A fire|A lighter|A tree
+@22|Fumer|To smoke|il a un briquet parce qu'il fume|**fumer** = to smoke; **la fumée** = smoke. Even a tractor *fume*!
+Q|Why has Jean-Luc got a light?|He smokes|He's a waiter|He collects lighters
+Q|What else "smokes"?|A tractor|A bridge|A dog
+@23|Le bureau|The office|Ça, c'est le bureau de Madame Belleau|**le bureau** = office and desk. **chez Renault** = at Renault (*chez* + company).
+Q|Where does Madame Belleau work?|At the Ministry of Health|At Renault|At the Sorbonne
+Q|What is the lady waiting for?|The bus|A friend|The post
+@24|Faire la queue|To queue|Ils font la queue|**faire la queue** = to queue. **la tête** (front) ↔ **le bout** (end) of the line. **le bout du doigt** = fingertip.
+Q|What is "le bout de la queue"?|The end of the queue|The front|The middle
+Q|"Une file" is…|A line|A street|A room
+@25|Ça va vite|It's going fast|Maintenant, ça va vite|**Ça va vite / ça ne va pas vite** = it's going fast / slowly. *Ça avance* = it's moving.
+Q|Is the queue going fast at first?|No|Yes|There's no queue
+Q|"Maintenant, oui" means…|Now, yes|Not now|Now, no
+@26|Examiner|To examine|Il examine la situation|**examiner** = to examine, to look closely at: a situation, a map, a patient, ants.
+Q|What does the doctor examine?|A patient|A map|A dog
+Q|What does the gentleman examine?|A procession of ants|A painting|A car
+@27|Il resquille|He's jumping the queue|Il resquille, parce qu'il ne va pas à la queue comme tout le monde|**comme tout le monde** = like everyone else. The teacher says the French like to *resquiller*!
+Q|Why is he "resquilleur"?|He doesn't go to the back|He pays|He's polite
+Q|Who likes jumping queues, says the teacher?|The French|The English|Robert
+@28|Il manque quelque chose|Something's missing|Ce sont les verres qui manquent|**il manque** + noun = … is missing. *Ce ne sont pas les cafés qui manquent* = there are plenty of cafés.
+Q|What's missing in the picture?|The glasses|The chairs|The table
+Q|France has plenty of…|Cafés, churches and castles|Deserts|Volcanoes
+@29|Un des trucs|One of the tricks|Un des trucs, c'est de faire semblant de tomber dans un escalier|**c'est de + infinitive** = it's to: *un des trucs, c'est de faire semblant*…
+Q|What do you pretend to do?|Fall on the stairs|Sleep|Cry
+Q|"C'est parti !" means…|Off we go!|He's gone|It's broken
+@30|Faire semblant|To pretend|il faut faire semblant de tomber|**faire semblant de + infinitive** = to pretend to. *Elle fait semblant de ne pas le voir* — *ne pas* goes before the infinitive.
+Q|What does Mireille pretend?|Not to see Jean-Pierre|To be ill|To sleep
+Q|Must you really fall?|No, pretend|Yes|Only twice
+@31|Laisser tomber|To drop|Ici, Marie-Laure laisse tomber le plateau du goûter|**laisser tomber** = to drop (literally "let fall"). Also casual for "forget it": *laisse tomber !*
+Q|What does Marie-Laure pretend?|To sleep|To fall|To read
+Q|What does the lady drop?|The statue|Her bag|Her hat
+@32|Dernier|Last|dernier, l'hiver dernier, l'an dernier|**dernier** after a time word = last (just past): *l'été dernier, le mois dernier, la semaine dernière*.
+Q|What is Jean-Pierre's big trick?|Pretending to know the girl|Dropping papers|Asking for a light
+Q|"L'an dernier" means…|Last year|Next year|This year
+@33|Dernier, prochain|Last, next|le mois d'avril, c'est le mois dernier, et le mois de juin, c'est le mois prochain|**prochain** = next: *le mois prochain, la semaine prochaine*.
+Q|If it's May, what is June?|Next month|Last month|This month
+Q|Why Saint-Tropez?|It's famous and chic|It's cheap|It's in Paris
+@34|Saint-Tropez, Courchevel|Saint-Tropez, Courchevel|tout le monde, enfin, presque tout le monde, va à Courchevel|**presque** = almost. *En hiver* = in winter; *en été* = in summer (but *au printemps*).
+Q|Where does "everyone" go in winter?|Courchevel|Saint-Tropez|Brittany
+Q|"Des fils à papa" are…|Rich daddy's boys|Teachers|Students
+@35|Neuf, neuve|New|Ce n'est pas une maison neuve|**neuf / neuve** = brand new. *C'est pas bien neuf* = that's nothing new.
+Q|Are Jean-Pierre's tricks new?|No, they're old|Yes|Some of them
+Q|"Une maison neuve" is…|A new house|Nine houses|An old house
+@36|Le droit|Law|Le droit mène à tout|**faire du droit** = to study law. *Le droit mène à tout* = law leads to everything (avocat, magistrat, juge).
+Q|What can you become with law?|Lawyer, magistrate, judge|Doctor|Engineer
+Q|Where does Jean-Luc study?|At the law faculty|At HEC|At the X
+@37|Mener|To lead|tous les chemins mènent à Rome|**mener** = to lead: *je mène, nous menons* (accent changes: *mène / menons*).
+Q|Where does crime lead?|To prison|To Rome|To Paris
+Q|"Tu as raison" means…|You're right|You're wrong|You're tired
+@38|La nouvelle mode|The new fashion|c'est la nouvelle mode|**la mode** = fashion: *c'est la mode*, *à la mode*. **être fort en** = to be good at: *forte en maths*.
+Q|What is "la nouvelle mode"?|All girls doing maths|Dark glasses only|Studying law
+Q|"Elle est très forte en maths" means…|She's very good at maths|She's very strong|She hates maths
+@39|Un cerveau|A brain|Lui, c'est tout dans les bras, rien dans la tête|**C'est un cerveau** = he/she's a real brain. *Tout dans les bras, rien dans la tête* = all brawn, no brain.
+Q|Why is she going to the X?|To specialise in computing|To study law|To do sports
+Q|Is the muscle man a brain?|No|Yes|Half
+@40|Faire son beurre|To make a fortune|les psychanalystes font leur beurre|**faire son beurre** = to make a fortune (casual). **devenir riche** = to get rich.
+Q|What do you need to study to be a doctor?|Medicine|Psychology|Business
+Q|What is IDHEC for?|Becoming a film-maker|Business|Law
+@41|Je n'arrive pas à me décider|I can't decide|Je veux pas me décider trop jeune, c'est trop dangereux|**arriver à + infinitive** = to manage to: *je n'arrive pas à me décider* = I can't make up my mind.
+Q|What else is dangerous?|Ice-skating and fencing|Reading|Sleeping
+Q|Is 29 old for a student?|Rather old|Very young|Normal
+@42|Quel âge avez-vous ?|How old are you?|Oui, je suis à l'université|Age uses **avoir**: *J'ai 21 ans* (never *je suis 21*).
+Q|How old is the girl?|21|29|12
+Q|Where is she?|At university|At school|At work
+@43|À vous !|Your turn!|J'ai 21 ans|Practise: *Vous êtes étudiante ? — Oui, je suis à l'université. — Quel âge avez-vous ? — J'ai 21 ans.*
+Q|What do they say about psychoanalysis?|It's interesting|It's boring|It's dangerous
+Q|How do they identify people?|By what they wear|By their names|By their voices
+@44|Chemise ou chemisier ?|Shirt or blouse?|Un chemisier pour une femme, et une chemise pour un homme|**une chemise** (man's shirt) — **un chemisier** (woman's blouse). **un pantalon** = trousers (singular!).
+Q|Who wears a "chemisier"?|A woman|A man|A child
+Q|What colour is the shirt?|Pink|Blue|Black
+@45|Rousse ou russe ?|Red-haired or Russian?|elle n'est pas russe, elle est rousse|**rousse** [ROOS] = red-haired; **russe** [RÜS] = Russian. Listen for the vowel!
+Q|Is the redhead Russian?|No, she's French|Yes|We don't know
+Q|What is she wearing?|A black jacket and jeans|A red skirt|A purple dress
+@46|Une Russe rousse|A red-haired Russian|C'est une rousse française qui fait du russe|**faire du russe** = to study Russian. **les Langues O** = the School of Oriental Languages.
+Q|Where does she study Russian?|At the Langues O|At HEC|At the X
+Q|"Une Russe brune" is…|A dark-haired Russian|A red-haired Russian|A blonde French girl
+@47|Laquelle ?|Which one?|Laquelle ? Celle avec le pantalon blanc|**laquelle** (f) / **lequel** (m) = which one. **celle** = the one (f); **celui** = the one (m).
+Q|Who is she supposed to be?|Greta Garbo's granddaughter|Mireille|A teacher
+Q|"Pas celle-là, l'autre" means…|Not that one, the other|This one, not the other|Both of them
+@48|Celle-ci, celle-là|This one, that one|Celle qui porte une jupe|**celle-ci** = this one; **celle-là** = that one; **celle qui** + verb = the one who; **celle à côté** = the one next to her.
+Q|"Celle avec un pull bleu" is…|The one with a blue sweater|The one in blue jeans|The one called Blue
+Q|What does Jean-Pierre think of the queue?|It's too slow|It's fine|It's fast
+@49|Rester, se sauver|Stay, run off|Non, je reste|**rester** = to stay (not "rest"!). *Je reste* = I'm staying. **se sauver** = to dash off.
+Q|What kind of meeting does Jean-Pierre have?|A date|A business meeting|A doctor's appointment
+Q|What does Marie-Laure do?|She stays|She leaves|She sleeps
+@50|Ça pue !|It stinks!|Ce fromage qui pue|**puer** = to stink; **puant** = stinking, and figuratively obnoxious: *il est puant, ce mec !*
+Q|What stinks?|The cheese|The flowers|The bread
+Q|What does Annie think of Jean-Pierre?|He's obnoxious|He's nice|He's funny
+@51|Se prendre pour Napoléon|Thinking you're Napoleon|Robert qui se prend pour Napoléon|**se prendre pour** = to think one is: *il se prend pour un don Juan* = he thinks he's a Don Juan.
+Q|Whom does Robert pretend to be?|Napoléon and Louis XIV|Greta Garbo|A teacher
+Q|"Ça me tue" here means…|It drives me crazy|It kills me (literally)|It's funny
+@52|Inoffensif|Harmless|Ça, c'est un animal inoffensif|**inoffensif** = harmless. **le MLF** = Mouvement de libération des femmes (women's liberation movement).
+Q|What does Annie say about men?|They're all the same|They're all nice|They're all clever
+Q|Does Jean-Luc's guess about Annie annoy her?|Yes|No|She laughs
+@53|Ça me tue !|It drives me crazy!|Ah, moi, ça me tue, des types comme ça|Practise the whole trick: *Tiens, c'est vous ? Qu'est-ce que vous faites ici ? Ça va depuis la semaine dernière ?*
+Q|What does the young man compliment?|Her red skirt|Her hair|Her bag
+Q|Does it work?|No|Yes|Maybe

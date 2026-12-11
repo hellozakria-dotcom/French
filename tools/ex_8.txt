@@ -1,0 +1,189 @@
+@accepter
+J'accepte avec plaisir. | I accept with pleasure.
+Tu acceptes les cartes ? | Do you take cards?
+@agence
+Je vais à l'agence de voyages. | I'm going to the travel agency.
+@anniversaire
+Bon anniversaire ! | Happy birthday!
+C'est quand, ton anniversaire ? | When's your birthday?
+@août
+En août, il fait très chaud. | In August it's very hot.
+! Months take no capital letter: *en août, en janvier*. **août** is pronounced [OOT].
+@aujourd'hui
+Aujourd'hui, c'est mercredi. | Today is Wednesday.
+@avion
+J'aime voyager en avion. | I like travelling by plane.
+Une lettre par avion. | A letter by airmail.
+@baptiser
+Elle a été baptisée à l'église. | She was christened in church.
+@baptême
+Le baptême de Mireille. | Mireille's christening.
+@bibliothèque
+Je travaille à la bibliothèque. | I'm working at the library.
+! False friend: **une bibliothèque** = a library; **une librairie** = a bookshop.
+@billet
+Un billet de 50 euros. | A 50-euro note.
+J'ai acheté deux billets de train. | I bought two train tickets.
+@bizarre
+C'est bizarre ! | That's strange!
+@boucle
+Elle porte des boucles d'oreilles. | She's wearing earrings.
+@bourgeon
+Les arbres ont des bourgeons. | The trees have buds.
+@bus
+Je prends le bus. | I take the bus.
+@cabine
+Il y a une cabine téléphonique ? | Is there a phone box?
+@catholique
+C'est une église catholique. | It's a Catholic church.
+@centaine
+Il y a une centaine de personnes. | There are about a hundred people.
+! **-aine** = "about": *une dizaine* (~10), *une vingtaine* (~20), *une centaine* (~100). But **une douzaine** = exactly 12 (eggs!).
+@cerise
+J'adore les cerises. | I love cherries.
+@chasse
+Il va à la chasse. | He goes hunting.
+@chirurgien
+Son grand-père était chirurgien. | Her grandfather was a surgeon.
+@compter
+Je compte jusqu'à dix. | I count to ten.
+Je compte partir demain. | I'm planning to leave tomorrow.
+Tu peux compter sur moi. | You can count on me.
+! **compter + infinitive** = to plan to; **compter sur** = to rely on.
+@contre
+Je n'ai rien contre. | I have nothing against it.
+@convenable
+C'est un hôtel très convenable. | It's a very decent hotel.
+@coïncidence
+Quelle coïncidence ! | What a coincidence!
+@dimanche
+Le dimanche, je me repose. | On Sundays I rest.
+@dollar
+Ça coûte dix dollars. | It costs ten dollars.
+@douzaine
+Une douzaine d'œufs. | A dozen eggs.
+@décembre
+Noël, c'est en décembre. | Christmas is in December.
+@dépenser
+Il dépense tout son argent. | He spends all his money.
+Je dépense trop en cafés. | I spend too much on coffee.
+! **dépenser** = spend money; **passer** = spend time (*passer une semaine à Paris*).
+@emmener
+Je t'emmène au cinéma. | I'm taking you to the cinema.
+Emmène ton frère ! | Take your brother with you!
+@enfance
+C'est une amie d'enfance. | She's a childhood friend.
+@ensemble
+On travaille ensemble. | We work together.
+@exceptionnel
+C'est un jour exceptionnel. | It's an exceptional day.
+@février
+Février est le mois le plus court. | February is the shortest month.
+@fête
+Bonne fête ! | Happy name day! / Have a nice celebration!
+On fait la fête ce soir. | We're partying tonight.
+@indépendant
+Il veut être indépendant. | He wants to be independent.
+@intention
+J'ai l'intention de partir. | I intend to leave.
+@intéresser
+Ça m'intéresse beaucoup. | That interests me a lot.
+Tu t'intéresses à l'art ? | Are you interested in art?
+! **s'intéresser à** = to be interested in: *je m'intéresse **à** l'informatique*.
+@italien
+J'adore la cuisine italienne. | I love Italian food.
+@janvier
+Mon anniversaire est en janvier. | My birthday is in January.
+@japonais
+Il parle japonais. | He speaks Japanese.
+@justement
+Justement, je voulais te voir ! | Actually, I wanted to see you!
+@karaté
+Elle fait du karaté le samedi. | She does karate on Saturdays.
+@marraine
+Ma marraine m'a offert un livre. | My godmother gave me a book.
+@meilleur
+C'est mon meilleur ami. | He's my best friend.
+C'est meilleur avec du sucre. | It's better with sugar.
+! **meilleur** = better (adjective: *un meilleur film*); **mieux** = better (adverb: *il chante mieux*).
+@mien
+Ce n'est pas ton livre, c'est le mien. | It's not your book, it's mine.
+@mille
+Mille mercis ! | Thanks a million!
+! **mille** never takes an -s: *deux mille euros*.
+@millier
+Des milliers de touristes. | Thousands of tourists.
+@minable
+Un petit hôtel minable. | A shabby little hotel.
+@musée
+On visite le musée du Louvre. | We're visiting the Louvre museum.
+@mystère
+Mystère et boule de gomme ! | Who knows! (It's a mystery!)
+@naître
+Je suis né en 2007. | I was born in 2007.
+Où est-ce que tu es né ? | Where were you born?
+! Always with *être* in the past: *je suis né(e)*. A woman writes **née**.
+@ni
+Ni lui ni moi. | Neither he nor I.
+Je ne bois ni café ni thé. | I drink neither coffee nor tea.
+@novembre
+Il pleut beaucoup en novembre. | It rains a lot in November.
+@octobre
+Robert est né en octobre. | Robert was born in October.
+@oiseau
+Les oiseaux chantent. | The birds are singing.
+! **-eau → -eaux**: *un oiseau, des oiseaux*.
+@opéra
+On va à l'opéra ce soir. | We're going to the opera tonight.
+@parrain
+Mon parrain habite à Lyon. | My godfather lives in Lyon.
+@pièce
+Tu as une pièce de deux euros ? | Have you got a two-euro coin?
+L'appartement a trois pièces. | The flat has three rooms.
+On va voir une pièce de théâtre. | We're going to see a play.
+@premier
+C'est la première fois. | It's the first time.
+Le premier mai. | The first of May.
+! Dates use **premier** only for the 1st: *le premier mai*, but *le deux mai*.
+@pressé
+Je suis pressé, désolé ! | I'm in a hurry, sorry!
+@profession
+Quelle est votre profession ? | What's your profession?
+@quai
+Le train part du quai numéro 3. | The train leaves from platform 3.
+On se promène sur les quais. | We walk along the riverbank.
+@quinzaine
+Je pars une quinzaine de jours. | I'm going away for two weeks.
+@recommencer
+On recommence ! | Let's start again!
+@rentrée
+C'est la rentrée lundi. | School starts again on Monday.
+@science
+J'aime les sciences. | I like science.
+@sembler
+Il semble fatigué. | He seems tired.
+Ça me semble bizarre. | That seems strange to me.
+@sept
+Il est sept heures. | It's seven o'clock.
+! Pronounce the **t**: [SET]. The **p** is silent.
+@septembre
+La rentrée, c'est en septembre. | Back to school is in September.
+@servir
+Ça peut servir. | It may come in handy.
+À quoi ça sert ? | What's it for?
+Servez-vous ! | Help yourself!
+! *je sers, il sert, nous servons*. **servir à** = to be used for.
+@tard
+À plus tard ! | See you later!
+Il est tard. | It's late.
+! **tard** = late (in the day); **en retard** = late (behind time).
+@taxi
+On prend un taxi ? | Shall we take a taxi?
+@temple
+Les protestants vont au temple. | Protestants go to church (the temple).
+@vendredi
+À vendredi ! | See you on Friday!
+@voyage
+Bon voyage ! | Have a good trip!
+@île
+L'île Saint-Louis est au milieu de la Seine. | The Île Saint-Louis is in the middle of the Seine.

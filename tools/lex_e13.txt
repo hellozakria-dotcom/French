@@ -1,0 +1,245 @@
+# Episode 13 additions (same format as lex_e07.txt)
+=LEMMAS
+animal|n|m|animal|ah-nee-MAL|pl=animaux
+annie|name||Annie / Annick (Jean-Luc's friend, Philippe's sister)|ah-NEE|
+année|n|f|year (its length or content); l'année dernière = last year|ah-NAY|pl=années
+astrophysique|n|f|astrophysics|ah-stroh-fee-ZEEK|
+autobus|n|m|bus (also: le bus)|oh-toh-BÜS|pl=autobus
+auxerre|name||Auxerre (town in Burgundy)|oh-SER|
+avance|n|f|advance; en avance = early|ah-VAH(N)S|
+avancer|v||to move forward, to advance; la queue n'avance pas = the queue isn't moving|ah-vah(n)-SAY|conj=avancer
+avenir|n|m|future; un métier d'avenir = a job with a future|ahv-NEER|
+avocat|n|m|lawyer|ah-voh-KAH|f=avocate; pl=avocats
+beurre|n|m|butter; faire son beurre = to make a fortune (casual)|BUHR|
+bic|name||Bic (brand of cheap pens and lighters)|BEEK|
+biologie|n|f|biology|bee-oh-loh-ZHEE|
+blague|n|f|joke; sans blague ! = no kidding!|BLAG|pl=blagues
+bof|intj||meh (shrug: not impressed)|BOF|
+bol|n|m|bowl; ras le bol ! = I've had enough! (casual)|BOL|pl=bols
+bout|n|m|end, tip; au bout de la queue = at the end of the queue; le bout du doigt = the fingertip|BOO|pl=bouts
+briquet|n|m|(cigarette) lighter|bree-KEH|pl=briquets
+bureau|n|m|office; desk; un bureau de poste = a post office; un bureau de tabac = a tobacconist's|bü-ROH|pl=bureaux
+business|n|m|business (casual, from English)|beez-NESS|
+café|n|m|café; coffee|kah-FAY|pl=cafés
+cas|n|m|case; en tout cas = anyway, in any case|KAH|pl=cas
+catherine|name||Catherine (Catherine Deneuve, French film star)|kah-TREEN|
+cerveau|n|m|brain; c'est un cerveau = he/she's a real brain|ser-VOH|pl=cerveaux
+chapeau|n|m|hat|shah-POH|pl=chapeaux
+chemin|n|m|way, path; tous les chemins mènent à Rome = all roads lead to Rome|shuh-MA(N)|pl=chemins
+chemise|n|f|shirt (man's)|shuh-MEEZ|pl=chemises
+chemisier|n|m|blouse (woman's shirt)|shuh-mee-ZYAY|pl=chemisiers
+cheval|n|m|horse|shuh-VAL|pl=chevaux
+château|n|m|castle, château|shah-TOH|pl=châteaux
+cinéaste|n|m|film-maker|see-nay-AST|pl=cinéastes
+commercial|adj||commercial, business|koh-mer-SYAL|f=commerciale; fpl=commerciales; pl=commerciaux
+connu|adj||well known, famous|koh-NÜ|f=connue; pl=connus
+copain|n|m|friend, mate (casual); une copine = a (girl)friend|koh-PA(N)|f=copine; pl=copains; fpl=copines
+courchevel|name||Courchevel (chic ski resort in the Alps)|koor-shuh-VEL|
+crime|n|m|crime|KREEM|pl=crimes
+dangereux|adj||dangerous|dah(n)-zhuh-RUH|f=dangereuse; pl=dangereux
+demi-heure|n|f|half an hour|duh-mee-UHR|pl=demi-heures
+deneuve|name||Deneuve (Catherine Deneuve, French film star)|duh-NUHV|
+dernier|adj||last; l'été dernier = last summer; le mois dernier = last month|der-NYAY|f=dernière; pl=derniers
+dizaine|n|f|about ten; une dizaine d'étudiants = about ten students|dee-ZEN|pl=dizaines
+docteur|n|m|doctor|dok-TUHR|pl=docteurs
+don|name||Don (don Juan = a womaniser)|DOH(N)|
+draguer|v||to chat up, to flirt with (casual)|drah-GAY|conj=draguer
+dragueur|n|m|flirt, womaniser (casual)|drah-GUHR|f=dragueuse; pl=dragueurs
+dupont|name||Dupont (very common French surname)|dü-POH(N)|
+défendre|v||to defend; défends-le ! = defend him!|day-FAH(N)-druh|conj=défendre
+déjeuner|v||to have lunch; (noun) le déjeuner = lunch|day-zhuh-NAY|conj=déjeuner
+engager|v||to start, to engage; engager la conversation = to strike up a conversation|ah(n)-gah-ZHAY|conj=engager
+entrer|v||to go in, to come in; entrer à l'X = to get into the École polytechnique|ah(n)-TRAY|conj=entrer
+envie|n|f|desire; avoir envie de = to feel like, to want|ah(n)-VEE|
+escalier|n|m|staircase, stairs|es-kah-LYAY|pl=escaliers
+escholier|name||l'Escholier (a café in the Latin Quarter)|es-koh-LYAY|
+escrime|n|f|fencing (sport)|es-KREEM|
+fac|n|f|university (casual for faculté)|FAK|
+faculté|n|f|faculty, university; la faculté de droit = the law school|fah-kül-TAY|pl=facultés
+feu|n|m|fire; light (for a cigarette); traffic light; vous avez du feu ? = have you got a light?|FUH|pl=feux
+file|n|f|line, queue; la tête de la file = the front of the queue|FEEL|pl=files
+fixé|adj||decided, settled; il n'est pas fixé = he hasn't made up his mind|feek-SAY|f=fixée; pl=fixés
+formidable|adj||terrific, great|for-mee-DAH-bluh|pl=formidables
+former|v||to form|for-MAY|conj=former
+fou|adj||mad, crazy; c'est fou ! = it's crazy!|FOO|f=folle; pl=fous
+foulard|n|m|scarf (silk, light)|foo-LAR|pl=foulards
+fumer|v||to smoke|fü-MAY|conj=fumer
+fumée|n|f|smoke|fü-MAY|
+garbo|name||Garbo (Greta Garbo, Swedish film star)|gar-BOH|
+genre|n|m|kind, type; c'est pas mon genre = he's not my type|ZHAH(N)-ruh|pl=genres
+greta|name||Greta (Greta Garbo)|gray-TAH|
+haut|adj||high; les hautes études = advanced studies|OH|f=haute; fpl=hautes; pl=hauts
+hec|name||HEC (top French business school)|ash-uh-SAY|
+horreur|n|f|horror; j'ai horreur de… = I can't stand…|oh-RUHR|
+horrible|adj||horrible, awful|oh-REE-bluh|pl=horribles
+hésiter|v||to hesitate|ay-zee-TAY|conj=hésiter
+identifier|v||to identify|ee-dah(n)-tee-FYAY|conj=identifier
+idhec|name||IDHEC (the old Paris film school)|ee-DEK|
+imaginer|v||to imagine; s'imaginer = to think, to fancy|ee-mah-zhee-NAY|conj=imaginer
+imper|n|m|raincoat (casual for imperméable)|a(n)-PER|pl=impers
+impossible|adj||impossible|a(n)-poh-SEE-bluh|pl=impossibles
+informatique|n|f|computing, computer science, IT|a(n)-for-mah-TEEK|
+inoffensif|adj||harmless|ee-noh-fah(n)-SEEF|f=inoffensive; pl=inoffensifs
+inscrire|v||to register; s'inscrire à = to sign up for, to join|a(n)-SKREER|conj=inscrire
+jacqueline|name||Jacqueline (girl's name)|zhak-LEEN|
+jean-luc|name||Jean-Luc Marchand (student in the queue)|zhah(n)-LÜK|
+juan|name||Juan (don Juan)|ZHWAH(N)|
+juge|n|m|judge|ZHÜZH|pl=juges
+juste|adv||just, exactly; au juste = exactly; juste en face = right opposite|ZHÜST|
+langue|n|f|language; tongue; les Langues O = the School of Oriental Languages|LAH(N)G|pl=langues
+laquelle|pron||which one (f); m = lequel|lah-KEL|
+libération|n|f|liberation; le MLF = Mouvement de libération des femmes|lee-bay-rah-SYOH(N)|
+longtemps|adv||a long time; ça fait longtemps que… = it's been a long time that…|loh(n)-TAH(N)|
+louis|name||Louis (Louis XIV, the Sun King)|LWEE|
+magistrat|n|m|magistrate|mah-zhee-STRAH|pl=magistrats
+marchand|name||Marchand (Jean-Luc's surname; also un marchand = a shopkeeper)|mar-SHAH(N)|
+marcher|v||to walk; to work (a machine, a trick): ça marche ! = it works!|mar-SHAY|conj=marcher
+marienbad|name||Marienbad (L'Année dernière à Marienbad, a famous film)|mah-ree-en-BAD|
+matheux|n|m|maths whiz (casual)|mah-TUH|f=matheuse; pl=matheux
+matinée|n|f|morning (all of it); une belle matinée = a lovely morning|mah-tee-NAY|pl=matinées
+maîtrise|n|f|master's degree (old French system); mastery|meh-TREEZ|
+mec|n|m|guy, bloke (slang)|MEK|pl=mecs
+mener|v||to lead; le droit mène à tout = law leads to everything|muh-NAY|conj=mener
+ministère|n|m|ministry; le ministère de la Santé = the Ministry of Health|mee-nee-STER|pl=ministères
+mlf|name||MLF (Mouvement de libération des femmes, women's liberation movement)|em-el-EF|
+mode|n|f|fashion; c'est la nouvelle mode = it's the latest fashion|MOD|pl=modes
+montargis|name||Montargis (town south of Paris)|moh(n)-tar-ZHEE|
+mouvement|n|m|movement|moov-MAH(N)|pl=mouvements
+médecin|n|m|doctor|mayd-SA(N)|pl=médecins
+médecine|n|f|medicine (the subject); faire médecine = to study medicine|mayd-SEEN|
+nadia|name||Nadia (student in the queue)|nah-DYAH|
+nana|n|f|girl, chick (slang)|nah-NAH|pl=nanas
+napoléon|name||Napoléon|nah-poh-lay-OH(N)|
+neuf|adj||new (brand new); c'est pas bien neuf = that's nothing new|NUHF|f=neuve; pl=neufs
+o|name||O (les Langues O = the School of Oriental Languages)|OH|
+orange|adj||orange (does not change); un feu orange = an amber light|oh-RAH(N)ZH|
+ordinateur|n|m|computer|or-dee-nah-TUHR|pl=ordinateurs
+oriental|adj||oriental, eastern|oh-ree-ah(n)-TAL|f=orientale; fpl=orientales; pl=orientaux
+pantalon|n|m|trousers, pants (singular in French)|pah(n)-tah-LOH(N)|pl=pantalons
+papier|n|m|paper; des papiers = papers, documents|pah-PYAY|pl=papiers
+parti|adj||gone; c'est parti ! = off we go!|par-TEE|f=partie; pl=partis
+patagonie|name||Patagonia (southern tip of South America)|pah-tah-goh-NEE|
+patient|n|m|patient (at the doctor's)|pah-SYAH(N)|f=patiente; pl=patients
+placer|v||to place, to put; se placer = to take one's place|plah-SAY|conj=placer
+plan|n|m|map (of a town); plan|PLAH(N)|pl=plans
+plateau|n|m|tray|plah-TOH|pl=plateaux
+plein|adj||full; plein de… = loads of… (casual)|PLA(N)|f=pleine; pl=pleins
+plusieurs|adj||several|plü-ZYUHR|
+polytechnique|name||l'École polytechnique ("l'X"), an elite engineering school|poh-lee-tek-NEEK|
+pont|n|m|bridge|POH(N)|pl=ponts
+prison|n|f|prison|pree-ZOH(N)|pl=prisons
+procession|n|f|procession|proh-seh-SYOH(N)|
+prochain|adj||next; le mois prochain = next month; à la prochaine ! = see you!|proh-SHA(N)|f=prochaine; pl=prochains
+psy|n|m|shrink (casual: psychiatrist, psychoanalyst)|PSEE|pl=psy
+psychanalyse|n|f|psychoanalysis|psee-kah-nah-LEEZ|
+psychanalyste|n|m|psychoanalyst|psee-kah-nah-LEEST|pl=psychanalystes
+psycho|n|f|psych (casual for psychologie)|psee-KOH|
+psychologie|n|f|psychology|psee-koh-loh-ZHEE|
+puant|adj||stinking; obnoxious, full of himself (casual)|pü-AH(N)|f=puante; pl=puants
+puce|n|f|flea; ma puce = sweetie (to a child)|PÜS|pl=puces
+puer|v||to stink|pü-AY|conj=puer
+queue|n|f|tail; queue (line); faire la queue = to queue|KUH|pl=queues
+raison|n|f|reason; avoir raison = to be right|reh-ZOH(N)|pl=raisons
+ras|adj||short, level; ras le bol ! = I've had it up to here!|RAH|
+renault|name||Renault (French car maker)|ruh-NOH|
+rencontrer|v||to meet (by chance or for the first time)|rah(n)-koh(n)-TRAY|conj=rencontrer
+resquille|n|f|queue-jumping, getting in without paying|res-KEEY|
+resquiller|v||to jump the queue, to sneak in|res-kee-YAY|conj=resquiller
+resquilleur|n|m|queue-jumper|res-kee-YUHR|f=resquilleuse; pl=resquilleurs
+recevoir|v||to receive, to get|ruh-suh-VWAR|conj=recevoir
+riche|adj||rich|REESH|pl=riches
+rome|name||Rome|ROM|
+rose|adj||pink; (noun) une rose = a rose|ROZ|pl=roses
+russe|adj||Russian; le russe = Russian (language)|RÜS|pl=russes
+saint-tropez|name||Saint-Tropez (chic resort on the Riviera)|sa(n)-troh-PAY|
+sauver|v||to save; se sauver = to run off, to dash; je me sauve = I'm off|soh-VAY|conj=sauver
+seine|name||la Seine (the river through Paris)|SEN|
+semaine|n|f|week; la semaine dernière = last week|suh-MEN|pl=semaines
+sexiste|adj||sexist|sek-SEEST|pl=sexistes
+situation|n|f|situation|see-tü-ah-SYOH(N)|pl=situations
+sociologie|n|f|sociology|soh-syoh-loh-ZHEE|
+souvenir|v||se souvenir de = to remember; (noun) un souvenir = a memory, a souvenir|soov-NEER|conj=souvenir
+spécialiser|v||se spécialiser en = to specialise in|spay-syah-lee-ZAY|conj=spécialiser
+statue|n|f|statue|stah-TÜ|pl=statues
+superbe|adj||superb, gorgeous|sü-PERB|pl=superbes
+système|n|m|system|see-STEM|pl=systèmes
+tendre|v||to hold out; (adj) tender|TAH(N)-druh|conj=tendre
+tracteur|n|m|tractor|trak-TUHR|pl=tracteurs
+truc|n|m|trick; thing, thingy (casual)|TRÜK|pl=trucs
+tuer|v||to kill; ça me tue = it drives me crazy|tü-AY|conj=tuer
+type|n|m|type; guy, bloke (casual)|TEEP|pl=types
+université|n|f|university|ü-nee-ver-see-TAY|pl=universités
+veste|n|f|jacket|VEST|pl=vestes
+verre|n|m|glass|VER|pl=verres
+violet|adj||purple, violet|vyoh-LEH|f=violette; pl=violets
+watson|name||Watson (Sherlock Holmes's friend: élémentaire, mon cher Watson)|wat-SON|
+x|name||l'X = the École polytechnique (casual)|EEKS|
+xiv|name||XIV (Louis XIV = Louis the Fourteenth)|kah-TORZ|
+yacht|n|m|yacht|YOT|pl=yachts
+église|n|f|church|ay-GLEEZ|pl=églises
+étonner|v||to surprise; ça m'étonne = that surprises me|ay-toh-NAY|conj=étonner
+=FORMS
+celle|celui|feminine: the one; celle-ci = this one, celle-là = that one
+commencent|commencer|ils form: begin
+deviennent|devenir|ils form: become
+dirait|dire|on dirait que… = you'd think that…
+dirige|diriger|il/elle form: se dirige vers = heads for
+doit|devoir|il/elle form: must
+défends|défendre|tu form / command: défends-le = defend him
+essaie|essayer|il/elle form: tries
+essaient|essayer|ils form: try
+examine|examiner|il/elle form: examines, studies
+forment|former|ils form: form
+fume|fumer|je/il form: smoke(s)
+hésite|hésiter|il/elle form: hesitates
+imagine|imaginer|il/elle form: s'imagine = thinks, fancies
+inscrite|inscrire|past participle (f): tu t'es inscrite = you've joined
+laissez|laisser|vous form: laissez tomber = drop
+manquent|manquer|ils form: ce ne sont pas les trucs qui manquent = there's no shortage of tricks
+marche|marcher|il/elle form: works / walks; ça marche = it works
+mène|mener|il/elle form: leads
+mènent|mener|ils form: lead
+mêmes|même|plural: tous les mêmes = all the same
+passez|passer|vous form: spend (time)
+pue|puer|il/elle form: stinks
+reçoivent|recevoir|ils form: receive, get
+remerciez|remercier|vous form: thank
+rencontré|rencontrer|past participle: met
+ressemblez|ressembler|vous form: look like
+répondez|répondre|vous form / command: answer
+sauve|sauver|je/il form: je me sauve = I'm off
+souvenez|souvenir|vous form: vous vous souvenez de… = you remember…
+tend|tendre|il/elle form: holds out
+traversent|traverser|ils form: cross
+travaillez|travailler|vous form: work
+tue|tuer|il/elle form: ça me tue = it drives me crazy
+va-t|aller|va-t-on ? = are we going? (the t is added for sound)
+étonne|étonner|il/elle form: ça m'étonne = that surprises me
+étonnée|étonner|past participle (f): surprised
+étés|été|plural: summers
+=CONJ
+avancer|j'avance|tu avances|il avance|nous avançons|vous avancez|ils avancent
+draguer|je drague|tu dragues|il drague|nous draguons|vous draguez|ils draguent
+défendre|je défends|tu défends|il défend|nous défendons|vous défendez|ils défendent
+déjeuner|je déjeune|tu déjeunes|il déjeune|nous déjeunons|vous déjeunez|ils déjeunent
+engager|j'engage|tu engages|il engage|nous engageons|vous engagez|ils engagent
+entrer|j'entre|tu entres|il entre|nous entrons|vous entrez|ils entrent
+former|je forme|tu formes|il forme|nous formons|vous formez|ils forment
+fumer|je fume|tu fumes|il fume|nous fumons|vous fumez|ils fument
+hésiter|j'hésite|tu hésites|il hésite|nous hésitons|vous hésitez|ils hésitent
+identifier|j'identifie|tu identifies|il identifie|nous identifions|vous identifiez|ils identifient
+imaginer|j'imagine|tu imagines|il imagine|nous imaginons|vous imaginez|ils imaginent
+inscrire|je m'inscris|tu t'inscris|il s'inscrit|nous nous inscrivons|vous vous inscrivez|ils s'inscrivent
+marcher|je marche|tu marches|il marche|nous marchons|vous marchez|ils marchent
+mener|je mène|tu mènes|il mène|nous menons|vous menez|ils mènent
+placer|je place|tu places|il place|nous plaçons|vous placez|ils placent
+puer|je pue|tu pues|il pue|nous puons|vous puez|ils puent
+recevoir|je reçois|tu reçois|il reçoit|nous recevons|vous recevez|ils reçoivent
+rencontrer|je rencontre|tu rencontres|il rencontre|nous rencontrons|vous rencontrez|ils rencontrent
+resquiller|je resquille|tu resquilles|il resquille|nous resquillons|vous resquillez|ils resquillent
+sauver|je me sauve|tu te sauves|il se sauve|nous nous sauvons|vous vous sauvez|ils se sauvent
+souvenir|je me souviens|tu te souviens|il se souvient|nous nous souvenons|vous vous souvenez|ils se souviennent
+spécialiser|je me spécialise|tu te spécialises|il se spécialise|nous nous spécialisons|vous vous spécialisez|ils se spécialisent
+tendre|je tends|tu tends|il tend|nous tendons|vous tendez|ils tendent
+tuer|je tue|tu tues|il tue|nous tuons|vous tuez|ils tuent
+étonner|j'étonne|tu étonnes|il étonne|nous étonnons|vous étonnez|ils étonnent

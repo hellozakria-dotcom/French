@@ -1,0 +1,75 @@
+@business
+Il veut faire du business. | He wants to go into business.
+@procession
+Une procession de fourmis. | A procession of ants.
+@psychanalyste
+Elle voit un psychanalyste. | She sees a psychoanalyst.
+@psycho
+Il fait une maîtrise de psycho. | He's doing a master's in psych.
+@ras
+Ras le bol de la pluie ! | I'm fed up with the rain!
+@resquille
+Pas de resquille ! | No queue-jumping!
+@resquilleur
+Ah, le resquilleur ! | Ah, the queue-jumper!
+@sexiste
+C'est une remarque sexiste. | That's a sexist remark.
+@statue
+Une statue de Victor Hugo. | A statue of Victor Hugo.
+@tracteur
+Le tracteur est dans le champ. | The tractor is in the field.
+@yacht
+Ils ont un yacht à Saint-Tropez. | They have a yacht in Saint-Tropez.
+@agricole
+Une région agricole. | A farming region.
+@central
+Le chauffage central. | Central heating.
+@cité
+Il habite à la Cité U. | He lives in the student residence.
+@crédit
+Je paie par carte de crédit. | I pay by credit card.
+@franc#adj
+Pour être franc, je suis fatigué. | To be honest, I'm tired.
+@observateur
+C'est un bon observateur. | He's a good observer.
+@remarier
+Sa mère s'est remariée. | His mother has remarried.
+@son#n
+J'aime le son de sa voix. | I like the sound of her voice.
+@sénateur
+Les sénateurs votent la loi. | The senators vote on the law.
+@chirurgie
+Il a fait de la chirurgie. | He did surgery.
+@cinquième
+J'habite au cinquième étage. | I live on the fifth floor.
+@départ
+Le départ est à huit heures. | Departure is at eight.
+@foin
+Les vaches mangent du foin. | Cows eat hay.
+@moissonner
+On moissonne en août. | The harvest is in August.
+@protestant
+Il est protestant. | He's Protestant.
+@sacré
+Il a un sacré caractère ! | He's got quite a temper!
+@spécialisé
+Un médecin spécialisé. | A specialist doctor.
+@téléphonique
+Une conversation téléphonique. | A phone conversation.
+@vendange
+Les vendanges commencent en septembre. | The grape harvest starts in September.
+@australien
+La cuisine australienne. | Australian cooking.
+@fronton
+On joue à la pelote contre le fronton. | You play pelota against the wall.
+@palais
+Le palais du Luxembourg. | The Luxembourg Palace.
+@retourner
+Je retourne à Paris demain. | I'm going back to Paris tomorrow.
+@retrouver
+On se retrouve au café ? | Shall we meet at the café?
+J'ai retrouvé mes clés ! | I found my keys!
+@sujet
+Changeons de sujet. | Let's change the subject.
+@furieux
+Elle est furieuse contre lui. | She's furious with him.

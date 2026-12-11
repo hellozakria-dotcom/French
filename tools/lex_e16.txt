@@ -1,0 +1,161 @@
+# Episode 16 additions (same format as lex_e07.txt)
+=LEMMAS
+absence|n|f|absence|ap-SAH(N)S|
+absolument|adv||absolutely|ap-soh-lü-MAH(N)|
+acteur|n|m|actor|ak-TUHR|f=actrice; pl=acteurs
+allemand|adj||German; l'allemand = German (language)|al-MAH(N)|f=allemande; pl=allemands
+allusion|n|f|allusion, hint; faire allusion à = to allude to|ah-lü-ZYOH(N)|
+animé|adj||lively, busy|ah-nee-MAY|f=animée; pl=animés
+antoine|name||Antoine (Antoine Dutilleux)|ah(n)-TWAN|
+après-demain|adv||the day after tomorrow|ah-preh-duh-MA(N)|
+arranger|v||to arrange, to fix, to sort out|ah-rah(n)-ZHAY|conj=arranger
+arrivée|n|f|arrival|ah-ree-VAY|
+atlantique|name||the Atlantic|at-lah(n)-TEEK|
+attendu|adj||expected (past participle of attendre)|ah-tah(n)-DÜ|f=attendue
+australien|adj||Australian|oh-strah-LYA(N)|f=australienne; pl=australiens
+autant|adv||as much, as many; autant de fois = as many times|oh-TAH(N)|
+autrefois|adv||in the past, formerly|oh-truh-FWAH|
+bassin|n|m|pond, (ornamental) pool|bah-SA(N)|pl=bassins
+bayonne|name||Bayonne (city in the Basque Country)|bah-YON|
+belle-île|name||Belle-Île (Belle-Île-en-Mer, island off Brittany)|bel-EEL|
+biarritz|name||Biarritz (seaside resort in the Basque Country)|bee-ah-REETS|
+bonsoir|intj||good evening|boh(n)-SWAR|
+cathédrale|n|f|cathedral|kah-tay-DRAL|pl=cathédrales
+cela|pron||that (more formal than ça)|suh-LAH|
+chartres|name||Chartres (town south-west of Paris, famous cathedral)|SHAR-truh|
+chouette|intj||great! (casual); (noun) une chouette = an owl|SHWET|
+commerçant|n|m|shopkeeper, trader|koh-mer-SAH(N)|f=commerçante; pl=commerçants
+couple|n|m|couple|KOO-pluh|pl=couples
+crabe|n|m|crab|KRAB|pl=crabes
+crevette|n|f|shrimp, prawn|kruh-VET|pl=crevettes
+dieu|n|m|God; mon Dieu ! = good heavens!|DYUH|
+distinguer|v||to distinguish, to tell apart|dee-sta(n)-GAY|conj=distinguer
+dutilleux|name||Dutilleux (Antoine's surname)|dü-tee-YUH|
+débrouiller|v||se débrouiller = to manage, to sort things out; débrouille-toi ! = sort it out yourself!|day-broo-YAY|conj=débrouiller
+dîner|v||to have dinner; (noun) le dîner = dinner|dee-NAY|conj=dîner
+effet|n|m|effect; en effet = indeed|eh-FEH|pl=effets
+embrouiller|v||to tangle, to muddle|ah(n)-broo-YAY|conj=embrouiller
+emmêler|v||to tangle; tout emmêlé = all tangled|ah(n)-meh-LAY|conj=emmêler
+espagne|name||Spain|es-PAHNY|
+exposition|n|f|exhibition|ek-spoh-zee-SYOH(N)|pl=expositions
+fatiguer|v||to tire; il me fatigue = he wears me out|fah-tee-GAY|conj=fatiguer
+faux|adj||false, fake; c'est faux = that's not true|FOH|f=fausse; pl=faux
+façon|n|f|way, manner; de toute façon = anyway|fah-SOH(N)|pl=façons
+ficelle|n|f|string|fee-SEL|pl=ficelles
+fronton|n|m|pelota wall (Basque); pediment|froh(n)-TOH(N)|pl=frontons
+galerie|n|f|gallery|gah-luh-REE|pl=galeries
+garcía|name||García (Federico García Lorca, Spanish poet)|gar-SEE-ah|
+gosse|n|m|kid (casual); un sale gosse = a little brat|GOS|pl=gosses
+inattendu|adj||unexpected|ee-nah-tah(n)-DÜ|f=inattendue; pl=inattendus; fpl=inattendues
+irina|name||Irina (girl's name)|ee-ree-NAH|
+journée|n|f|day (all of it); une belle journée = a lovely day; bonne journée ! = have a nice day!|zhoor-NAY|pl=journées
+lorca|name||Lorca (García Lorca)|lor-KAH|
+lâcher|v||to let go of; lâche ça ! = let go of that!|lah-SHAY|conj=lâcher
+maeght|name||Maeght (la galerie Maeght, art gallery in the south of France)|MAG|
+maria|name||Maria (Rainer Maria Rilke)|mah-RYAH|
+montagne|n|f|mountain; la montagne = the mountains|moh(n)-TAHNY|pl=montagnes
+moulin|n|m|mill; un moulin à vent = a windmill|moo-LA(N)|pl=moulins
+muet|adj||mute, silent|mü-EH|f=muette; pl=muets
+opinion|n|f|opinion|oh-pee-NYOH(N)|pl=opinions
+palais|n|m|palace; le Petit Palais = an art museum in Paris|pah-LEH|
+peur|n|f|fear; avoir peur = to be afraid; n'aie pas peur = don't be scared|PUHR|
+poser|v||to put down; poser une question = to ask a question|poh-ZAY|conj=poser
+poème|n|m|poem|poh-EM|pl=poèmes
+poète|n|m|poet|poh-ET|pl=poètes
+problème|n|m|problem|proh-BLEM|pl=problèmes
+profiter|v||profiter de = to make the most of, to take advantage of|proh-fee-TAY|conj=profiter
+pédant|adj||pedantic, a show-off with knowledge|pay-DAH(N)|f=pédante; pl=pédants
+pêcher|v||to fish (for)|peh-SHAY|conj=pêcher
+question|n|f|question; poser une question = to ask a question|kes-TYOH(N)|pl=questions
+rainer|name||Rainer (Rainer Maria Rilke, German-language poet)|RAY-ner|
+rapport|n|m|connection, link; aucun rapport = no connection|rah-POR|pl=rapports
+rilke|name||Rilke (poet, 1875–1926)|RILK|
+rochelle|name||La Rochelle (port on the Atlantic)|roh-SHEL|
+rémi|name||Rémi (Rémi Belleau, 16th-century poet)|ray-MEE|
+saint-jean|name||Saint-Jean (short for Saint-Jean-de-Luz)|sa(n)-ZHAH(N)|
+saint-jean-de-luz|name||Saint-Jean-de-Luz (Basque seaside town)|sa(n)-zhah(n)-duh-LÜZ|
+sonia|name||Sonia (girl's name)|soh-NYAH|
+stupide|adj||stupid|stü-PEED|pl=stupides
+sud-ouest|n|m|south-west|sü-DWEST|
+taylor|name||Taylor (Robert's surname; Robert Taylor, American film star)|tay-LOR|
+tissu|n|m|fabric, cloth|tee-SÜ|pl=tissus
+toile|n|f|canvas, linen cloth|TWAL|pl=toiles
+tribunal|n|m|court (of law)|tree-bü-NAL|pl=tribunaux
+vendre|v||to sell|VAH(N)-druh|conj=vendre
+visite|n|f|visit|vee-ZEET|pl=visites
+visiter|v||to visit (a place)|vee-zee-TAY|conj=visiter
+xvie|name||XVIe (16th: le XVIe siècle = the sixteenth century)|sez-YEM|
+xxe|name||XXe (20th: le XXe siècle = the twentieth century)|va(n)-TYEM|
+=FORMS
+aie|avoir|command / subjunctive: n'aie pas peur = don't be scared
+aimais|aimer|imperfect, je form: I used to like
+allait|aller|imperfect, il/elle form: was going
+allions|aller|imperfect, nous form: we used to go
+allés|aller|past participle (plural): nous sommes allés = we went
+arrange|arranger|il/elle form: fixes
+arrangé|arranger|past participle: fixed
+arrivent|arriver|ils form: arrive
+attendait|attendre|imperfect, il/elle form: was expecting
+attrapait|attraper|imperfect, on form: used to catch
+basques|basque|plural: Basque
+change|changer|il/elle form: changes
+connaissent|connaître|ils form: know; se connaissent = know each other
+connaissons|connaître|nous form: know
+croit|croire|il/elle form: believes, thinks
+demandez|demander|vous form: ask
+devrais|devoir|conditional, tu form: tu devrais = you should
+disait|dire|imperfect, il/elle form: was saying, used to say
+dise|dire|subjunctive: qu'est-ce que tu veux que je te dise ? = what do you want me to say?
+débrouille|débrouiller|command: débrouille-toi ! = sort it out yourself!
+débrouillé|débrouiller|past participle: managed; untangled
+débrouillée|débrouiller|past participle (f): untangled
+embrouillé|embrouiller|past participle: tangled, muddled
+embrouillée|embrouiller|past participle (f): tangled
+embrouillés|embrouiller|past participle (plural): tangled
+emmêlé|emmêler|past participle: tangled
+emmêlée|emmêler|past participle (f): tangled
+emmêlés|emmêler|past participle (plural): tangled
+essayé|essayer|past participle: tried
+fatigue|fatiguer|il/elle form: il me fatigue = he wears me out
+jouait|jouer|imperfect, on form: used to play
+lâche|lâcher|command: lâche ça ! = let go of it!
+marchent|marcher|ils form: move, work
+moques|moquer|tu form: tu te moques de nous ? = are you making fun of us?
+née|naître|past participle (f): born
+oubliais|oublier|imperfect, je form: I was forgetting
+oubliez|oublier|vous form: forget
+ouh|oh|ooh!
+parlait|parler|imperfect, il/elle form: used to talk
+pense|penser|je form: j'y pense = I've just thought of it
+pose|poser|il/elle form: asks (a question)
+profite|profiter|il/elle form: makes the most of
+pêchait|pêcher|imperfect, on form: used to fish
+rencontrées|rencontrer|past participle (f pl): met
+restés|rester|past participle (plural): ils sont restés = they stayed
+revenez|revenir|vous form: come back
+revenu|revenir|past participle: le vent est revenu = the wind came back
+reviennent|revenir|ils form: come back
+tenons|tenir|nous form: hold
+tiennent|tenir|ils form: hold
+tient|tenir|il/elle form: holds
+trouvait|trouver|imperfect, il/elle form: thought, found
+trouvé|trouver|past participle: found, thought
+vendaient|vendre|imperfect, ils form: used to sell
+visitée|visiter|past participle (f): visited
+voulons|vouloir|nous form: want
+écrivait|écrire|imperfect, il form: used to write
+étions|être|imperfect, nous form: were
+=CONJ
+arranger|j'arrange|tu arranges|il arrange|nous arrangeons|vous arrangez|ils arrangent
+distinguer|je distingue|tu distingues|il distingue|nous distinguons|vous distinguez|ils distinguent
+débrouiller|je me débrouille|tu te débrouilles|il se débrouille|nous nous débrouillons|vous vous débrouillez|ils se débrouillent
+dîner|je dîne|tu dînes|il dîne|nous dînons|vous dînez|ils dînent
+embrouiller|j'embrouille|tu embrouilles|il embrouille|nous embrouillons|vous embrouillez|ils embrouillent
+emmêler|j'emmêle|tu emmêles|il emmêle|nous emmêlons|vous emmêlez|ils emmêlent
+fatiguer|je fatigue|tu fatigues|il fatigue|nous fatiguons|vous fatiguez|ils fatiguent
+lâcher|je lâche|tu lâches|il lâche|nous lâchons|vous lâchez|ils lâchent
+poser|je pose|tu poses|il pose|nous posons|vous posez|ils posent
+profiter|je profite|tu profites|il profite|nous profitons|vous profitez|ils profitent
+pêcher|je pêche|tu pêches|il pêche|nous pêchons|vous pêchez|ils pêchent
+vendre|je vends|tu vends|il vend|nous vendons|vous vendez|ils vendent
+visiter|je visite|tu visites|il visite|nous visitons|vous visitez|ils visitent

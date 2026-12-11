@@ -1,0 +1,176 @@
+# Episode 12 additions (same format as lex_e07.txt)
+=LEMMAS
+accompagner|v||to go with, to accompany; je vous accompagne = I'll go with you|ah-koh(n)-pah-NYAY|conj=accompagner
+affaire|n|f|matter; (plural) things, belongings, business; occupe-toi de tes affaires = mind your own business; un rendez-vous d'affaires = a business meeting|ah-FER|pl=affaires
+affichage|n|m|posting (of notices); un tableau d'affichage = a notice board|ah-fee-SHAHZH|
+affreux|adj||awful, horrible, hideous|ah-FRUH|f=affreuse; pl=affreux; fpl=affreuses
+aider|v||to help|ay-DAY|conj=aider
+aimable|adj||kind, nice; vous êtes bien aimable = that's very kind of you|ay-MAH-bluh|pl=aimables
+allô|intj||hello (on the phone only)|ah-LOH|
+amusement|n|m|amusement; avec amusement = with amusement|ah-müz-MAH(N)|
+anglais|adj||English; un Anglais = an Englishman; l'anglais = English (language)|ah(n)-GLEH|f=anglaise; pl=anglais
+après-midi|n|m|afternoon; tous les après-midi = every afternoon|ah-preh-mee-DEE|pl=après-midi
+arcade|n|f|arch; les arcades = the arcade (covered walkway with arches)|ar-KAD|pl=arcades
+aspirine|n|f|aspirin|ah-spee-REEN|
+assiette|n|f|plate|ah-SYET|pl=assiettes
+attraper|v||to catch: a ball, a cold (un rhume), sunburn (un coup de soleil)|ah-trah-PAY|conj=attraper
+autrement|adv||otherwise, differently; je n'ai pas pu faire autrement = I had no choice|oh-truh-MAH(N)|
+avenue|n|f|avenue|ahv-NÜ|pl=avenues
+bisou|n|m|kiss (casual); bisous ! = love, xx (end of a call or note)|bee-ZOO|pl=bisous
+bord|n|m|edge; un tableau de bord = a dashboard; au bord de la mer = at the seaside|BOR|
+boulevard|n|m|boulevard|bool-VAR|pl=boulevards
+brighton|name||Brighton (seaside town in England)|bree-TON|
+brouillard|n|m|fog; il y a du brouillard = it's foggy|broo-YAR|
+bruce|name||Bruce (Ghislaine's English boyfriend)|BRÜS|
+brume|n|f|mist, haze|BRÜM|
+changer|v||to change; se changer = to get changed; va te changer ! = go and change!|shah(n)-ZHAY|conj=changer
+collant|adj||tight, clinging (clothes); un collant = (a pair of) tights|koh-LAH(N)|f=collante; pl=collants
+cou|n|m|neck; j'ai mal au cou = my neck hurts|KOO|pl=cous
+couloir|n|m|corridor, hallway|kool-WAR|pl=couloirs
+coup|n|m|blow, hit; un coup de soleil = sunburn; un coup de téléphone = a phone call|KOO|pl=coups
+courrier|n|m|post, mail; il y a du courrier = there's some post|koo-RYAY|
+cours|n|m|class, lesson, course; une salle de cours = a lecture room|KOOR|pl=cours
+couvert|adj||covered; le ciel est couvert = the sky is overcast|koo-VER|f=couverte; pl=couverts
+demi|adj||half; dix heures et demie = half past ten; une demi-heure = half an hour|duh-MEE|f=demie
+diriger|v||to direct; se diriger vers = to head for|dee-ree-ZHAY|conj=diriger
+découvrir|v||to discover|day-koo-VREER|conj=découvrir
+embrasser|v||to kiss, to hug; je t'embrasse = love (end of a letter or call)|ah(n)-brah-SAY|conj=embrasser
+england|name||England (in English; French: l'Angleterre)|
+explorateur|n|m|explorer|ek-sploh-rah-TUHR|f=exploratrice; pl=explorateurs
+exploration|n|f|exploration|ek-sploh-rah-SYOH(N)|pl=explorations
+facture|n|f|bill, invoice|fak-TÜR|pl=factures
+flèche|n|f|arrow|FLESH|pl=flèches
+franc|n|m|franc (old French money, before the euro)|FRAH(N)|pl=francs
+gazon|n|m|lawn, grass|gah-ZOH(N)|
+ghislaine|name||Ghislaine (Mireille's friend, in England)|gee-LEN|
+gorge|n|f|throat; j'ai mal à la gorge = I have a sore throat|GORZH|pl=gorges
+groupe|n|m|group|GROOP|pl=groupes
+guide|n|m|guide; suivez le guide ! = follow the guide!|GEED|pl=guides
+général-leclerc|name||Général-Leclerc (avenue du Général-Leclerc, a Paris avenue)|zhay-nay-ral-luh-KLER|
+h|n|m|h (short for heure): 10 h 40 = 10:40|ASH|
+huile|n|f|oil; l'huile solaire = suntan oil|WEEL|pl=huiles
+hé|intj||hey!|AY|
+incompréhensible|adj||incomprehensible, impossible to understand|a(n)-koh(n)-pray-ah(n)-SEE-bluh|pl=incompréhensibles
+ingres|name||Ingres (French painter, 1780–1867)|A(N)-gruh|
+instant|n|m|instant, moment; au même instant = at the same moment|a(n)-STAH(N)|pl=instants
+jean|n|m|jeans (also des jeans); un jean = a pair of jeans|DJEEN|pl=jeans
+joconde|name||la Joconde = the Mona Lisa|zhoh-KOH(N)D|
+joueur|n|m|player; un joueur de rugby = a rugby player|zhoo-UHR|f=joueuse; pl=joueurs
+lettre|n|f|letter|LET-ruh|pl=lettres
+magnifique|adj||magnificent, wonderful|mah-nyee-FEEK|pl=magnifiques
+manif|n|f|demo (casual for manifestation)|mah-NEEF|pl=manifs
+manifestant|n|m|demonstrator, protester|mah-nee-fes-TAH(N)|f=manifestante; pl=manifestants
+manifestation|n|f|demonstration, protest march|mah-nee-fes-tah-SYOH(N)|pl=manifestations
+mettre|v||to put, to put on; mets-toi de l'huile solaire = put some suntan oil on|MET-ruh|conj=mettre
+midi|n|m|midday, noon; à midi = at noon|mee-DEE|
+monstre|n|m|monster|MOH(N)-struh|pl=monstres
+monter|v||to go up, to climb; monter l'escalier = to go upstairs|moh(n)-TAY|conj=monter
+mot|n|m|word|MOH|pl=mots
+nom|n|m|name; noun; un nom de garçon = a boy's name|NOH(N)|pl=noms
+normalement|adv||normally, usually|nor-mahl-MAH(N)|
+nuit|n|f|night; bonne nuit = good night|NWEE|pl=nuits
+occuper|v||to occupy; s'occuper de = to take care of, to deal with|oh-kü-PAY|conj=occuper
+panthéon|name||the Panthéon (domed monument in the Latin Quarter)|pah(n)-tay-OH(N)|
+passant|n|m|passer-by|pah-SAH(N)|f=passante; pl=passants
+pendant|prep||during; pendant que = while|pah(n)-DAH(N)|
+photographe|n|m|photographer|foh-toh-GRAF|pl=photographes
+postal|adj||postal; une carte postale = a postcard|poh-STAL|f=postale; fpl=postales; pl=postaux
+primaire|adj||primary; l'école primaire = primary school|pree-MER|pl=primaires
+prier|v||to pray; je vous en prie = you're welcome / please do|pree-YAY|conj=prier
+prospectus|n|m|leaflet, flyer|proh-spek-TÜS|pl=prospectus
+provision|n|f|supply; les provisions = groceries; un sac à provisions = a shopping bag|proh-vee-ZYOH(N)|pl=provisions
+reconnaître|v||to recognise|ruh-koh-NEH-truh|conj=reconnaître
+remercier|v||to thank|ruh-mer-SYAY|conj=remercier
+rendre|v||to give back; rendre un sourire = to smile back; rends-moi… = give me back…|RAH(N)-druh|conj=rendre
+rentrer|v||to come back (home), to go home|rah(n)-TRAY|conj=rentrer
+retard|n|m|delay; être en retard = to be late|ruh-TAR|
+rhume|n|m|cold (illness); attraper un rhume = to catch a cold|RÜM|pl=rhumes
+rue|n|f|street|RÜ|pl=rues
+ruiner|v||to ruin; se ruiner en = to spend a fortune on|rwee-NAY|conj=ruiner
+sac|n|m|bag; un sac à main = a handbag; un sac à dos = a backpack|SAK|pl=sacs
+saint-michel|name||Saint-Michel (boulevard Saint-Michel, the "Boul' Mich'")|sa(n)-mee-SHEL|
+saint-sulpice|name||Saint-Sulpice (church and square in Paris)|sa(n)-sül-PEES|
+silhouette|n|f|figure, silhouette|see-LWET|pl=silhouettes
+solaire|adj||solar, sun; l'huile solaire = suntan oil|soh-LER|pl=solaires
+soufflot|name||Soufflot (rue Soufflot, leading to the Panthéon)|soo-FLOH|
+sourire|v||to smile; (noun) un sourire = a smile|soo-REER|conj=sourire
+sûrement|adv||surely, certainly|sür-MAH(N)|
+tableau|n|m|painting; board; un tableau noir = a blackboard|tah-BLOH|pl=tableaux
+tranquille|adj||quiet, calm; laisse-moi tranquille ! = leave me alone!|trah(n)-KEEL|pl=tranquilles
+traverser|v||to cross, to go through|trah-ver-SAY|conj=traverser
+téléphone|n|m|telephone|tay-lay-FON|pl=téléphones
+vingt-trois|num||twenty-three|va(n)t-TRWAH|
+école|n|f|school|ay-KOL|pl=écoles
+écrire|v||to write|ay-KREER|conj=écrire
+énerver|v||to annoy; s'énerver = to get worked up|ay-ner-VAY|conj=énerver
+étage|n|m|floor, storey; au quatrième étage = on the fourth floor|ay-TAHZH|pl=étages
+état|n|m|state, condition; en mauvais état = in bad condition|ay-TAH|
+=FORMS
+accompagne|accompagner|il/elle form: goes with
+aide|aider|il/elle form: helps
+appellent|appeler|ils form: call (note the double l)
+appelons|appeler|nous form: call (single l)
+attrape|attraper|je/il form: catch(es)
+attrapé|attraper|past participle: il a attrapé un rhume = he caught a cold
+avais|avoir|imperfect, je form: j'avais = I had
+comprend|comprendre|il/elle form: understands
+crient|crier|ils form: shout
+cries|crier|tu form: you shout
+dirigent|diriger|ils form: se dirigent vers = head for
+disent|dire|ils form: say
+disons|dire|nous form: let's say
+découvre|découvrir|il/elle form: discovers
+embrasse|embrasser|je form: je t'embrasse = love (end of a letter or call)
+explore|explorer|il/elle form: explores
+lèves|lever|tu form: tu te lèves ? = are you getting up?
+mets|mettre|tu form / command: mets-toi = put on (yourself)
+occupe|occuper|il/elle form; command: occupe-toi de… = take care of…
+occupent|occuper|ils form: s'occupent de = take care of
+occupes|occuper|tu form: tu t'occupes de = you take care of
+pensez|penser|vous form: think
+prennent|prendre|ils form: take
+pu|pouvoir|past participle: je n'ai pas pu = I couldn't
+reconnaissez|reconnaître|vous form: recognise
+remercie|remercier|il/elle form: thanks
+rend|rendre|il/elle form: gives back; lui rend son sourire = smiles back at him
+rendez|rendre|vous form / command: rendez-moi… = give me back…
+rendez-les|rendre|command: give them back
+rends|rendre|je/tu form; command: rends-moi = give me back
+rends-les|rendre|command: give them back
+rentre|rentrer|il/elle form: comes home; command: rentre ! = go home!
+prie|prier|je form: je vous en prie = you're welcome
+reviens|revenir|je/tu form: come back
+ruine|ruiner|je form: je me ruine en = I spend a fortune on
+sors|sortir|je/tu form: je sors = I go out
+sortant|sortir|present participle: en sortant = while going out
+sortent|sortir|ils form: go out
+sortez|sortir|vous form: go out
+souriez|sourire|vous form / command: smile!
+souris|sourire|je/tu form: smile (also: une souris = a mouse)
+sourit|sourire|il/elle form: smiles
+suit|suivre|il/elle form: follows
+suivez|suivre|vous form / command: follow!
+traverse|traverser|il/elle form: crosses
+écris|écrire|je/tu form: write
+énerves|énerver|tu form: tu t'énerves = you're getting worked up
+=CONJ
+accompagner|j'accompagne|tu accompagnes|il accompagne|nous accompagnons|vous accompagnez|ils accompagnent
+aider|j'aide|tu aides|il aide|nous aidons|vous aidez|ils aident
+attraper|j'attrape|tu attrapes|il attrape|nous attrapons|vous attrapez|ils attrapent
+changer|je change|tu changes|il change|nous changeons|vous changez|ils changent
+diriger|je dirige|tu diriges|il dirige|nous dirigeons|vous dirigez|ils dirigent
+découvrir|je découvre|tu découvres|il découvre|nous découvrons|vous découvrez|ils découvrent
+embrasser|j'embrasse|tu embrasses|il embrasse|nous embrassons|vous embrassez|ils embrassent
+mettre|je mets|tu mets|il met|nous mettons|vous mettez|ils mettent
+monter|je monte|tu montes|il monte|nous montons|vous montez|ils montent
+occuper|je m'occupe|tu t'occupes|il s'occupe|nous nous occupons|vous vous occupez|ils s'occupent
+prier|je prie|tu pries|il prie|nous prions|vous priez|ils prient
+reconnaître|je reconnais|tu reconnais|il reconnaît|nous reconnaissons|vous reconnaissez|ils reconnaissent
+remercier|je remercie|tu remercies|il remercie|nous remercions|vous remerciez|ils remercient
+rendre|je rends|tu rends|il rend|nous rendons|vous rendez|ils rendent
+rentrer|je rentre|tu rentres|il rentre|nous rentrons|vous rentrez|ils rentrent
+ruiner|je me ruine|tu te ruines|il se ruine|nous nous ruinons|vous vous ruinez|ils se ruinent
+sourire|je souris|tu souris|il sourit|nous sourions|vous souriez|ils sourient
+traverser|je traverse|tu traverses|il traverse|nous traversons|vous traversez|ils traversent
+écrire|j'écris|tu écris|il écrit|nous écrivons|vous écrivez|ils écrivent
+énerver|je m'énerve|tu t'énerves|il s'énerve|nous nous énervons|vous vous énervez|ils s'énervent

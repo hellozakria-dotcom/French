@@ -1,0 +1,331 @@
+@animal
+Le chien est un animal fidèle. | The dog is a loyal animal.
+! **-al → -aux** in the plural: *un animal, des animaux*.
+@année
+Bonne année ! | Happy New Year!
+L'année dernière, j'étais à Riga. | Last year I was in Riga.
+! **an** counts (*trois ans*); **année** stresses the length or content (*toute l'année*, *une bonne année*).
+@astrophysique
+Elle veut faire de l'astrophysique. | She wants to do astrophysics.
+@autobus
+J'attends l'autobus. | I'm waiting for the bus.
+@avance
+Je suis arrivé en avance. | I arrived early.
+@avancer
+La queue n'avance pas ! | The queue isn't moving!
+Ma montre avance. | My watch is fast.
+@avenir
+L'informatique, c'est un métier d'avenir. | Computing is a job with a future.
+Tu penses à ton avenir ? | Are you thinking about your future?
+@avocat
+Il veut devenir avocat. | He wants to become a lawyer.
+@beurre
+Du pain et du beurre. | Bread and butter.
+! **faire son beurre** = to make a lot of money (casual).
+@biologie
+J'ai un examen de biologie. | I have a biology exam.
+@blague
+Sans blague ! | No kidding!
+Il raconte toujours des blagues. | He's always telling jokes.
+@bof
+— Tu aimes ce film ? — Bof… | — Do you like this film? — Meh…
+@bol
+Un bol de café. | A bowl of coffee.
+Ras le bol ! | I've had enough!
+@bout
+J'habite au bout de la rue. | I live at the end of the street.
+Va au bout de la queue. | Go to the end of the queue.
+@briquet
+Tu as un briquet ? | Have you got a lighter?
+@bureau
+Mon père est au bureau. | My father is at the office.
+Le bureau de poste ferme à 18 heures. | The post office closes at 6 pm.
+@café
+On prend un café ? | Shall we have a coffee?
+On se retrouve au café. | Let's meet at the café.
+@cas
+En tout cas, je viens. | Anyway, I'm coming.
+Dans ce cas, d'accord. | In that case, OK.
+@cerveau
+Elle est très intelligente, c'est un cerveau. | She's very clever, she's a real brain.
+@chapeau
+Il porte un chapeau noir. | He's wearing a black hat.
+@chemin
+C'est le bon chemin ? | Is this the right way?
+Tous les chemins mènent à Rome. | All roads lead to Rome.
+@chemise
+Il porte une chemise blanche. | He's wearing a white shirt.
+! **une chemise** (man's shirt) — **un chemisier** (woman's blouse). Gender is the opposite of what you'd guess!
+@chemisier
+Elle porte un chemisier bleu. | She's wearing a blue blouse.
+@cheval
+Il monte à cheval. | He rides horses.
+@château
+Les châteaux de la Loire. | The castles of the Loire.
+@cinéaste
+C'est un grand cinéaste français. | He's a great French film-maker.
+@commercial
+Il travaille dans un centre commercial. | He works in a shopping centre.
+@connu
+C'est un acteur très connu. | He's a very famous actor.
+@copain
+C'est mon copain Karim. | This is my friend Karim.
+Elle est avec ses copines. | She's with her friends.
+! **mon copain / ma copine** can also mean boyfriend / girlfriend — context decides.
+@crime
+Le crime ne paie pas. | Crime doesn't pay.
+@dangereux
+C'est dangereux de traverser ici. | It's dangerous to cross here.
+@demi-heure
+J'arrive dans une demi-heure. | I'll be there in half an hour.
+@dernier
+La semaine dernière, il a plu. | Last week it rained.
+C'est la dernière fois ! | It's the last time!
+! After a time word **dernier** = last (just past): *l'an dernier*. Before a noun = last (final): *le dernier métro*.
+@dizaine
+Il y a une dizaine de personnes. | There are about ten people.
+@docteur
+Il faut appeler le docteur. | We need to call the doctor.
+@draguer
+Il essaie de draguer toutes les filles. | He tries to chat up every girl.
+@dragueur
+Quel dragueur ! | What a flirt!
+@défendre
+Ne le défends pas ! | Don't defend him!
+@déjeuner
+On déjeune à midi. | We have lunch at noon.
+Le petit déjeuner est prêt. | Breakfast is ready.
+@engager
+Il ne sait pas comment engager la conversation. | He doesn't know how to start a conversation.
+@entrer
+Entrez, s'il vous plaît. | Come in, please.
+Elle entre dans la salle. | She goes into the room.
+! **entrer dans** + place. Past with *être*: *elle est entrée*.
+@envie
+J'ai envie d'un café. | I feel like a coffee.
+Tu as envie de sortir ? | Do you feel like going out?
+@escalier
+Il tombe dans l'escalier. | He falls on the stairs.
+@escrime
+Elle fait de l'escrime. | She does fencing.
+@fac
+Je vais à la fac. | I'm going to uni.
+@faculté
+Il étudie à la faculté de médecine. | He studies at the medical school.
+@feu
+Vous avez du feu ? | Have you got a light?
+Attends le feu vert. | Wait for the green light.
+Au feu ! | Fire!
+@file
+Il y a une longue file d'attente. | There's a long queue.
+@fixé
+Je ne suis pas encore fixé. | I haven't made up my mind yet.
+@formidable
+C'est formidable ! | That's terrific!
+@former
+Les étudiants forment une file. | The students form a line.
+@fou
+C'est fou ! | It's crazy!
+Tu es fou ? | Are you mad?
+! Feminine **folle**: *une idée folle*.
+@foulard
+Elle porte un foulard sur la tête. | She wears a scarf on her head.
+@fumer
+Je ne fume pas. | I don't smoke.
+Interdit de fumer. | No smoking.
+@fumée
+Il y a de la fumée. | There's smoke.
+@genre
+Ce n'est pas mon genre. | It's not my type.
+Quel genre de musique tu aimes ? | What kind of music do you like?
+@haut
+Le mur est très haut. | The wall is very high.
+@horreur
+J'ai horreur du froid. | I can't stand the cold.
+@horrible
+Quel temps horrible ! | What horrible weather!
+@hésiter
+N'hésitez pas à me demander. | Don't hesitate to ask me.
+J'hésite entre les deux. | I'm torn between the two.
+@identifier
+Je n'arrive pas à l'identifier. | I can't identify it.
+@imaginer
+Imagine une maison au bord de la mer. | Imagine a house by the sea.
+Il s'imagine qu'il est beau. | He thinks he's good-looking.
+@imper
+Prends ton imper, il pleut. | Take your raincoat, it's raining.
+@impossible
+C'est impossible ! | It's impossible!
+@informatique
+Je fais des études d'informatique. | I'm studying computer science.
+Il travaille dans l'informatique. | He works in IT.
+@inoffensif
+Ce chien est inoffensif. | This dog is harmless.
+@inscrire
+Je me suis inscrit à un cours de français. | I signed up for a French class.
+@juge
+Le juge écoute l'avocat. | The judge listens to the lawyer.
+@juste
+J'habite juste en face. | I live right opposite.
+C'est juste ! | That's right / fair!
+Tu as quel âge, au juste ? | How old are you, exactly?
+@langue
+Tu parles combien de langues ? | How many languages do you speak?
+@laquelle
+— Je veux une de ces robes. — Laquelle ? | — I want one of these dresses. — Which one?
+! **lequel** (m), **laquelle** (f), **lesquels / lesquelles** (pl) = which one(s).
+@libération
+La libération de Paris. | The liberation of Paris.
+@longtemps
+Ça fait longtemps ! | Long time no see!
+Tu attends depuis longtemps ? | Have you been waiting long?
+@magistrat
+Son père est magistrat. | Her father is a magistrate.
+@marcher
+J'aime marcher dans Paris. | I love walking around Paris.
+Mon téléphone ne marche pas. | My phone doesn't work.
+Ça marche ! | Deal! / OK!
+! **marcher** = to walk *and* to work (for machines, plans, tricks).
+@matheux
+C'est un vrai matheux. | He's a real maths whiz.
+@matinée
+Bonne matinée ! | Have a good morning!
+@maîtrise
+Elle prépare une maîtrise. | She's preparing a master's.
+@mec
+C'est un mec sympa. | He's a nice guy.
+! Slang — fine with friends, not in formal speech.
+@mener
+Ce chemin mène au village. | This path leads to the village.
+@ministère
+Elle travaille au ministère de la Santé. | She works at the Ministry of Health.
+@mode
+C'est à la mode. | It's in fashion.
+Elle travaille dans la mode. | She works in fashion.
+! **la mode** = fashion; **le mode** = mode, way (*le mode d'emploi* = instructions).
+@mouvement
+Un mouvement de libération. | A liberation movement.
+@médecin
+Je vais chez le médecin. | I'm going to the doctor's.
+@médecine
+Elle fait médecine. | She's studying medicine.
+@nana
+Les nanas et les fils à papa. | The girls and the rich kids.
+! Slang for "girl" — very casual.
+@neuf
+Il a une voiture neuve. | He has a brand-new car.
+Quoi de neuf ? | What's new?
+! **neuf** = brand new (just made); **nouveau** = new (different, latest). Also **neuf** = nine!
+@orange
+Le feu est orange. | The light is amber.
+@ordinateur
+Mon ordinateur est lent. | My computer is slow.
+@oriental
+L'Europe orientale. | Eastern Europe.
+@pantalon
+Il porte un pantalon gris. | He's wearing grey trousers.
+! **un pantalon** is singular in French (English: trousers, plural).
+@papier
+Tu as un bout de papier ? | Have you got a scrap of paper?
+Vos papiers, s'il vous plaît. | Your documents, please.
+@parti
+Allez, c'est parti ! | Right, off we go!
+@patient
+Le docteur examine un patient. | The doctor examines a patient.
+@placer
+Placez-vous ici. | Stand here.
+@plan
+Tu as un plan de Paris ? | Have you got a map of Paris?
+J'ai un plan ! | I have a plan!
+@plateau
+Elle porte un plateau. | She's carrying a tray.
+@plein
+Il y a plein de monde. | There are loads of people.
+Le verre est plein. | The glass is full.
+@plusieurs
+J'ai plusieurs amis à Paris. | I have several friends in Paris.
+@pont
+On traverse le pont. | We cross the bridge.
+@prison
+Il est en prison. | He's in prison.
+@prochain
+À la semaine prochaine ! | See you next week!
+Le prochain train part à 10 h. | The next train leaves at 10.
+@psy
+Elle va chez le psy. | She goes to the shrink.
+@psychanalyse
+Il s'intéresse à la psychanalyse. | He's interested in psychoanalysis.
+@psychologie
+Elle étudie la psychologie. | She studies psychology.
+@puant
+Il est puant, ce type ! | That guy is obnoxious!
+@puce
+Bonne nuit, ma puce. | Good night, sweetie.
+@puer
+Ça pue ! | It stinks!
+@queue
+On fait la queue. | We're queuing.
+Le chien remue la queue. | The dog wags its tail.
+@raison
+Tu as raison. | You're right.
+Pour quelle raison ? | For what reason?
+! **avoir raison** = to be right; **avoir tort** = to be wrong. Never *être* raison!
+@recevoir
+J'ai reçu ta lettre. | I got your letter.
+! Irregular: *je reçois, nous recevons, ils reçoivent*; past participle **reçu**.
+@rencontrer
+J'ai rencontré un ami. | I met a friend.
+Ils se sont rencontrés à la fac. | They met at university.
+@resquiller
+Il ne faut pas resquiller ! | You mustn't jump the queue!
+@riche
+Il veut devenir riche. | He wants to get rich.
+@rose
+Elle porte une chemise rose. | She's wearing a pink shirt.
+@russe
+Tu parles russe ? | Do you speak Russian?
+! **russe** = Russian; **rousse** = red-haired (f). Say them carefully: *ü* vs *oo*.
+@sauver
+Je me sauve, à demain ! | I'm off, see you tomorrow!
+Il a sauvé un enfant. | He saved a child.
+@semaine
+Trois fois par semaine. | Three times a week.
+@situation
+Il examine la situation. | He studies the situation.
+@sociologie
+Il fait de la sociologie. | He's studying sociology.
+@souvenir
+Tu te souviens de moi ? | Do you remember me?
+Je ne me souviens pas. | I don't remember.
+J'ai acheté un souvenir. | I bought a souvenir.
+! **se souvenir de** + thing/person; conjugates like *venir*: *je me souviens*.
+@spécialiser
+Elle veut se spécialiser en informatique. | She wants to specialise in computing.
+@superbe
+Il fait un temps superbe. | The weather's gorgeous.
+@système
+Il a un système pour tout. | He has a system for everything.
+@tendre
+Il me tend la main. | He holds out his hand to me.
+@truc
+C'est quoi, ce truc ? | What's this thing?
+J'ai un truc pour ça. | I have a trick for that.
+! **truc** = "thing" when you don't know or care about the word. Very common in speech.
+@tuer
+Ça me tue ! | It drives me crazy!
+@type
+C'est un type bizarre. | He's a strange guy.
+@université
+Je suis à l'université. | I'm at university.
+@veste
+Mets ta veste. | Put your jacket on.
+@verre
+Un verre d'eau, s'il vous plaît. | A glass of water, please.
+On prend un verre ? | Shall we have a drink?
+@violet
+Une robe violette. | A purple dress.
+@église
+L'église est fermée. | The church is closed.
+@étonner
+Ça m'étonne ! | That surprises me!
+Je suis étonné. | I'm surprised.

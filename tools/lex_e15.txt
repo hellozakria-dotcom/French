@@ -1,0 +1,149 @@
+# Episode 15 additions (same format as lex_e07.txt)
+=LEMMAS
+accepter|v||to accept|ak-sep-TAY|conj=accepter
+agence|n|f|agency; une agence de voyages = a travel agency|ah-ZHAH(N)S|pl=agences
+anniversaire|n|m|birthday; anniversary; bon anniversaire ! = happy birthday!|ah-nee-ver-SER|pl=anniversaires
+août|n|m|August|OOT|
+aujourd'hui|adv||today|oh-zhoor-DWEE|
+avion|n|m|plane; par avion = by airmail|ah-VYOH(N)|pl=avions
+baptiser|v||to baptise, to christen|bah-tee-ZAY|conj=baptiser
+baptême|n|m|baptism, christening|bah-TEM|
+beaubourg|name||Beaubourg (the Pompidou Centre area)|boh-BOOR|
+bibliothèque|n|f|library; bookcase|bee-blee-oh-TEK|pl=bibliothèques
+billet|n|m|banknote; ticket|bee-YEH|pl=billets
+bizarre|adj||strange, odd|bee-ZAR|pl=bizarres
+boucle|n|f|curl; une boucle d'oreille = an earring|BOO-kluh|pl=boucles
+bourgeon|n|m|bud (on a tree)|boor-ZHOH(N)|pl=bourgeons
+bus|n|m|bus|BÜS|pl=bus
+cabine|n|f|cabin, booth; une cabine téléphonique = a phone box|kah-BEEN|pl=cabines
+catholique|adj||Catholic|kah-toh-LEEK|pl=catholiques
+centaine|n|f|about a hundred|sah(n)-TEN|pl=centaines
+cerise|n|f|cherry|suh-REEZ|pl=cerises
+champs-élysées|name||the Champs-Élysées (famous Paris avenue)|shah(n)-zay-lee-ZAY|
+chasse|n|f|hunting; aller à la chasse = to go hunting|SHAS|
+chirurgie|n|f|surgery|shee-rür-ZHEE|
+chirurgien|n|m|surgeon|shee-rür-ZHYA(N)|pl=chirurgiens
+cinquième|adj||fifth|sa(n)-KYEM|
+compter|v||to count; compter + infinitive = to plan to|koh(n)-TAY|conj=compter
+contre|prep||against|KOH(N)-truh|
+convenable|adj||decent, suitable, proper|koh(n)v-NAH-bluh|pl=convenables
+coïncidence|n|f|coincidence|koh-a(n)-see-DAH(N)S|pl=coïncidences
+dimanche|n|m|Sunday|dee-MAH(N)SH|
+dollar|n|m|dollar|doh-LAR|pl=dollars
+douzaine|n|f|dozen|doo-ZEN|pl=douzaines
+décembre|n|m|December|day-SAH(N)-bruh|
+départ|n|m|departure; le café du Départ = a café name|day-PAR|
+dépenser|v||to spend (money)|day-pah(n)-SAY|conj=dépenser
+emmener|v||to take (someone) away, to take along|ah(n)m-NAY|conj=emmener
+enfance|n|f|childhood; une amie d'enfance = a childhood friend|ah(n)-FAH(N)S|
+ensemble|adv||together|ah(n)-SAH(N)-bluh|
+exceptionnel|adj||exceptional|ek-sep-syoh-NEL|f=exceptionnelle; pl=exceptionnels
+foin|n|m|hay; faire les foins = to make hay|FWA(N)|pl=foins
+février|n|m|February|fay-vree-YAY|
+fête|n|f|celebration, holiday, party; la fête des morts = All Souls' Day|FET|pl=fêtes
+grenelle|name||Grenelle (quai de Grenelle, by the Seine)|gruh-NEL|
+halles|name||les Halles (central Paris district, old market)|AL|
+indépendant|adj||independent|a(n)-day-pah(n)-DAH(N)|f=indépendante; pl=indépendants
+intention|n|f|intention; avoir l'intention de = to intend to|a(n)-tah(n)-SYOH(N)|
+intéresser|v||to interest; ça ne vous intéresse pas ? = aren't you interested?|a(n)-tay-reh-SAY|conj=intéresser
+invalides|name||les Invalides (monument with Napoleon's tomb)|a(n)-vah-LEED|
+italien|adj||Italian|ee-tah-LYA(N)|f=italienne; pl=italiens
+jacques|name||Jacques (Madame Jacques Courtois = Mrs Jacques Courtois)|ZHAK|
+janvier|n|m|January|zhah(n)-VYAY|
+japonais|adj||Japanese|zhah-poh-NEH|f=japonaise; pl=japonais
+justement|adv||actually, as it happens; exactly|zhüs-tuh-MAH(N)|
+karaté|n|m|karate|kah-rah-TAY|
+marraine|n|f|godmother|mah-REN|pl=marraines
+meilleur|adj||better; le meilleur = the best; ma meilleure amie = my best friend|meh-YUHR|f=meilleure; pl=meilleurs
+mien|pron||le mien / la mienne = mine|MYA(N)|f=mienne
+mille|num||thousand|MEEL|
+millier|n|m|about a thousand|mee-LYAY|pl=milliers
+minable|adj||shabby, pathetic|mee-NAH-bluh|pl=minables
+moissonner|v||to harvest (grain)|mwah-soh-NAY|conj=moissonner
+montmartre|name||Montmartre (hill in north Paris)|moh(n)-MAR-truh|
+montparnasse|name||Montparnasse (district; la tour Montparnasse)|moh(n)-par-NAS|
+musée|n|m|museum|mü-ZAY|pl=musées
+mystère|n|m|mystery; mystère et boule de gomme ! = it's a mystery!|mee-STER|
+ni|conj||nor; ni… ni… = neither… nor…|NEE|
+novembre|n|m|November|noh-VAH(N)-bruh|
+naître|v||to be born; je suis né = I was born|NEH-truh|conj=naître
+octobre|n|m|October|ok-TOH-bruh|
+odéon|name||the Odéon (theatre and square in the Latin Quarter)|oh-day-OH(N)|
+oiseau|n|m|bird|wah-ZOH|pl=oiseaux
+opéra|n|m|opera; l'Opéra = the Paris Opera house|oh-pay-RAH|
+orsay|name||Orsay (le musée d'Orsay, art museum)|or-SAY|
+parrain|n|m|godfather|pah-RA(N)|pl=parrains
+pièce|n|f|coin; room; play|PYES|pl=pièces
+premier|adj||first|pruh-MYAY|f=première; pl=premiers; fpl=premières
+pressé|adj||in a hurry|preh-SAY|f=pressée; pl=pressés
+profession|n|f|profession|proh-feh-SYOH(N)|pl=professions
+protestant|adj||Protestant|proh-tes-TAH(N)|f=protestante; pl=protestants
+quai|n|m|quay, riverbank road; platform (station)|KAY|pl=quais
+quinzaine|n|f|about fifteen; une quinzaine de jours = two weeks|ka(n)-ZEN|
+recommencer|v||to start again|ruh-koh-mah(n)-SAY|conj=recommencer
+rentrée|n|f|back to school/work (early September)|rah(n)-TRAY|
+sacré|adj||sacred; (casual, before a noun) one heck of a: une sacrée coïncidence|sah-KRAY|f=sacrée; pl=sacrés
+science|n|f|science|SYAH(N)S|pl=sciences
+sembler|v||to seem; il semble chercher = he seems to be looking for|sah(n)-BLAY|conj=sembler
+sept|num||seven|SET|
+septembre|n|m|September|sep-TAH(N)-bruh|
+servir|v||to serve; ça peut servir = it can come in handy|ser-VEER|conj=servir
+spécialisé|adj||specialised|spay-syah-lee-ZAY|f=spécialisée; pl=spécialisés
+tard|adv||late; plus tard = later|TAR|
+taxi|n|m|taxi|tak-SEE|pl=taxis
+temple|n|m|temple; Protestant church|TAH(N)-pluh|pl=temples
+totem|name||Totem (la tour Totem, a tower block by the Seine)|toh-TEM|
+téléphonique|adj||telephone; une cabine téléphonique = a phone box|tay-lay-foh-NEEK|pl=téléphoniques
+vendange|n|f|grape harvest; faire les vendanges = to pick the grapes|vah(n)-DAH(N)ZH|pl=vendanges
+vendredi|n|m|Friday|vah(n)-druh-DEE|
+voyage|n|m|trip, journey; une agence de voyages = a travel agency|vwah-YAHZH|pl=voyages
+île|n|f|island; l'île Saint-Louis = an island in the Seine|EEL|pl=îles
+=FORMS
+moissonne|moissonner|on form: on moissonne = the harvest is gathered
+recommence|recommencer|il/elle form: starts again
+accepte|accepter|il/elle form: accepts
+amies|ami|feminine plural: (girl)friends
+aujourd|aujourd'hui|aujourd'hui = today
+c|ce|c' = ce before a vowel: c'est = it is
+cherchait|chercher|imperfect, il/elle form: was looking for
+cherchez|chercher|vous form: are looking for
+compte|compter|je/il form: je compte + infinitive = I plan to
+comptes|compter|tu form: qu'est-ce que tu comptes faire ? = what do you plan to do?
+connaissez|connaître|vous form: know
+descendant|descendre|en descendant = going down
+descendez|descendre|vous form: descendre dans un hôtel = to stay at a hotel
+devez|devoir|vous form: vous devez être riche = you must be rich
+donnaient|donner|imperfect, ils form: used to give
+donnent|donner|ils form: give
+dépense|dépenser|il/elle form: spends
+dépenses|dépenser|tu form: spend
+emmène|emmener|il/elle form: takes (away)
+entends|entendre|je form: I hear
+habitent|habiter|ils form: live
+intéresse|intéresser|il/elle form: interests
+l|le|l' = le / la before a vowel
+montant|monter|en montant = going up
+né|naître|past participle: il est né = he was born
+passent|passer|ils form: les gens qui passent = the people going by
+semble|sembler|il/elle form: seems
+sert|servir|il/elle form: ça sert = it's useful
+verra|voir|future, on form: on verra = we'll see
+veulent|vouloir|ils form: want
+vivez|vivre|vous form: live; de quoi vivez-vous ? = what do you live on?
+voudrais|vouloir|conditional, je form: je voudrais = I'd like
+voulais|vouloir|imperfect, je form: I wanted
+voulait|vouloir|imperfect, il/elle form: wanted
+étudié|étudier|past participle: studied
+baptisée|baptiser|past participle (f): christened
+=CONJ
+accepter|j'accepte|tu acceptes|il accepte|nous acceptons|vous acceptez|ils acceptent
+baptiser|je baptise|tu baptises|il baptise|nous baptisons|vous baptisez|ils baptisent
+compter|je compte|tu comptes|il compte|nous comptons|vous comptez|ils comptent
+dépenser|je dépense|tu dépenses|il dépense|nous dépensons|vous dépensez|ils dépensent
+emmener|j'emmène|tu emmènes|il emmène|nous emmenons|vous emmenez|ils emmènent
+intéresser|j'intéresse|tu intéresses|il intéresse|nous intéressons|vous intéressez|ils intéressent
+moissonner|je moissonne|tu moissonnes|il moissonne|nous moissonnons|vous moissonnez|ils moissonnent
+naître|je nais|tu nais|il naît|nous naissons|vous naissez|ils naissent
+recommencer|je recommence|tu recommences|il recommence|nous recommençons|vous recommencez|ils recommencent
+sembler|je semble|tu sembles|il semble|nous semblons|vous semblez|ils semblent
+servir|je sers|tu sers|il sert|nous servons|vous servez|ils servent

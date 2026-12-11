@@ -24,10 +24,13 @@ assert len(meta) == len(clips), (len(meta), len(clips))
 SPEAKERS = {'P': 'Le professeur', 'E': "L'étudiante", 'J': 'Le reporter', 'PA': 'Un monsieur', 'PE': 'Une dame', 'M': 'Mireille',
             'H': 'Hubert', 'ML': 'Marie-Laure', 'TG': 'Tonton Guillaume', 'R': 'Robert', 'AG': "L'agent de police",
             'GE': 'Tante Georgette', 'AM': 'Tante Amélie', 'JD': 'Jean-Denis', 'C': 'Cécile', 'MB': 'Madame Belleau', 'FB': 'Monsieur Belleau',
-            'X': 'Une voix', 'JP': 'Jean-Pierre Bourdon', 'G': 'Georges', 'Y': 'Yvonne', 'CO': 'Colette', 'O': 'Ousmane'}
+            'X': 'Une voix', 'JP': 'Jean-Pierre Bourdon', 'G': 'Georges', 'Y': 'Yvonne', 'CO': 'Colette', 'O': 'Ousmane',
+            'VD': 'La vieille dame', 'GH': 'Ghislaine', 'CON': 'La concierge', 'AN': 'Annick', 'JL': 'Jean-Luc', 'PS': 'Un passant', 'GA': 'Le garçon', 'AV': 'Un avocat', 'TA': 'La buraliste'}
 TITLES = {'07': ('Portraits II', 'Physical characteristics II — Robert'), '08': ('Généalogie', 'Kinship — Mireille\'s family'),
           '09': ('Vacances en Bretagne I', 'Describing others I'), '10': ('Vacances en Bretagne II', 'Describing others II'),
-          '11': ('Rencontres I', 'Encounters I')}
+          '11': ('Rencontres I', 'Encounters I'),
+          '12': ('Rencontres II', 'Encounters II'), '13': ('Rencontres III', 'Encounters III'), '14': ('Rencontres IV', 'Encounters IV'),
+          '15': ('Métiers I', 'Occupations I'), '16': ('Métiers II', 'Occupations II')}
 used = sorted({l['spk'] for c in clips for l in c['lines']})
 pub = {'id': int(ep), 'title': TITLES[ep][0], 'en': TITLES[ep][1], 'speakers': {k: SPEAKERS[k] for k in used}, 'clips': []}
 priv = {'episode': int(ep), 'clips': {}}

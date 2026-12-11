@@ -186,3 +186,159 @@ M | Non, de Prisunique. | No, from Prisunique.
 JP | Elle est ravissante quand même. Permettez-moi de me présenter : Jean-Pierre. | It's lovely all the same. Allow me to introduce myself: Jean-Pierre.
 M | Excusez-moi, je dois partir. Au revoir ! | Excuse me, I have to go. Goodbye!
 JP | Déjà ? Mais… | Already? But…
+
+#s12|story|12|Une matinée au Quartier latin|A morning in the Latin Quarter
+C'est le 29 mai. Il fait un temps magnifique : pas un nuage dans le ciel. | It's 29 May. The weather is wonderful: not a cloud in the sky.
+Robert se promène dans les petites rues du Quartier latin. | Robert walks around the little streets of the Latin Quarter.
+Une vieille dame porte un vieux sac à provisions. | An old lady is carrying an old shopping bag.
+
+Tout à coup, le sac tombe ! Robert aide la vieille dame. | Suddenly the bag falls! Robert helps the old lady.
+« Merci, jeune homme, vous êtes bien aimable. » | "Thank you, young man, that's very kind of you."
+« Je vous en prie, madame. Je vais vous accompagner. » | "You're welcome, madam. I'll go with you."
+
+Pendant ce temps, Mireille rentre chez elle. Marie-Laure est à la maison : elle a mal à la gorge. | Meanwhile Mireille comes home. Marie-Laure is at home: she has a sore throat.
+Il y a du courrier : une carte postale de Ghislaine, en Angleterre. | There's some post: a postcard from Ghislaine, in England.
+En Angleterre, il fait un temps affreux. Il pleut tous les après-midi. | In England the weather is awful. It rains every afternoon.
+
+Mireille appelle Ghislaine au téléphone. « Allô ? C'est moi ! Ici, il fait beau et chaud ! » | Mireille calls Ghislaine on the phone. "Hello? It's me! Here it's fine and hot!"
+Puis elle sort et va à la fac. | Then she goes out and heads to university.
+Robert, lui, suit les manifestants jusqu'à la cour de la Sorbonne. | Robert, for his part, follows the demonstrators to the courtyard of the Sorbonne.
+Il remarque une jeune fille. Il lui sourit. Elle lui rend son sourire. | He notices a girl. He smiles at her. She smiles back.
+
+#c12|conversation|12|Tu as du courrier !|You've got post!
+ML | Mireille, tu as du courrier ! Une carte postale. | Mireille, you've got post! A postcard.
+M | Donne ! C'est de Ghislaine. | Give it to me! It's from Ghislaine.
+ML | Elle est où, Ghislaine ? | Where is Ghislaine?
+M | En Angleterre, à Brighton. | In England, in Brighton.
+
+ML | Il fait beau, là-bas ? | Is the weather nice there?
+M | Non, il fait un temps affreux. Il y a du brouillard tous les matins. | No, the weather's awful. It's foggy every morning.
+ML | Et qui c'est, Bruce ? | And who's Bruce?
+M | Occupe-toi de tes affaires ! | Mind your own business!
+
+ML | Tu vas l'appeler ? | Are you going to call her?
+M | Oui, je vais l'appeler tout de suite. | Yes, I'm going to call her right away.
+ML | Et moi, j'ai mal à la gorge ! | And I've got a sore throat!
+M | Pauvre chou ! Va te coucher, alors. | Poor thing! Go to bed, then.
+
+#s13|story|13|Les trucs de Jean-Pierre|Jean-Pierre's tricks
+Jean-Pierre Bourdon arrive à la Sorbonne. Une dizaine d'étudiants font la queue devant un bureau. | Jean-Pierre Bourdon arrives at the Sorbonne. About ten students are queuing outside an office.
+Il examine la situation et va tout de suite vers la tête de la file. | He studies the situation and heads straight for the front of the line.
+« Tiens, c'est vous ? L'été dernier, à Saint-Tropez ! » | "Well, it's you! Last summer, in Saint-Tropez!"
+
+Mais son truc ne marche pas. Les étudiants protestent : « À la queue, comme tout le monde ! » | But his trick doesn't work. The students protest: "To the back, like everyone else!"
+Jean-Pierre va au bout de la queue. Il demande du feu à Annick. | Jean-Pierre goes to the end of the queue. He asks Annick for a light.
+Annick ne fume pas, mais Jean-Luc a un briquet. | Annick doesn't smoke, but Jean-Luc has a lighter.
+
+Jean-Pierre parle beaucoup. Il fait de la psycho, mais il n'est pas fixé. | Jean-Pierre talks a lot. He's studying psychology, but he hasn't decided.
+Il a vingt-neuf ans, mais il ne veut pas se décider trop jeune. | He's twenty-nine, but he doesn't want to decide too young.
+Il connaît plein de trucs pour draguer les filles. Ce ne sont pas les trucs qui manquent ! | He knows loads of tricks for chatting up girls. There's no shortage of tricks!
+
+La queue n'avance pas. Jean-Pierre en a ras le bol : il se sauve. | The queue isn't moving. Jean-Pierre has had enough: he dashes off.
+Annick est furieuse : « Pour qui se prend-il, celui-là ? » | Annick is furious: "Who does he think he is?"
+Jean-Luc sourit : « Il n'est pas bien malin, mais il est inoffensif. » | Jean-Luc smiles: "He's not very clever, but he's harmless."
+
+#c13|conversation|13|Vous avez du feu ?|Have you got a light?
+JP | Pardon, mademoiselle, vous avez du feu ? | Excuse me, miss, have you got a light?
+AN | Non, je ne fume pas. | No, I don't smoke.
+JL | Tiens, voilà mon briquet. | Here's my lighter.
+JP | Merci. Qu'est-ce que tu fais comme études ? | Thanks. What are you studying?
+
+JL | Je fais du droit. | I'm studying law.
+JP | Tu as raison, le droit mène à tout ! | You're right, law leads to everything!
+AN | Et toi, tu fais quoi ? | And what do you do?
+JP | De la psycho. Peut-être médecine. Je ne suis pas encore fixé. | Psychology. Maybe medicine. I haven't decided yet.
+
+AN | Ça fait longtemps que tu es étudiant ? | Have you been a student long?
+JP | Bof… J'ai vingt-neuf ans. | Meh… I'm twenty-nine.
+AN | Vingt-neuf ans ! C'est plutôt vieux pour un étudiant ! | Twenty-nine! That's rather old for a student!
+JP | Bon, ras le bol, cette queue. Je me sauve ! | Right, I've had enough of this queue. I'm off!
+
+#s14|story|14|Une carte pour Maman|A card for Mum
+Robert et Mireille parlent dans la cour de la Sorbonne. | Robert and Mireille are talking in the courtyard of the Sorbonne.
+Robert vient des États-Unis, mais il n'a pas d'accent : sa mère est française. | Robert comes from the United States, but he has no accent: his mother is French.
+Quand il était petit, il parlait toujours français avec elle. | When he was little, he always spoke French with her.
+
+Ses parents sont divorcés. Sa mère vit en Argentine. | His parents are divorced. His mother lives in Argentina.
+Son père travaille dans une banque depuis vingt-cinq ans. Il est vice-président ! | His father has worked in a bank for twenty-five years. He's vice-president!
+Mireille sourit : « Il n'y a pas de sot métier… » | Mireille smiles: "There's no such thing as a silly job…"
+
+Ils vont au jardin du Luxembourg. Mireille habite juste en face du Sénat. | They go to the Luxembourg Gardens. Mireille lives right opposite the Senate.
+Tout à coup, elle regarde l'heure : « Oh là là, j'ai oublié ! Je me sauve ! » | Suddenly she looks at the time: "Oh dear, I forgot! I must run!"
+
+Le soir, Robert est assis à la terrasse d'un café, place Saint-Michel. | In the evening Robert is sitting on a café terrace, place Saint-Michel.
+Le soleil se couche. Il fait très doux. | The sun is setting. It's very mild.
+Il écrit une carte postale à sa mère. Puis il cherche un timbre : il faut aller au bureau de tabac. | He writes a postcard to his mother. Then he looks for a stamp: he has to go to the tobacconist's.
+
+#c14|conversation|14|C'est loin, chez vous ?|Is your place far?
+R | Vous êtes étudiante ? | Are you a student?
+M | Oui, je fais de l'histoire de l'art. Et vous ? | Yes, I'm studying art history. And you?
+R | Moi, je viens des États-Unis. J'habite dans un petit hôtel du quartier. | Me, I come from the United States. I'm staying in a little hotel in the area.
+M | Il est cher ? | Is it expensive?
+
+R | Non, il n'est pas luxueux, mais il est propre et bon marché. | No, it isn't luxurious, but it's clean and cheap.
+M | Excusez-moi, je dois rentrer chez moi. | Excuse me, I have to go home.
+R | C'est loin, chez vous ? | Is your place far?
+M | Non, c'est tout près, juste en face du Luxembourg. | No, it's very close, right opposite the Luxembourg.
+
+R | Je peux vous accompagner ? | May I go with you?
+M | Si vous voulez ! | If you like!
+R | Vous ne trouvez pas que je suis un peu cérémonieux ? | Don't you think I'm a bit formal?
+M | Pour être franche… si ! Mais vous êtes sympa. | To be honest… yes! But you're nice.
+
+#s15|story|15|Une drôle de coïncidence|A funny coincidence
+Le 30 mai, Robert achète un timbre au bureau de tabac. La boîte aux lettres est à gauche en sortant. | On 30 May Robert buys a stamp at the tobacconist's. The postbox is on the left as you go out.
+Puis il retourne à la Sorbonne. Il semble chercher quelqu'un. | Then he goes back to the Sorbonne. He seems to be looking for someone.
+Au Luxembourg, il retrouve Mireille. Elle n'est pas pressée. | In the Luxembourg he finds Mireille again. She isn't in a hurry.
+
+Mireille pense que Robert est riche : son père est banquier ! | Mireille thinks Robert is rich: his father is a banker!
+Mais Robert préfère être indépendant. Il dépense l'argent de ses grands-parents. | But Robert prefers to be independent. He spends his grandparents' money.
+Quand il était petit, ils lui donnaient une centaine de dollars à Noël et pour son anniversaire. | When he was little, they gave him about a hundred dollars at Christmas and for his birthday.
+
+Robert ne connaît personne à Paris. Mais il a une lettre pour Madame Courtois. | Robert doesn't know anyone in Paris. But he has a letter for Madame Courtois.
+« Madame Courtois ? Quelle coïncidence ! C'est ma marraine ! » | "Madame Courtois? What a coincidence! She's my godmother!"
+Elle est la meilleure amie de la mère de Mireille : elles ont fait leur médecine ensemble. | She's Mireille's mother's best friend: they studied medicine together.
+
+Mireille fait aussi du karaté le samedi matin. | Mireille also does karate on Saturday mornings.
+Pourquoi ? Parce que ça peut toujours servir. On ne sait jamais ! | Why? Because it can always come in handy. You never know!
+
+#c15|conversation|15|Un timbre, s'il vous plaît|A stamp, please
+R | Bonjour, madame. Je voudrais un timbre pour une carte postale. | Hello, madam. I'd like a stamp for a postcard.
+TA | C'est pour où ? | Where is it for?
+R | Pour l'Argentine, par avion. | For Argentina, by airmail.
+TA | Alors, c'est 6,30. | Then it's 6.30.
+
+R | Voilà. Où est-ce qu'il y a une boîte aux lettres ? | Here you are. Where is there a postbox?
+TA | À gauche en sortant, monsieur. | On the left as you go out, sir.
+R | Et un café, s'il vous plaît ? Il y en a un près d'ici ? | And a café, please? Is there one near here?
+TA | Vous en avez un là, à droite. | There's one there, on the right.
+
+R | Merci beaucoup, madame. Bonne journée ! | Thank you very much, madam. Have a nice day!
+TA | Au revoir, monsieur. Merci ! | Goodbye, sir. Thank you!
+
+#s16|story|16|Le bateau en panne|The stuck boat
+Il fait beau au Luxembourg. Marie-Laure joue avec son bateau. Elle profite du vent tant qu'il y en a. | It's fine in the Luxembourg. Marie-Laure is playing with her boat. She's making the most of the wind while there is some.
+Mireille revient. Elle n'est pas contente : c'était encore une blague de sa petite sœur ! | Mireille comes back. She isn't happy: it was another of her little sister's jokes!
+Robert change de sujet : « Vous connaissez le Pays basque ? » | Robert changes the subject: "Do you know the Basque Country?"
+
+Mireille ne voit pas le rapport, mais elle répond. | Mireille doesn't see the connection, but she answers.
+Autrefois, sa famille allait en Bretagne. On pêchait des crevettes et on attrapait des crabes. | In the old days her family went to Brittany. They fished for shrimps and caught crabs.
+Maintenant, ils vont à Saint-Jean-de-Luz. C'est plus animé. | Now they go to Saint-Jean-de-Luz. It's livelier.
+
+Le grand-père de Robert était juge à Bayonne. C'est là que sa mère a rencontré Madame Courtois. | Robert's grandfather was a judge in Bayonne. That's where his mother met Madame Courtois.
+Demain, Mireille doit aller à Chartres. Robert veut l'accompagner. « Si vous voulez ! » | Tomorrow Mireille has to go to Chartres. Robert wants to go with her. "If you like!"
+
+« Mireille ! Je suis en panne ! » crie Marie-Laure. | "Mireille! I've broken down!" shouts Marie-Laure.
+Mireille ne veut pas l'aider : « Débrouille-toi ! » Alors Robert y va. | Mireille doesn't want to help her: "Sort it out yourself!" So Robert goes.
+Il arrange la ficelle. Enfin, ils se présentent : Robert Taylor et Mireille Belleau. | He fixes the string. At last they introduce themselves: Robert Taylor and Mireille Belleau.
+
+#c16|conversation|16|Vous connaissez Chartres ?|Do you know Chartres?
+R | Qu'est-ce que vous faites demain ? | What are you doing tomorrow?
+M | Je dois aller à Chartres. | I have to go to Chartres.
+R | Pour voir la cathédrale ? | To see the cathedral?
+M | Non, la cathédrale, je la connais. Je vais voir une exposition. | No, I know the cathedral. I'm going to see an exhibition.
+
+R | Est-ce que je peux venir avec vous ? | Can I come with you?
+M | Vous pouvez si vous voulez. Mais vous n'allez pas chez les Courtois ? | You can if you like. But aren't you going to the Courtois'?
+R | Je peux y aller un autre jour. Après-demain, par exemple. | I can go another day. The day after tomorrow, for example.
+M | Bon, d'accord. Quand on veut, on peut ! | Right, OK. Where there's a will, there's a way!

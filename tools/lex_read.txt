@@ -43,3 +43,21 @@ voudrait|vouloir|conditional, il/elle form: would like
 partir|je pars|tu pars|il part|nous partons|vous partez|ils partent
 devoir|je dois|tu dois|il doit|nous devons|vous devez|ils doivent
 excuser|j'excuse|tu excuses|il excuse|nous excusons|vous excusez|ils excusent
+=LEMMAS
+annick|name||Annick (Jean-Luc's friend; also called Annie)|ah-NEEK|
+furieux|adj||furious|fü-RYUH|f=furieuse; pl=furieux
+jusqu'|prep||jusqu'à = until, as far as|ZHÜSK|
+retourner|v||to go back, to return|ruh-toor-NAY|conj=retourner
+retrouver|v||to find again, to meet up with|ruh-troo-VAY|conj=retrouver
+sujet|n|m|subject, topic; changer de sujet = to change the subject|sü-ZHEH|pl=sujets
+vingt-cinq|num||twenty-five|va(n)t-SA(N)K|
+vingt-neuf|num||twenty-nine|va(n)t-NUHF|
+=FORMS
+protestent|protester|ils form: protest
+présentent|présenter|ils form: se présentent = introduce themselves
+retourne|retourner|il/elle form: goes back
+retrouve|retrouver|il/elle form: finds again, meets up with
+tombe|tomber|il/elle form: falls
+=CONJ
+retourner|je retourne|tu retournes|il retourne|nous retournons|vous retournez|ils retournent
+retrouver|je retrouve|tu retrouves|il retrouve|nous retrouvons|vous retrouvez|ils retrouvent
